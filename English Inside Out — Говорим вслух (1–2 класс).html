@@ -1,0 +1,1387 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>English inside out • Education with Brave — Говорим вслух (1–2 класс)</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600;700&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      --bg-cream: #FFFDF7;
+      --bg-mint: #F2FBF7;
+      --ink-dark: #1E293B;
+      --ink-soft: #475569;
+    }
+
+    * {
+      box-sizing: border-box;
+      -webkit-tap-highlight-color: transparent;
+    }
+
+    html, body {
+      margin: 0;
+      padding: 0;
+      max-width: 100vw;
+      overflow-x: hidden;
+      font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+      color: var(--ink-dark);
+      background:
+        radial-gradient(circle at 8% 6%, rgba(251, 191, 36, 0.18), transparent 36%),
+        radial-gradient(circle at 92% 10%, rgba(16, 185, 129, 0.14), transparent 38%),
+        radial-gradient(circle at 50% 96%, rgba(14, 165, 233, 0.12), transparent 45%),
+        linear-gradient(180deg, var(--bg-cream) 0%, var(--bg-mint) 100%);
+      min-height: 100vh;
+    }
+
+    h1, h2, h3, .font-display {
+      font-family: 'Fredoka', 'Inter', sans-serif;
+      letter-spacing: -0.01em;
+    }
+
+    .card-box {
+      background: #FFFFFF;
+      border-radius: 22px;
+      border: 2px solid #E2E8F0;
+      box-shadow: 0 10px 24px -14px rgba(15, 23, 42, 0.10);
+    }
+
+    .touch-btn {
+      min-height: 48px;
+      border-radius: 16px;
+      transition: transform 0.12s ease, background-color 0.15s ease, border-color 0.15s ease, box-shadow 0.15s ease;
+      touch-action: manipulation;
+    }
+
+    .touch-btn:active {
+      transform: scale(0.97);
+    }
+
+    .tab-pill {
+      min-height: 54px;
+      border-radius: 18px;
+      border: 2px solid transparent;
+      transition: all 0.15s ease;
+    }
+
+    .tab-pill[aria-selected="true"] {
+      transform: translateY(-2px);
+      box-shadow: 0 10px 20px -10px rgba(15, 23, 42, 0.25);
+    }
+
+    .chunk-btn {
+      min-height: 48px;
+      border-radius: 15px;
+      border: 2px solid #CBD5E1;
+      background: #FFFFFF;
+      font-weight: 800;
+      font-size: 1.05rem;
+      transition: transform 0.12s ease, background-color 0.15s ease, border-color 0.15s ease;
+      touch-action: manipulation;
+    }
+
+    .chunk-btn:active {
+      transform: scale(0.96);
+    }
+
+    .chunk-btn.used {
+      opacity: 0.36;
+      border-style: dashed;
+    }
+
+    @keyframes fadeSlideUp {
+      from { opacity: 0; transform: translateY(8px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+
+    .panel-enter {
+      animation: fadeSlideUp 0.22s ease-out forwards;
+    }
+
+    @keyframes starPop {
+      0%, 100% { transform: scale(1); }
+      45% { transform: scale(1.08); }
+    }
+
+    .star-pop {
+      animation: starPop 0.32s ease;
+    }
+  </style>
+</head>
+<body class="pb-12">
+  <div class="mx-auto w-full max-w-4xl px-3.5 sm:px-6 pt-4 sm:pt-6">
+
+    <!-- Top Header: Brand, Stars Counter, Hints Toggle & Reset -->
+    <header class="card-box p-4 sm:p-5 mb-4">
+      <div class="flex flex-col lg:flex-row lg:items-center lg:justify-between gap-3.5">
+        <div class="flex items-start sm:items-center gap-3 min-w-0">
+          <!-- Friendly Fox Speaker Badge -->
+          <div class="shrink-0 w-13 h-13 sm:w-14 sm:h-14 rounded-2xl bg-gradient-to-br from-emerald-400 via-teal-500 to-sky-500 flex items-center justify-center shadow-md border-2 border-emerald-200" aria-hidden="true">
+            <svg width="36" height="36" viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <path d="M9 14L13.5 6.5L19 13H21L26.5 6.5L31 14C33 17.5 32.5 22.5 29 26.5C26.5 29.5 23.5 31.5 20 31.5C16.5 31.5 13.5 29.5 11 26.5C7.5 22.5 7 17.5 9 14Z" fill="#ECFDF5"/>
+              <path d="M10.5 14L14 8L18.2 13.5H21.8L26 8L29.5 14C31 17 30.5 21.5 27.5 25C25.5 27.4 22.8 29 20 29C17.2 29 14.5 27.4 12.5 25C9.5 21.5 9 17 10.5 14Z" fill="#059669"/>
+              <circle cx="15.5" cy="18" r="2.1" fill="#0F172A"/>
+              <circle cx="24.5" cy="18" r="2.1" fill="#0F172A"/>
+              <circle cx="16.2" cy="17.3" r="0.75" fill="#FFFFFF"/>
+              <circle cx="25.2" cy="17.3" r="0.75" fill="#FFFFFF"/>
+              <path d="M16 24.5C17.6 26.8 22.4 26.8 24 24.5" stroke="#ECFDF5" stroke-width="2.2" stroke-linecap="round"/>
+            </svg>
+          </div>
+
+          <div class="min-w-0">
+            <div class="flex flex-wrap items-center gap-1.5 mb-1">
+              <span class="inline-flex items-center px-2.5 py-0.5 rounded-full text-xs font-extrabold bg-emerald-100 text-emerald-900 border border-emerald-200">
+                1–2 класс • Говорим вслух
+              </span>
+              <span class="inline-flex items-center px-2.5 py-0.5 rounded-full text-xs font-semibold bg-amber-100 text-amber-900 border border-amber-200">
+                Много слов и фраз
+              </span>
+            </div>
+            <h1 class="text-lg sm:text-2xl font-bold text-slate-900 leading-tight break-words">
+              English inside out <span class="text-emerald-500">•</span> Education with Brave
+            </h1>
+            <p class="text-xs sm:text-sm text-slate-600 mt-0.5">
+              Тренажёр живой речи: произноси слова и фразы вслух, собирай цепочки, читай смешные сценки и говори на скорость!
+            </p>
+          </div>
+        </div>
+
+        <!-- Controls: Hints Toggle, Stars Counter, Reset -->
+        <div class="flex flex-wrap items-center justify-between sm:justify-end gap-2 pt-2 lg:pt-0 border-t lg:border-t-0 border-slate-100">
+          <button
+            id="toggleHintsGlobalBtn"
+            type="button"
+            aria-pressed="true"
+            class="touch-btn px-3.5 py-2 rounded-2xl bg-amber-100 hover:bg-amber-200 text-amber-950 border border-amber-300 font-bold text-xs sm:text-sm"
+          >
+            💡 Подсказки / Перевод: ВКЛ
+          </button>
+
+          <div id="starsDisplay" class="inline-flex items-center gap-1.5 px-3.5 py-2 rounded-2xl bg-emerald-50 border-2 border-emerald-300 text-emerald-950 font-extrabold text-xs sm:text-sm">
+            <span class="text-base leading-none" aria-hidden="true">⭐</span>
+            <span>Звёзды: <span id="starsCount">0</span></span>
+          </div>
+
+          <button
+            id="resetScoreBtn"
+            type="button"
+            class="touch-btn px-3.5 py-2 rounded-2xl bg-slate-100 hover:bg-slate-200 text-slate-700 border border-slate-200 font-semibold text-xs sm:text-sm"
+          >
+            Сбросить счёт
+          </button>
+        </div>
+      </div>
+
+      <!-- Gentle fallback notice if speechSynthesis is unsupported/unavailable -->
+      <div id="audioFallbackBanner" class="hidden mt-3 px-3.5 py-2.5 rounded-2xl bg-sky-50 border border-sky-200 text-xs sm:text-sm text-sky-900">
+        Озвучка на этом устройстве недоступна или выключена — смело произноси слова и фразы сам(а) вслух и опирайся на подсказки!
+      </div>
+    </header>
+
+    <!-- 4 Speaking Tabs -->
+    <nav aria-label="Тренировки речи" role="tablist" class="grid grid-cols-2 sm:grid-cols-4 gap-2.5 sm:gap-3 mb-5">
+      <button
+        id="tab-words"
+        role="tab"
+        aria-selected="true"
+        aria-controls="panel-words"
+        type="button"
+        data-tab="words"
+        class="tab-pill touch-btn flex items-center justify-center gap-2 px-3 py-3 font-bold text-sm sm:text-base bg-emerald-500 text-white"
+      >
+        <span class="text-lg leading-none" aria-hidden="true">🗣️</span>
+        <span>Слова вслух</span>
+      </button>
+
+      <button
+        id="tab-chain"
+        role="tab"
+        aria-selected="false"
+        aria-controls="panel-chain"
+        type="button"
+        data-tab="chain"
+        class="tab-pill touch-btn flex items-center justify-center gap-2 px-3 py-3 font-bold text-sm sm:text-base bg-white text-slate-800 border-slate-200 hover:border-sky-300"
+      >
+        <span class="text-lg leading-none" aria-hidden="true">🔗</span>
+        <span>Цепочка фраз</span>
+      </button>
+
+      <button
+        id="tab-scene"
+        role="tab"
+        aria-selected="false"
+        aria-controls="panel-scene"
+        type="button"
+        data-tab="scene"
+        class="tab-pill touch-btn flex items-center justify-center gap-2 px-3 py-3 font-bold text-sm sm:text-base bg-white text-slate-800 border-slate-200 hover:border-amber-300"
+      >
+        <span class="text-lg leading-none" aria-hidden="true">🎭</span>
+        <span>Смешная сценка</span>
+      </button>
+
+      <button
+        id="tab-fast"
+        role="tab"
+        aria-selected="false"
+        aria-controls="panel-fast"
+        type="button"
+        data-tab="fast"
+        class="tab-pill touch-btn flex items-center justify-center gap-2 px-3 py-3 font-bold text-sm sm:text-base bg-white text-slate-800 border-slate-200 hover:border-orange-300"
+      >
+        <span class="text-lg leading-none" aria-hidden="true">⚡</span>
+        <span>Быстрая реакция</span>
+      </button>
+    </nav>
+
+    <!-- ===================================================================== -->
+    <!-- TAB 1: СЛОВА ВСЛУХ (Rapid Words & Phrases)                            -->
+    <!-- ===================================================================== -->
+    <section id="panel-words" role="tabpanel" aria-labelledby="tab-words" class="space-y-4 panel-enter">
+      <!-- Topic Filter & Continuous Generator Controls -->
+      <div class="card-box p-4 sm:p-5 space-y-4">
+        <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-2">
+          <div>
+            <h2 class="text-xl sm:text-2xl font-bold text-slate-900">Говорим много слов и коротких фраз вслух</h2>
+            <p class="text-xs sm:text-sm text-slate-600">
+              Выбирай тему, слушай слово (обычно или медленно), выполняй речевое задание вслух и жми «Я сказал(а)!» за <span class="font-bold text-emerald-700">+1 ⭐</span>.
+            </p>
+          </div>
+          <div class="flex flex-wrap items-center gap-2">
+            <button
+              id="randomWordBtn"
+              type="button"
+              class="touch-btn px-4 py-2.5 bg-amber-400 hover:bg-amber-500 text-slate-950 font-extrabold text-xs sm:text-sm shadow-xs"
+            >
+              🎲 Случайное слово
+            </button>
+            <button
+              id="autoStreamBtn"
+              type="button"
+              aria-pressed="false"
+              class="touch-btn px-4 py-2.5 bg-sky-500 hover:bg-sky-600 text-white font-bold text-xs sm:text-sm"
+            >
+              ▶️ Быстрый темп: ВЫКЛ
+            </button>
+          </div>
+        </div>
+
+        <!-- Topic Pills -->
+        <div id="topicPills" class="flex flex-wrap gap-2" role="group" aria-label="Темы слов"></div>
+
+        <!-- Spotlight Speaking Card -->
+        <div id="spotlightWordCard" class="p-4 sm:p-6 rounded-3xl bg-gradient-to-br from-emerald-50 via-white to-amber-50 border-2 border-emerald-200 space-y-4"></div>
+      </div>
+
+      <!-- Full Grid of Cards in Selected Topic -->
+      <div id="wordsGrid" class="grid grid-cols-1 sm:grid-cols-2 gap-3.5"></div>
+    </section>
+
+    <!-- ===================================================================== -->
+    <!-- TAB 2: ЦЕПОЧКА ФРАЗ (Phrase Builder & Speaking)                       -->
+    <!-- ===================================================================== -->
+    <section id="panel-chain" role="tabpanel" aria-labelledby="tab-chain" class="hidden space-y-4 panel-enter">
+      <div class="card-box p-4 sm:p-6 space-y-4">
+        <div class="flex flex-wrap items-center justify-between gap-2">
+          <div>
+            <span class="inline-block text-xs font-extrabold uppercase tracking-wider px-2.5 py-0.5 rounded-full bg-sky-100 text-sky-900 mb-1">
+              Собираем и произносим вслух
+            </span>
+            <h2 class="text-xl sm:text-2xl font-bold text-slate-900">Цепочка фраз</h2>
+            <p class="text-xs sm:text-sm text-slate-600">
+              Выбери начало или нажимай на кусочки слов, чтобы собрать фразу, а затем прочитай её вслух чётко и громко!
+            </p>
+          </div>
+          <button
+            id="chainNextStarterBtn"
+            type="button"
+            class="touch-btn px-4 py-2.5 bg-sky-500 hover:bg-sky-600 text-white font-bold text-xs sm:text-sm"
+          >
+            Следующая фраза →
+          </button>
+        </div>
+
+        <!-- Quick Starter Selector Pills -->
+        <div id="starterPills" class="flex flex-wrap gap-2"></div>
+
+        <!-- Target Prompt Box -->
+        <div class="p-4 rounded-2xl bg-sky-50/70 border border-sky-200 space-y-1">
+          <div class="text-xs font-bold uppercase tracking-wider text-sky-800">Что нужно сказать по-английски:</div>
+          <div id="chainRuPrompt" class="text-lg sm:text-xl font-extrabold text-slate-900"></div>
+          <div id="chainHintText" class="hint-content text-xs sm:text-sm text-slate-600"></div>
+        </div>
+
+        <!-- Assembled Phrase Area -->
+        <div
+          id="chainAssemblyBox"
+          class="min-h-[64px] p-3.5 rounded-2xl bg-white border-2 border-dashed border-sky-300 flex flex-wrap items-center gap-2"
+        ></div>
+
+        <!-- Word Chunks Pool -->
+        <div id="chainChunksPool" class="flex flex-wrap gap-2.5"></div>
+
+        <!-- Chain Speaking & Action Buttons -->
+        <div class="flex flex-wrap items-center gap-2.5 pt-1">
+          <button id="chainSpeakNormalBtn" type="button" class="touch-btn px-4 py-2.5 bg-sky-500 hover:bg-sky-600 text-white font-bold text-sm">
+            🔊 Озвучить фразу
+          </button>
+          <button id="chainSpeakSlowBtn" type="button" class="touch-btn px-4 py-2.5 bg-sky-100 hover:bg-sky-200 text-sky-950 border border-sky-300 font-bold text-sm">
+            🐢 Медленно
+          </button>
+          <button id="chainClearBtn" type="button" class="touch-btn px-4 py-2.5 bg-slate-100 hover:bg-slate-200 text-slate-700 border border-slate-200 font-bold text-sm">
+            Очистить
+          </button>
+          <button id="chainSpokenBtn" type="button" class="touch-btn px-5 py-2.5 bg-emerald-500 hover:bg-emerald-600 text-white font-extrabold text-sm sm:text-base shadow-xs sm:ml-auto">
+            🗣️ Я сказал(а) вслух! (+1 ⭐)
+          </button>
+        </div>
+
+        <div id="chainStatusMsg" class="min-h-[26px] text-sm font-bold text-emerald-700"></div>
+      </div>
+    </section>
+
+    <!-- ===================================================================== -->
+    <!-- TAB 3: СМЕШНАЯ СЦЕНКА (Funny Mini-Scenes)                            -->
+    <!-- ===================================================================== -->
+    <section id="panel-scene" role="tabpanel" aria-labelledby="tab-scene" class="hidden space-y-4 panel-enter">
+      <div class="card-box p-4 sm:p-6 space-y-4">
+        <div class="flex flex-wrap items-center justify-between gap-2">
+          <div>
+            <span class="inline-block text-xs font-extrabold uppercase tracking-wider px-2.5 py-0.5 rounded-full bg-amber-100 text-amber-900 mb-1">
+              Весёлые ситуации
+            </span>
+            <h2 class="text-xl sm:text-2xl font-bold text-slate-900">Смешная сценка: читаем и отвечаем вслух</h2>
+            <p class="text-xs sm:text-sm text-slate-600">
+              Послушай смешную историю, произнеси две реплики вслух с эмоцией и ответь на весёлый вопрос вслух!
+            </p>
+          </div>
+          <div class="flex items-center gap-2">
+            <button id="prevSceneBtn" type="button" class="touch-btn px-3.5 py-2 bg-slate-100 hover:bg-slate-200 text-slate-800 border border-slate-200 font-bold text-xs sm:text-sm">
+              ← Назад
+            </button>
+            <button id="nextSceneBtn" type="button" class="touch-btn px-4 py-2 bg-amber-400 hover:bg-amber-500 text-slate-950 font-extrabold text-xs sm:text-sm">
+              Следующая сценка →
+            </button>
+          </div>
+        </div>
+
+        <div id="sceneStageCard" class="p-4 sm:p-6 rounded-3xl bg-gradient-to-b from-amber-50/80 via-white to-sky-50/70 border-2 border-amber-200 space-y-4"></div>
+      </div>
+    </section>
+
+    <!-- ===================================================================== -->
+    <!-- TAB 4: БЫСТРАЯ РЕАКЦИЯ (Speak Fast Game)                              -->
+    <!-- ===================================================================== -->
+    <section id="panel-fast" role="tabpanel" aria-labelledby="tab-fast" class="hidden space-y-4 panel-enter">
+      <div class="card-box p-4 sm:p-6 space-y-4">
+        <div class="flex flex-wrap items-center justify-between gap-2">
+          <div>
+            <span class="inline-block text-xs font-extrabold uppercase tracking-wider px-2.5 py-0.5 rounded-full bg-orange-100 text-orange-900 mb-1">
+              Успей сказать до звонка!
+            </span>
+            <h2 class="text-xl sm:text-2xl font-bold text-slate-900">Быстрая реакция: говори без пауз!</h2>
+            <p class="text-xs sm:text-sm text-slate-600">
+              На экране появляется слово или задание — произнеси его вслух как можно быстрее и жми «Сказал(а)!»!
+            </p>
+          </div>
+
+          <div class="flex items-center gap-2">
+            <div class="px-3.5 py-2 rounded-2xl bg-orange-50 border-2 border-orange-200 font-extrabold text-xs sm:text-sm text-orange-950">
+              ⚡ Сказано подряд: <span id="fastComboCount">0</span>
+            </div>
+            <div class="px-3.5 py-2 rounded-2xl bg-sky-50 border-2 border-sky-200 font-extrabold text-xs sm:text-sm text-sky-950">
+              ⏱️ <span id="fastTimerLabel">5.0с</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Timer Visual Bar -->
+        <div class="w-full h-3 rounded-full bg-slate-100 overflow-hidden border border-slate-200">
+          <div id="fastTimerBar" class="h-full bg-gradient-to-r from-emerald-400 via-amber-400 to-rose-500 transition-all duration-100" style="width: 100%;"></div>
+        </div>
+
+        <!-- Fast Round Arena -->
+        <div class="p-5 sm:p-7 rounded-3xl bg-gradient-to-br from-orange-50/80 via-white to-amber-50/80 border-2 border-orange-200 text-center space-y-4">
+          <div class="flex items-center justify-between text-xs font-bold text-slate-500">
+            <span id="fastRoundTag" class="px-3 py-1 rounded-full bg-white border border-slate-200 text-slate-700">
+              Раунд <span id="fastRoundNum">1</span>
+            </span>
+            <button id="fastListenBtn" type="button" class="touch-btn px-3.5 py-1.5 rounded-xl bg-white hover:bg-sky-50 text-sky-900 border border-sky-300 text-xs font-bold">
+              🔊 Послушать
+            </button>
+          </div>
+
+          <div id="fastEmoji" class="text-6xl leading-none select-none" aria-hidden="true">🐸</div>
+          <div id="fastEnglishWord" class="text-3xl sm:text-4xl font-extrabold text-slate-900">frog</div>
+          <div id="fastSpeakingTask" class="text-sm sm:text-base font-bold text-orange-700">
+            Скажи громко: «A green frog!»
+          </div>
+          <div id="fastRuHint" class="hint-content text-xs sm:text-sm text-slate-500">
+            Перевод: лягушка
+          </div>
+
+          <div class="flex flex-col sm:flex-row items-center justify-center gap-3 pt-2">
+            <button
+              id="fastSaidBtn"
+              type="button"
+              class="touch-btn w-full sm:w-auto px-7 py-3.5 bg-emerald-500 hover:bg-emerald-600 text-white font-extrabold text-base sm:text-lg shadow-sm"
+            >
+              🗣️ Сказал(а)! (+1 ⭐)
+            </button>
+            <button
+              id="fastSkipBtn"
+              type="button"
+              class="touch-btn w-full sm:w-auto px-5 py-3 bg-white hover:bg-slate-100 text-slate-700 border border-slate-300 font-bold text-sm sm:text-base"
+            >
+              Дальше →
+            </button>
+          </div>
+
+          <div id="fastFeedback" class="min-h-[26px] text-sm font-bold text-slate-800"></div>
+        </div>
+      </div>
+    </section>
+  </div>
+
+  <script>
+    (function () {
+      'use strict';
+
+      // =====================================================================
+      // 1. STATE & STORAGE
+      // =====================================================================
+      const STORAGE_KEY = 'eio_brave_speaking_12_v1';
+
+      const defaultState = {
+        stars: 0,
+        activeTab: 'words',
+        hintsEnabled: true,
+        selectedTopic: 'animals',
+        spotlightIndex: 0,
+        spokenCardIds: [],
+        chainIndex: 0,
+        sceneIndex: 0,
+        fastCombo: 0,
+        fastRound: 1
+      };
+
+      function loadState() {
+        try {
+          const raw = localStorage.getItem(STORAGE_KEY);
+          if (!raw) return { ...defaultState };
+          const parsed = JSON.parse(raw);
+          return {
+            ...defaultState,
+            ...parsed,
+            stars: Number.isFinite(Number(parsed.stars)) ? Math.max(0, Number(parsed.stars)) : 0,
+            hintsEnabled: typeof parsed.hintsEnabled === 'boolean' ? parsed.hintsEnabled : true,
+            spokenCardIds: Array.isArray(parsed.spokenCardIds) ? parsed.spokenCardIds : []
+          };
+        } catch (e) {
+          return { ...defaultState };
+        }
+      }
+
+      function saveState() {
+        try {
+          localStorage.setItem(STORAGE_KEY, JSON.stringify(state));
+        } catch (e) {
+          // Safe fallback if storage is blocked
+        }
+      }
+
+      let state = loadState();
+
+      function awardStar(amount = 1) {
+        state.stars += amount;
+        saveState();
+        renderStarsCounter(true);
+      }
+
+      function renderStarsCounter(animate = false) {
+        const countEl = document.getElementById('starsCount');
+        const badgeEl = document.getElementById('starsDisplay');
+        if (countEl) countEl.textContent = String(state.stars);
+        if (animate && badgeEl) {
+          badgeEl.classList.remove('star-pop');
+          void badgeEl.offsetWidth;
+          badgeEl.classList.add('star-pop');
+        }
+      }
+
+      // =====================================================================
+      // 2. SPEECH SYNTHESIS (NORMAL + SLOW + SAFE FALLBACK)
+      // =====================================================================
+      const canSpeak =
+        typeof window !== 'undefined' &&
+        'speechSynthesis' in window &&
+        typeof window.SpeechSynthesisUtterance === 'function';
+
+      let audioFallbackShown = false;
+
+      function triggerAudioFallback() {
+        if (audioFallbackShown) return;
+        audioFallbackShown = true;
+        const banner = document.getElementById('audioFallbackBanner');
+        if (banner) banner.classList.remove('hidden');
+      }
+
+      function speakText(text, rate = 0.94) {
+        if (!text) return;
+        if (!canSpeak) {
+          triggerAudioFallback();
+          return;
+        }
+        try {
+          window.speechSynthesis.cancel();
+          const utter = new window.SpeechSynthesisUtterance(text);
+          utter.lang = 'en-US';
+          utter.rate = rate;
+          utter.pitch = 1.05;
+
+          const voices = window.speechSynthesis.getVoices ? window.speechSynthesis.getVoices() : [];
+          const englishVoice = voices.find((v) => v.lang && v.lang.toLowerCase().startsWith('en'));
+          if (englishVoice) utter.voice = englishVoice;
+
+          utter.onerror = function () {
+            triggerAudioFallback();
+          };
+
+          window.speechSynthesis.speak(utter);
+        } catch (e) {
+          triggerAudioFallback();
+        }
+      }
+
+      // =====================================================================
+      // 3. HINTS TOGGLE & TAB NAVIGATION
+      // =====================================================================
+      const toggleHintsBtn = document.getElementById('toggleHintsGlobalBtn');
+
+      function applyHintsVisibility() {
+        if (toggleHintsBtn) {
+          toggleHintsBtn.setAttribute('aria-pressed', String(state.hintsEnabled));
+          toggleHintsBtn.textContent = state.hintsEnabled
+            ? '💡 Подсказки / Перевод: ВКЛ'
+            : '🙈 Подсказки / Перевод: ВЫКЛ';
+        }
+        document.querySelectorAll('.hint-content').forEach((el) => {
+          if (state.hintsEnabled) {
+            el.classList.remove('hidden');
+          } else {
+            el.classList.add('hidden');
+          }
+        });
+      }
+
+      if (toggleHintsBtn) {
+        toggleHintsBtn.addEventListener('click', () => {
+          state.hintsEnabled = !state.hintsEnabled;
+          saveState();
+          applyHintsVisibility();
+        });
+      }
+
+      const tabButtons = Array.from(document.querySelectorAll('[role="tab"]'));
+      const tabPanels = {
+        words: document.getElementById('panel-words'),
+        chain: document.getElementById('panel-chain'),
+        scene: document.getElementById('panel-scene'),
+        fast: document.getElementById('panel-fast')
+      };
+
+      const activeTabStyles = {
+        words: 'bg-emerald-500 text-white border-emerald-600',
+        chain: 'bg-sky-500 text-white border-sky-600',
+        scene: 'bg-amber-500 text-white border-amber-600',
+        fast: 'bg-orange-500 text-white border-orange-600'
+      };
+
+      function setActiveTab(tabKey) {
+        if (!tabPanels[tabKey]) tabKey = 'words';
+        state.activeTab = tabKey;
+        saveState();
+
+        tabButtons.forEach((btn) => {
+          const selected = btn.dataset.tab === tabKey;
+          btn.setAttribute('aria-selected', String(selected));
+          btn.className = 'tab-pill touch-btn flex items-center justify-center gap-2 px-3 py-3 font-bold text-sm sm:text-base ';
+          if (selected) {
+            btn.className += activeTabStyles[tabKey];
+          } else {
+            btn.className += 'bg-white text-slate-800 border-slate-200 hover:border-emerald-300';
+          }
+        });
+
+        Object.keys(tabPanels).forEach((key) => {
+          const panel = tabPanels[key];
+          if (!panel) return;
+          if (key === tabKey) {
+            panel.classList.remove('hidden');
+            panel.classList.remove('panel-enter');
+            void panel.offsetWidth;
+            panel.classList.add('panel-enter');
+          } else {
+            panel.classList.add('hidden');
+          }
+        });
+
+        if (tabKey === 'fast') {
+          startFastTimer();
+        } else {
+          stopFastTimer();
+        }
+
+        if (tabKey !== 'words') {
+          stopAutoStream();
+        }
+      }
+
+      tabButtons.forEach((btn) => {
+        btn.addEventListener('click', () => setActiveTab(btn.dataset.tab));
+      });
+
+      // =====================================================================
+      // 4. TAB 1: СЛОВА ВСЛУХ (Topics, Cards, Random & Auto Stream)
+      // =====================================================================
+      const wordTopics = [
+        {
+          id: 'animals',
+          label: '🐾 Животные',
+          items: [
+            { id: 'w-cat', emoji: '🐱', en: 'a funny cat', speak: 'a funny cat', ru: 'забавный кот', prompt: 'Скажи 3 раза громко и мяукни!' },
+            { id: 'w-dog', emoji: '🐶', en: 'a big dog', speak: 'a big dog', ru: 'большая собака', prompt: 'Скажи чётко басом: «A big dog!»' },
+            { id: 'w-frog', emoji: '🐸', en: 'a green frog', speak: 'a green frog', ru: 'зелёная лягушка', prompt: 'Прыгни на месте и скажи слово 2 раза!' },
+            { id: 'w-duck', emoji: '🦆', en: 'a yellow duck', speak: 'a yellow duck', ru: 'жёлтая уточка', prompt: 'Скажи весело и добавь: «Quack!»' },
+            { id: 'w-bear', emoji: '🐻', en: 'a brown bear', speak: 'a brown bear', ru: 'бурый медвежонок', prompt: 'Скажи медленно, а потом быстро!' }
+          ]
+        },
+        {
+          id: 'colors_numbers',
+          label: '🎨 Цвета и числа',
+          items: [
+            { id: 'w-red', emoji: '🔴', en: 'red ball', speak: 'red ball', ru: 'красный мяч', prompt: 'Назови цвет и слово вслух: «Red ball!»' },
+            { id: 'w-blue', emoji: '🔵', en: 'blue sky', speak: 'blue sky', ru: 'синее небо', prompt: 'Скажи протяжно, глядя вверх!' },
+            { id: 'w-three', emoji: '3️⃣', en: 'three stars', speak: 'three stars', ru: 'три звезды', prompt: 'Посчитай вслух: «One, two, three stars!»' },
+            { id: 'w-five', emoji: '5️⃣', en: 'five apples', speak: 'five apples', ru: 'пять яблок', prompt: 'Покажи 5 пальцев и скажи фразу!' },
+            { id: 'w-orange', emoji: '🟠', en: 'orange sun', speak: 'orange sun', ru: 'оранжевое солнце', prompt: 'Скажи ярко и звонко!' }
+          ]
+        },
+        {
+          id: 'toys_food',
+          label: '🧸 Игрушки и еда',
+          items: [
+            { id: 'w-toy', emoji: '🧸', en: 'my teddy bear', speak: 'my teddy bear', ru: 'мой плюшевый мишка', prompt: 'Скажи ласково, будто обнимаешь мишку!' },
+            { id: 'w-pizza', emoji: '🍕', en: 'hot pizza', speak: 'hot pizza', ru: 'горячая пицца', prompt: 'Скажи «Mmm, hot pizza!» вслух!' },
+            { id: 'w-cake', emoji: '🍰', en: 'sweet cake', speak: 'sweet cake', ru: 'сладкий тортик', prompt: 'Скажи с улыбкой: «Sweet cake!»' },
+            { id: 'w-train', emoji: '🚂', en: 'a fast train', speak: 'a fast train', ru: 'быстрый поезд', prompt: 'Скажи быстро и добавь: «Choo-choo!»' }
+          ]
+        },
+        {
+          id: 'actions',
+          label: '🏃 Действия',
+          items: [
+            { id: 'w-jump', emoji: '🦘', en: 'jump high', speak: 'jump high', ru: 'прыгать высоко', prompt: 'Скажи слова и подпрыгни!' },
+            { id: 'w-run', emoji: '🏃', en: 'run fast', speak: 'run fast', ru: 'бежать быстро', prompt: 'Скажи быстро — как ветерок!' },
+            { id: 'w-clap', emoji: '👏', en: 'clap hands', speak: 'clap hands', ru: 'хлопать в ладоши', prompt: 'Хлопни в ладоши и скажи: «Clap hands!»' },
+            { id: 'w-wave', emoji: '👋', en: 'wave hello', speak: 'wave hello', ru: 'махать «Привет!»', prompt: 'Помаши рукой и скажи: «Wave hello!»' }
+          ]
+        }
+      ];
+
+      let autoStreamTimer = null;
+      let autoStreamActive = false;
+
+      function getCurrentTopic() {
+        return wordTopics.find((t) => t.id === state.selectedTopic) || wordTopics[0];
+      }
+
+      function stopAutoStream() {
+        autoStreamActive = false;
+        if (autoStreamTimer) {
+          clearInterval(autoStreamTimer);
+          autoStreamTimer = null;
+        }
+        const btn = document.getElementById('autoStreamBtn');
+        if (btn) {
+          btn.setAttribute('aria-pressed', 'false');
+          btn.textContent = '▶️ Быстрый темп: ВЫКЛ';
+          btn.className = 'touch-btn px-4 py-2.5 bg-sky-500 hover:bg-sky-600 text-white font-bold text-xs sm:text-sm';
+        }
+      }
+
+      function toggleAutoStream() {
+        if (autoStreamActive) {
+          stopAutoStream();
+          return;
+        }
+        autoStreamActive = true;
+        const btn = document.getElementById('autoStreamBtn');
+        if (btn) {
+          btn.setAttribute('aria-pressed', 'true');
+          btn.textContent = '⏸️ Быстрый темп: ВКЛ';
+          btn.className = 'touch-btn px-4 py-2.5 bg-rose-500 hover:bg-rose-600 text-white font-bold text-xs sm:text-sm';
+        }
+
+        const advanceWord = () => {
+          const topic = getCurrentTopic();
+          state.spotlightIndex = (state.spotlightIndex + 1) % topic.items.length;
+          saveState();
+          renderWordsSection();
+          const current = topic.items[state.spotlightIndex];
+          if (current) speakText(current.speak, 0.95);
+        };
+
+        const topic = getCurrentTopic();
+        const current = topic.items[state.spotlightIndex % topic.items.length];
+        if (current) speakText(current.speak, 0.95);
+
+        autoStreamTimer = setInterval(advanceWord, 3600);
+      }
+
+      function renderWordsSection() {
+        const pillsContainer = document.getElementById('topicPills');
+        const spotlightBox = document.getElementById('spotlightWordCard');
+        const gridBox = document.getElementById('wordsGrid');
+
+        if (pillsContainer) {
+          pillsContainer.innerHTML = '';
+          wordTopics.forEach((topic) => {
+            const isSelected = topic.id === state.selectedTopic;
+            const pill = document.createElement('button');
+            pill.type = 'button';
+            pill.className =
+              'touch-btn px-4 py-2 rounded-2xl font-bold text-xs sm:text-sm border-2 ' +
+              (isSelected
+                ? 'bg-emerald-500 text-white border-emerald-600'
+                : 'bg-white hover:bg-emerald-50 text-slate-800 border-slate-200');
+            pill.textContent = topic.label;
+            pill.addEventListener('click', () => {
+              state.selectedTopic = topic.id;
+              state.spotlightIndex = 0;
+              saveState();
+              renderWordsSection();
+            });
+            pillsContainer.appendChild(pill);
+          });
+        }
+
+        const topic = getCurrentTopic();
+        const safeIdx = state.spotlightIndex % topic.items.length;
+        state.spotlightIndex = safeIdx;
+        const activeCard = topic.items[safeIdx];
+
+        if (spotlightBox && activeCard) {
+          const alreadySpoken = state.spokenCardIds.includes(activeCard.id);
+          spotlightBox.innerHTML = `
+            <div class="flex flex-wrap items-center justify-between gap-2">
+              <span class="text-xs font-extrabold uppercase tracking-wider px-3 py-1 rounded-full bg-white border border-emerald-200 text-emerald-800">
+                Карточка для речи (${safeIdx + 1} / ${topic.items.length})
+              </span>
+              <span class="text-xs font-bold text-emerald-800">
+                ${alreadySpoken ? '✅ Уже сказано вслух!' : '🎤 Произнеси вслух и получи звезду'}
+              </span>
+            </div>
+
+            <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-4 pt-1">
+              <div class="flex items-center gap-4">
+                <div class="text-5xl sm:text-6xl leading-none select-none" aria-hidden="true">${activeCard.emoji}</div>
+                <div>
+                  <div class="text-2xl sm:text-4xl font-extrabold text-slate-900">${activeCard.en}</div>
+                  <div class="hint-content text-sm sm:text-base font-semibold text-slate-600 mt-0.5">${activeCard.ru}</div>
+                </div>
+              </div>
+
+              <div class="p-3 rounded-2xl bg-amber-100/80 border border-amber-300 text-xs sm:text-sm font-bold text-amber-950 max-w-xs">
+                🗣️ ${activeCard.prompt}
+              </div>
+            </div>
+
+            <div class="flex flex-wrap items-center gap-2.5 pt-1">
+              <button id="spotSpeakBtn" type="button" class="touch-btn px-4 py-2.5 bg-sky-500 hover:bg-sky-600 text-white font-bold text-sm">
+                🔊 Озвучить
+              </button>
+              <button id="spotSlowBtn" type="button" class="touch-btn px-4 py-2.5 bg-white hover:bg-sky-50 text-sky-900 border border-sky-300 font-bold text-sm">
+                🐢 Медленно
+              </button>
+              <button id="spotSpokenBtn" type="button" class="touch-btn px-5 py-2.5 bg-emerald-500 hover:bg-emerald-600 text-white font-extrabold text-sm sm:text-base shadow-xs">
+                🗣️ Я сказал(а)! (+1 ⭐)
+              </button>
+              <button id="spotNextBtn" type="button" class="touch-btn px-4 py-2.5 bg-white hover:bg-slate-100 text-slate-800 border border-slate-300 font-bold text-sm sm:ml-auto">
+                Следующее →
+              </button>
+            </div>
+          `;
+
+          document.getElementById('spotSpeakBtn')?.addEventListener('click', () => speakText(activeCard.speak, 0.95));
+          document.getElementById('spotSlowBtn')?.addEventListener('click', () => speakText(activeCard.speak, 0.72));
+          document.getElementById('spotSpokenBtn')?.addEventListener('click', () => {
+            speakText(activeCard.speak, 0.95);
+            if (!state.spokenCardIds.includes(activeCard.id)) {
+              state.spokenCardIds.push(activeCard.id);
+              saveState();
+              awardStar(1);
+            }
+            state.spotlightIndex = (state.spotlightIndex + 1) % topic.items.length;
+            saveState();
+            renderWordsSection();
+          });
+          document.getElementById('spotNextBtn')?.addEventListener('click', () => {
+            state.spotlightIndex = (state.spotlightIndex + 1) % topic.items.length;
+            saveState();
+            renderWordsSection();
+          });
+        }
+
+        if (gridBox) {
+          gridBox.innerHTML = '';
+          topic.items.forEach((item, idx) => {
+            const spoken = state.spokenCardIds.includes(item.id);
+            const card = document.createElement('article');
+            card.className = 'card-box p-4 flex flex-col justify-between gap-3';
+            card.innerHTML = `
+              <div class="flex items-start justify-between gap-3">
+                <div class="flex items-center gap-3">
+                  <span class="text-3xl sm:text-4xl leading-none select-none" aria-hidden="true">${item.emoji}</span>
+                  <div>
+                    <div class="text-lg sm:text-xl font-extrabold text-slate-900">${item.en}</div>
+                    <div class="hint-content text-xs sm:text-sm text-slate-600">${item.ru}</div>
+                  </div>
+                </div>
+                <span class="shrink-0 text-xs font-extrabold px-2.5 py-1 rounded-full ${spoken ? 'bg-emerald-100 text-emerald-800' : 'bg-slate-100 text-slate-600'}">
+                  ${spoken ? '✓ Сказано' : 'Вслух'}
+                </span>
+              </div>
+              <div class="text-xs font-semibold text-amber-900 bg-amber-50 border border-amber-200 rounded-xl px-3 py-2">
+                🗣️ ${item.prompt}
+              </div>
+              <div class="flex items-center gap-2">
+                <button type="button" data-card-speak="${item.speak}" class="touch-btn flex-1 py-2 px-3 bg-sky-50 hover:bg-sky-100 text-sky-900 border border-sky-200 font-bold text-xs sm:text-sm">
+                  🔊 Озвучить
+                </button>
+                <button type="button" data-card-pick="${idx}" class="touch-btn py-2 px-3.5 bg-emerald-500 hover:bg-emerald-600 text-white font-bold text-xs sm:text-sm">
+                  В центр
+                </button>
+              </div>
+            `;
+
+            card.querySelector('[data-card-speak]')?.addEventListener('click', () => {
+              speakText(item.speak, 0.94);
+            });
+            card.querySelector('[data-card-pick]')?.addEventListener('click', () => {
+              state.spotlightIndex = idx;
+              saveState();
+              renderWordsSection();
+              speakText(item.speak, 0.94);
+            });
+
+            gridBox.appendChild(card);
+          });
+        }
+
+        applyHintsVisibility();
+      }
+
+      document.getElementById('randomWordBtn')?.addEventListener('click', () => {
+        const topic = getCurrentTopic();
+        if (topic.items.length > 1) {
+          let nextIdx = Math.floor(Math.random() * topic.items.length);
+          if (nextIdx === state.spotlightIndex) {
+            nextIdx = (nextIdx + 1) % topic.items.length;
+          }
+          state.spotlightIndex = nextIdx;
+        } else {
+          state.spotlightIndex = 0;
+        }
+        saveState();
+        renderWordsSection();
+        const picked = topic.items[state.spotlightIndex];
+        if (picked) speakText(picked.speak, 0.95);
+      });
+
+      document.getElementById('autoStreamBtn')?.addEventListener('click', toggleAutoStream);
+
+      // =====================================================================
+      // 5. TAB 2: ЦЕПОЧКА ФРАЗ (Phrase Builder & Speaking)
+      // =====================================================================
+      const chainSentences = [
+        {
+          id: 'ch-1',
+          label: '1. Вижу кота',
+          ru: 'Я вижу красного кота.',
+          hint: 'Сначала «I see», потом «a red cat». Прочитай вслух чётко!',
+          chunks: ['a red cat.', 'I see', 'jump', 'sweet']
+        },
+        {
+          id: 'ch-2',
+          label: '2. Люблю яблоки',
+          ru: 'Я люблю сладкие яблоки.',
+          hint: 'Начни с «I like», затем добавь «sweet apples.».',
+          chunks: ['I like', 'sweet apples.', 'big dog', 'hello']
+        },
+        {
+          id: 'ch-3',
+          label: '3. Умею прыгать',
+          ru: 'Я умею прыгать высоко.',
+          hint: 'Скажи «I can jump high.» бодро и радостно!',
+          chunks: ['jump high.', 'I can', 'red ball', 'good']
+        },
+        {
+          id: 'ch-4',
+          label: '4. Мой пёс',
+          ru: 'Это моя большая собака.',
+          hint: 'Начни с «This is», затем «my big dog.».',
+          chunks: ['my big dog.', 'This is', 'cat', 'blue']
+        }
+      ];
+
+      let chosenChunkIndices = [];
+
+      function getActiveChain() {
+        const idx = ((state.chainIndex % chainSentences.length) + chainSentences.length) % chainSentences.length;
+        state.chainIndex = idx;
+        return chainSentences[idx];
+      }
+
+      function renderChainTab() {
+        const current = getActiveChain();
+        const starterPills = document.getElementById('starterPills');
+        const ruPrompt = document.getElementById('chainRuPrompt');
+        const hintText = document.getElementById('chainHintText');
+        const assemblyBox = document.getElementById('chainAssemblyBox');
+        const poolBox = document.getElementById('chainChunksPool');
+        const statusMsg = document.getElementById('chainStatusMsg');
+
+        if (starterPills) {
+          starterPills.innerHTML = '';
+          chainSentences.forEach((item, idx) => {
+            const active = idx === state.chainIndex;
+            const b = document.createElement('button');
+            b.type = 'button';
+            b.className =
+              'touch-btn px-3.5 py-2 rounded-2xl text-xs sm:text-sm font-bold border-2 ' +
+              (active
+                ? 'bg-sky-500 text-white border-sky-600'
+                : 'bg-white hover:bg-sky-50 text-slate-800 border-slate-200');
+            b.textContent = item.label;
+            b.addEventListener('click', () => {
+              state.chainIndex = idx;
+              chosenChunkIndices = [];
+              saveState();
+              renderChainTab();
+            });
+            starterPills.appendChild(b);
+          });
+        }
+
+        if (ruPrompt) ruPrompt.textContent = current.ru;
+        if (hintText) hintText.textContent = `💡 Подсказка: ${current.hint}`;
+        if (statusMsg) statusMsg.textContent = '';
+
+        if (assemblyBox) {
+          assemblyBox.innerHTML = '';
+          if (chosenChunkIndices.length === 0) {
+            const ph = document.createElement('span');
+            ph.className = 'text-sm text-slate-400';
+            ph.textContent = 'Нажимай на кусочки слов ниже — фраза соберётся здесь...';
+            assemblyBox.appendChild(ph);
+          } else {
+            chosenChunkIndices.forEach((cIdx, pos) => {
+              const word = current.chunks[cIdx];
+              const chip = document.createElement('button');
+              chip.type = 'button';
+              chip.className = 'chunk-btn px-4 py-2 bg-sky-500 text-white border-sky-600';
+              chip.textContent = word;
+              chip.title = 'Нажми, чтобы убрать';
+              chip.addEventListener('click', () => {
+                chosenChunkIndices.splice(pos, 1);
+                renderChainTab();
+              });
+              assemblyBox.appendChild(chip);
+            });
+          }
+        }
+
+        if (poolBox) {
+          poolBox.innerHTML = '';
+          current.chunks.forEach((word, idx) => {
+            const used = chosenChunkIndices.includes(idx);
+            const btn = document.createElement('button');
+            btn.type = 'button';
+            btn.disabled = used;
+            btn.className = 'chunk-btn px-4 py-2.5 ' + (used ? 'used' : 'hover:border-sky-400 hover:bg-sky-50');
+            btn.textContent = word;
+            btn.addEventListener('click', () => {
+              if (used) return;
+              chosenChunkIndices.push(idx);
+              speakText(word, 0.94);
+              renderChainTab();
+            });
+            poolBox.appendChild(btn);
+          });
+        }
+
+        applyHintsVisibility();
+      }
+
+      function getSpokenChainPhrase() {
+        const current = getActiveChain();
+        if (chosenChunkIndices.length > 0) {
+          return chosenChunkIndices.map((i) => current.chunks[i]).join(' ');
+        }
+        return current.chunks.slice(0, 2).join(' ');
+      }
+
+      document.getElementById('chainSpeakNormalBtn')?.addEventListener('click', () => {
+        speakText(getSpokenChainPhrase(), 0.94);
+      });
+
+      document.getElementById('chainSpeakSlowBtn')?.addEventListener('click', () => {
+        speakText(getSpokenChainPhrase(), 0.72);
+      });
+
+      document.getElementById('chainClearBtn')?.addEventListener('click', () => {
+        chosenChunkIndices = [];
+        renderChainTab();
+      });
+
+      document.getElementById('chainNextStarterBtn')?.addEventListener('click', () => {
+        state.chainIndex = (state.chainIndex + 1) % chainSentences.length;
+        chosenChunkIndices = [];
+        saveState();
+        renderChainTab();
+      });
+
+      document.getElementById('chainSpokenBtn')?.addEventListener('click', () => {
+        const current = getActiveChain();
+        const phrase = getSpokenChainPhrase();
+        speakText(phrase, 0.94);
+        awardStar(1);
+        const msgEl = document.getElementById('chainStatusMsg');
+        if (msgEl) {
+          msgEl.textContent = `🎉 Здорово! Ты сказал(а) вслух: «${phrase}». +1 ⭐`;
+        }
+        state.chainIndex = (state.chainIndex + 1) % chainSentences.length;
+        chosenChunkIndices = [];
+        saveState();
+      });
+
+      // =====================================================================
+      // 6. TAB 3: СМЕШНАЯ СЦЕНКА (Funny Mini-Scenes)
+      // =====================================================================
+      const funnyScenes = [
+        {
+          id: 'sc-1',
+          emoji: '😴🐱🍕',
+          title: 'Сонный кот и пицца',
+          setup: 'Кот проснулся, увидел большую пиццу и сонно сказал:',
+          line1En: 'Ooh! Pizza! I am hungry!',
+          line1Ru: 'Ой! Пицца! Я голодный!',
+          line2En: 'One slice, please! Yum!',
+          line2Ru: 'Один кусочек, пожалуйста! Ням!',
+          sillyQuestion: 'Смешной вопрос вслух: что любит кот — пиццу («Pizza!») или книги («Books!»)?',
+          quickAnswers: ['Pizza! Yum!', 'Books!']
+        },
+        {
+          id: 'sc-2',
+          emoji: '🐸🍨🎉',
+          title: 'Лягушка-сладкоежка',
+          setup: 'Зелёная лягушка нашла мороженое и радостно прыгнула:',
+          line1En: 'Ice cream! I am happy!',
+          line1Ru: 'Мороженое! Я счастлива!',
+          line2En: 'Jump, jump! So good!',
+          line2Ru: 'Прыг-прыг! Так вкусно!',
+          sillyQuestion: 'Ответь вслух смешно: лягушка грустная («Sad!») или весёлая («Happy!»)?',
+          quickAnswers: ['Happy! Jump!', 'Sad!']
+        },
+        {
+          id: 'sc-3',
+          emoji: '🤖👟🔍',
+          title: 'Робот ищет башмаки',
+          setup: 'Весёлый робот потерял ботинки и бодро проговорил:',
+          line1En: 'Where are my shoes?',
+          line1Ru: 'Где мои ботинки?',
+          line2En: 'Aha! Two blue shoes!',
+          line2Ru: 'Ага! Два синих ботинка!',
+          sillyQuestion: 'Скажи вслух: сколько ботинок нашёл робот — «Two shoes!» или «Ten cats!»?',
+          quickAnswers: ['Two shoes!', 'Ten cats!']
+        }
+      ];
+
+      function renderSceneTab() {
+        const container = document.getElementById('sceneStageCard');
+        if (!container) return;
+
+        const idx = ((state.sceneIndex % funnyScenes.length) + funnyScenes.length) % funnyScenes.length;
+        state.sceneIndex = idx;
+        const sc = funnyScenes[idx];
+
+        container.innerHTML = `
+          <div class="flex flex-wrap items-center justify-between gap-2">
+            <div class="flex items-center gap-3">
+              <span class="text-4xl sm:text-5xl select-none" aria-hidden="true">${sc.emoji}</span>
+              <div>
+                <div class="text-xs font-bold text-amber-800">Сценка ${idx + 1} из ${funnyScenes.length}</div>
+                <h3 class="text-lg sm:text-2xl font-bold text-slate-900">${sc.title}</h3>
+              </div>
+            </div>
+            <button id="scenePlayAllBtn" type="button" class="touch-btn px-4 py-2 bg-sky-500 hover:bg-sky-600 text-white font-bold text-xs sm:text-sm">
+              🔊 Послушать обе реплики
+            </button>
+          </div>
+
+          <p class="text-sm sm:text-base text-slate-700">${sc.setup}</p>
+
+          <div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
+            <div class="p-4 rounded-2xl bg-white border-2 border-amber-200 space-y-2">
+              <div class="text-xs font-extrabold uppercase text-amber-800">Реплика 1 • Скажи с эмоцией</div>
+              <div class="text-lg sm:text-xl font-extrabold text-slate-900">«${sc.line1En}»</div>
+              <div class="hint-content text-xs sm:text-sm text-slate-600">${sc.line1Ru}</div>
+              <button type="button" data-say-line="${sc.line1En}" class="touch-btn w-full py-2 px-3 bg-amber-50 hover:bg-amber-100 text-amber-950 border border-amber-300 font-bold text-xs sm:text-sm">
+                🔊 Озвучить реплику 1
+              </button>
+            </div>
+
+            <div class="p-4 rounded-2xl bg-white border-2 border-sky-200 space-y-2">
+              <div class="text-xs font-extrabold uppercase text-sky-800">Реплика 2 • Скажи громко и чётко</div>
+              <div class="text-lg sm:text-xl font-extrabold text-slate-900">«${sc.line2En}»</div>
+              <div class="hint-content text-xs sm:text-sm text-slate-600">${sc.line2Ru}</div>
+              <button type="button" data-say-line="${sc.line2En}" class="touch-btn w-full py-2 px-3 bg-sky-50 hover:bg-sky-100 text-sky-950 border border-sky-300 font-bold text-xs sm:text-sm">
+                🔊 Озвучить реплику 2
+              </button>
+            </div>
+          </div>
+
+          <div class="p-4 rounded-2xl bg-emerald-50/80 border border-emerald-200 space-y-3">
+            <div class="text-sm sm:text-base font-extrabold text-slate-900">${sc.sillyQuestion}</div>
+            <div class="flex flex-wrap gap-2.5">
+              ${sc.quickAnswers
+                .map(
+                  (ans) =>
+                    `<button type="button" data-scene-answer="${ans}" class="touch-btn px-4 py-2.5 bg-white hover:bg-emerald-100 text-emerald-950 border-2 border-emerald-300 font-extrabold text-sm">🗣️ Сказать: «${ans}» (+1 ⭐)</button>`
+                )
+                .join('')}
+            </div>
+            <div id="sceneFeedback" class="min-h-[24px] text-sm font-bold text-emerald-800"></div>
+          </div>
+        `;
+
+        document.getElementById('scenePlayAllBtn')?.addEventListener('click', () => {
+          speakText(`${sc.line1En} ${sc.line2En}`, 0.94);
+        });
+
+        container.querySelectorAll('[data-say-line]').forEach((btn) => {
+          btn.addEventListener('click', () => {
+            speakText(btn.getAttribute('data-say-line'), 0.94);
+          });
+        });
+
+        container.querySelectorAll('[data-scene-answer]').forEach((btn) => {
+          btn.addEventListener('click', () => {
+            const spoken = btn.getAttribute('data-scene-answer');
+            speakText(spoken, 0.95);
+            awardStar(1);
+            const fb = document.getElementById('sceneFeedback');
+            if (fb) {
+              fb.textContent = `🎭 Отлично сыграно! Ты сказал(а) вслух: «${spoken}». +1 ⭐`;
+            }
+          });
+        });
+
+        applyHintsVisibility();
+      }
+
+      document.getElementById('prevSceneBtn')?.addEventListener('click', () => {
+        state.sceneIndex = (state.sceneIndex - 1 + funnyScenes.length) % funnyScenes.length;
+        saveState();
+        renderSceneTab();
+      });
+
+      document.getElementById('nextSceneBtn')?.addEventListener('click', () => {
+        state.sceneIndex = (state.sceneIndex + 1) % funnyScenes.length;
+        saveState();
+        renderSceneTab();
+      });
+
+      // =====================================================================
+      // 7. TAB 4: БЫСТРАЯ РЕАКЦИЯ (Speak Fast Game with Timer)
+      // =====================================================================
+      const fastPrompts = [
+        { emoji: '🐸', word: 'frog', speak: 'A green frog!', task: 'Скажи быстро: «A green frog!»', ru: 'зелёная лягушка' },
+        { emoji: '🍎', word: 'apple', speak: 'A red apple!', task: 'Скажи быстро: «A red apple!»', ru: 'красное яблоко' },
+        { emoji: '🐶', word: 'dog', speak: 'A funny dog!', task: 'Скажи быстро: «A funny dog!»', ru: 'забавная собака' },
+        { emoji: '🚂', word: 'train', speak: 'A fast train!', task: 'Скажи быстро: «A fast train!»', ru: 'быстрый поезд' },
+        { emoji: '⭐', word: 'star', speak: 'A bright star!', task: 'Скажи быстро: «A bright star!»', ru: 'яркая звезда' },
+        { emoji: '🐱', word: 'cat', speak: 'My cute cat!', task: 'Скажи быстро: «My cute cat!»', ru: 'мой милый кот' },
+        { emoji: '🍰', word: 'cake', speak: 'Sweet cake!', task: 'Скажи быстро: «Sweet cake!»', ru: 'сладкий торт' },
+        { emoji: '🦘', word: 'jump', speak: 'Jump high!', task: 'Скажи и прыгни: «Jump high!»', ru: 'прыгай высоко' }
+      ];
+
+      const FAST_DURATION_MS = 5000;
+      let fastRemainingMs = FAST_DURATION_MS;
+      let fastIntervalId = null;
+      let currentFastItem = fastPrompts[0];
+
+      function pickNextFastItem(advanceRoundCount = false) {
+        if (advanceRoundCount) {
+          state.fastRound += 1;
+          saveState();
+        }
+        const pool = fastPrompts.filter((p) => !currentFastItem || p.word !== currentFastItem.word);
+        currentFastItem = pool[Math.floor(Math.random() * pool.length)] || fastPrompts[0];
+        fastRemainingMs = FAST_DURATION_MS;
+
+        const roundEl = document.getElementById('fastRoundNum');
+        const comboEl = document.getElementById('fastComboCount');
+        const emojiEl = document.getElementById('fastEmoji');
+        const wordEl = document.getElementById('fastEnglishWord');
+        const taskEl = document.getElementById('fastSpeakingTask');
+        const ruEl = document.getElementById('fastRuHint');
+        const fbEl = document.getElementById('fastFeedback');
+
+        if (roundEl) roundEl.textContent = String(state.fastRound);
+        if (comboEl) comboEl.textContent = String(state.fastCombo);
+        if (emojiEl) emojiEl.textContent = currentFastItem.emoji;
+        if (wordEl) wordEl.textContent = currentFastItem.word;
+        if (taskEl) taskEl.textContent = currentFastItem.task;
+        if (ruEl) ruEl.textContent = `Перевод: ${currentFastItem.ru}`;
+        if (fbEl) fbEl.textContent = '';
+
+        updateFastTimerVisual();
+        applyHintsVisibility();
+      }
+
+      function updateFastTimerVisual() {
+        const label = document.getElementById('fastTimerLabel');
+        const bar = document.getElementById('fastTimerBar');
+        const secs = Math.max(0, fastRemainingMs / 1000).toFixed(1);
+        const pct = Math.max(0, Math.min(100, (fastRemainingMs / FAST_DURATION_MS) * 100));
+
+        if (label) label.textContent = `${secs}с`;
+        if (bar) bar.style.width = `${pct}%`;
+      }
+
+      function stopFastTimer() {
+        if (fastIntervalId) {
+          clearInterval(fastIntervalId);
+          fastIntervalId = null;
+        }
+      }
+
+      function startFastTimer() {
+        stopFastTimer();
+        fastRemainingMs = FAST_DURATION_MS;
+        updateFastTimerVisual();
+
+        let lastTick = Date.now();
+        fastIntervalId = setInterval(() => {
+          const now = Date.now();
+          const dt = now - lastTick;
+          lastTick = now;
+          fastRemainingMs -= dt;
+
+          if (fastRemainingMs <= 0) {
+            fastRemainingMs = 0;
+            updateFastTimerVisual();
+            state.fastCombo = 0;
+            saveState();
+            const comboEl = document.getElementById('fastComboCount');
+            if (comboEl) comboEl.textContent = '0';
+            const fbEl = document.getElementById('fastFeedback');
+            if (fbEl) {
+              fbEl.className = 'min-h-[26px] text-sm font-bold text-amber-800';
+              fbEl.textContent = 'Время вышло — лови новое слово и говори бодро!';
+            }
+            pickNextFastItem(true);
+            lastTick = Date.now();
+          } else {
+            updateFastTimerVisual();
+          }
+        }, 100);
+      }
+
+      document.getElementById('fastListenBtn')?.addEventListener('click', () => {
+        if (currentFastItem) speakText(currentFastItem.speak, 0.98);
+      });
+
+      document.getElementById('fastSaidBtn')?.addEventListener('click', () => {
+        if (currentFastItem) speakText(currentFastItem.speak, 0.98);
+        state.fastCombo += 1;
+        saveState();
+        awardStar(1);
+        const fbEl = document.getElementById('fastFeedback');
+        if (fbEl) {
+          fbEl.className = 'min-h-[26px] text-sm font-bold text-emerald-700';
+          fbEl.textContent = `⚡ Супер-скорость! «${currentFastItem.speak}» сказано! +1 ⭐`;
+        }
+        pickNextFastItem(true);
+        if (state.activeTab === 'fast') startFastTimer();
+      });
+
+      document.getElementById('fastSkipBtn')?.addEventListener('click', () => {
+        pickNextFastItem(true);
+        if (state.activeTab === 'fast') startFastTimer();
+      });
+
+      // =====================================================================
+      // 8. RESET SCORE (Two-tap inline confirmation, no confirm() or alert())
+      // =====================================================================
+      const resetScoreBtn = document.getElementById('resetScoreBtn');
+      let awaitingReset = false;
+      let resetTimeout = null;
+
+      if (resetScoreBtn) {
+        resetScoreBtn.addEventListener('click', () => {
+          if (!awaitingReset) {
+            awaitingReset = true;
+            resetScoreBtn.textContent = 'Точно сбросить?';
+            resetScoreBtn.className = 'touch-btn px-3.5 py-2 rounded-2xl bg-rose-500 hover:bg-rose-600 text-white border border-rose-600 font-bold text-xs sm:text-sm';
+
+            clearTimeout(resetTimeout);
+            resetTimeout = setTimeout(() => {
+              awaitingReset = false;
+              resetScoreBtn.textContent = 'Сбросить счёт';
+              resetScoreBtn.className = 'touch-btn px-3.5 py-2 rounded-2xl bg-slate-100 hover:bg-slate-200 text-slate-700 border border-slate-200 font-semibold text-xs sm:text-sm';
+            }, 3500);
+            return;
+          }
+
+          clearTimeout(resetTimeout);
+          awaitingReset = false;
+          resetScoreBtn.textContent = 'Сбросить счёт';
+          resetScoreBtn.className = 'touch-btn px-3.5 py-2 rounded-2xl bg-slate-100 hover:bg-slate-200 text-slate-700 border border-slate-200 font-semibold text-xs sm:text-sm';
+
+          stopAutoStream();
+          state = {
+            ...defaultState,
+            activeTab: state.activeTab,
+            hintsEnabled: state.hintsEnabled,
+            selectedTopic: state.selectedTopic
+          };
+          chosenChunkIndices = [];
+          saveState();
+
+          renderStarsCounter(false);
+          renderWordsSection();
+          renderChainTab();
+          renderSceneTab();
+          pickNextFastItem(false);
+          if (state.activeTab === 'fast') startFastTimer();
+        });
+      }
+
+      // =====================================================================
+      // 9. INITIALIZE ALL VIEWS
+      // =====================================================================
+      renderStarsCounter(false);
+      renderWordsSection();
+      renderChainTab();
+      renderSceneTab();
+      pickNextFastItem(false);
+      applyHintsVisibility();
+      setActiveTab(state.activeTab);
+    })();
+  </script>
+</body>
+</html>

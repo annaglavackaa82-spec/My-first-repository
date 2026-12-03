@@ -1,0 +1,1889 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>English inside out • Education with Brave — 5–6 класс</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600;700&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      --bg-cream: #FFFDF7;
+      --bg-slate: #F3F6FD;
+      --ink-primary: #1E293B;
+      --ink-muted: #475569;
+    }
+
+    * {
+      box-sizing: border-box;
+      -webkit-tap-highlight-color: transparent;
+    }
+
+    html, body {
+      margin: 0;
+      padding: 0;
+      max-width: 100vw;
+      overflow-x: hidden;
+      font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+      color: var(--ink-primary);
+      background:
+        radial-gradient(circle at 10% 8%, rgba(245, 158, 11, 0.15), transparent 36%),
+        radial-gradient(circle at 92% 10%, rgba(99, 102, 241, 0.14), transparent 38%),
+        radial-gradient(circle at 50% 96%, rgba(16, 185, 129, 0.12), transparent 45%),
+        linear-gradient(180deg, var(--bg-cream) 0%, var(--bg-slate) 100%);
+      min-height: 100vh;
+    }
+
+    h1, h2, h3, .font-display {
+      font-family: 'Fredoka', 'Inter', sans-serif;
+      letter-spacing: -0.01em;
+    }
+
+    .card-panel {
+      background: #FFFFFF;
+      border-radius: 22px;
+      border: 2px solid #E2E8F0;
+      box-shadow: 0 10px 24px -14px rgba(15, 23, 42, 0.10);
+    }
+
+    .tap-btn {
+      min-height: 48px;
+      border-radius: 16px;
+      transition: transform 0.12s ease, background-color 0.15s ease, border-color 0.15s ease, box-shadow 0.15s ease;
+      touch-action: manipulation;
+    }
+
+    .tap-btn:active {
+      transform: scale(0.97);
+    }
+
+    .tab-btn {
+      min-height: 54px;
+      border-radius: 18px;
+      border: 2px solid transparent;
+      transition: all 0.15s ease;
+      touch-action: manipulation;
+    }
+
+    .tab-btn[aria-selected="true"] {
+      transform: translateY(-2px);
+      box-shadow: 0 10px 20px -10px rgba(15, 23, 42, 0.25);
+    }
+
+    .word-chip {
+      min-height: 48px;
+      border-radius: 15px;
+      border: 2px solid #CBD5E1;
+      background: #FFFFFF;
+      font-weight: 800;
+      font-size: 0.98rem;
+      transition: transform 0.12s ease, background-color 0.15s ease, border-color 0.15s ease;
+      touch-action: manipulation;
+    }
+
+    .word-chip:active {
+      transform: scale(0.96);
+    }
+
+    .word-chip.used {
+      opacity: 0.36;
+      border-style: dashed;
+    }
+
+    @keyframes fadeSlideUp {
+      from { opacity: 0; transform: translateY(8px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+
+    .panel-enter {
+      animation: fadeSlideUp 0.22s ease-out forwards;
+    }
+
+    @keyframes starBounce {
+      0%, 100% { transform: scale(1); }
+      45% { transform: scale(1.08); }
+    }
+
+    .star-bounce {
+      animation: starBounce 0.32s ease;
+    }
+  </style>
+</head>
+<body class="pb-12">
+  <div class="mx-auto w-full max-w-4xl px-3.5 sm:px-6 pt-4 sm:pt-6">
+
+    <!-- Top Header: Brand, Grade 5-6 Badge, Stars, Global Hints/Translation Toggle, Reset -->
+    <header class="card-panel p-4 sm:p-5 mb-4">
+      <div class="flex flex-col lg:flex-row lg:items-center lg:justify-between gap-3.5">
+        <div class="flex items-start sm:items-center gap-3 min-w-0">
+          <!-- Brand Fox Emblem -->
+          <div class="shrink-0 w-13 h-13 sm:w-14 sm:h-14 rounded-2xl bg-gradient-to-br from-indigo-600 via-violet-500 to-amber-400 flex items-center justify-center shadow-md border-2 border-indigo-200" aria-hidden="true">
+            <svg width="36" height="36" viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <path d="M9 14L13.5 6.5L19 13H21L26.5 6.5L31 14C33 17.5 32.5 22.5 29 26.5C26.5 29.5 23.5 31.5 20 31.5C16.5 31.5 13.5 29.5 11 26.5C7.5 22.5 7 17.5 9 14Z" fill="#EEF2FF"/>
+              <path d="M10.5 14L14 8L18.2 13.5H21.8L26 8L29.5 14C31 17 30.5 21.5 27.5 25C25.5 27.4 22.8 29 20 29C17.2 29 14.5 27.4 12.5 25C9.5 21.5 9 17 10.5 14Z" fill="#4F46E5"/>
+              <circle cx="15.5" cy="18" r="2.1" fill="#0F172A"/>
+              <circle cx="24.5" cy="18" r="2.1" fill="#0F172A"/>
+              <circle cx="16.2" cy="17.3" r="0.75" fill="#FFFFFF"/>
+              <circle cx="25.2" cy="17.3" r="0.75" fill="#FFFFFF"/>
+              <path d="M16 24.5C17.6 26.8 22.4 26.8 24 24.5" stroke="#EEF2FF" stroke-width="2.2" stroke-linecap="round"/>
+            </svg>
+          </div>
+
+          <div class="min-w-0">
+            <div class="flex flex-wrap items-center gap-1.5 mb-1">
+              <span class="inline-flex items-center px-2.5 py-0.5 rounded-full text-xs font-extrabold bg-indigo-100 text-indigo-900 border border-indigo-200">
+                5–6 класс • 11–12 лет
+              </span>
+              <span class="inline-flex items-center px-2.5 py-0.5 rounded-full text-xs font-semibold bg-amber-100 text-amber-900 border border-amber-200">
+                Уверенный переход
+              </span>
+            </div>
+            <h1 class="text-lg sm:text-2xl font-bold text-slate-900 leading-tight break-words">
+              English inside out <span class="text-indigo-500">•</span> Education with Brave
+            </h1>
+            <p class="text-xs sm:text-sm text-slate-600 mt-0.5">
+              Прошлое и настоящее, количество, советы и правила, экспедиция по дневнику и разговорная речь вслух.
+            </p>
+          </div>
+        </div>
+
+        <!-- Right Controls: Подсказки и перевод, Звёзды, Сброс -->
+        <div class="flex flex-wrap items-center justify-between sm:justify-end gap-2 pt-2 lg:pt-0 border-t lg:border-t-0 border-slate-100">
+          <button
+            id="globalHintsBtn"
+            type="button"
+            aria-pressed="true"
+            class="tap-btn px-3.5 py-2 rounded-2xl bg-amber-100 hover:bg-amber-200 text-amber-950 border border-amber-300 font-bold text-xs sm:text-sm"
+          >
+            💡 Подсказки и перевод: ВКЛ
+          </button>
+
+          <div id="starCounterBadge" class="inline-flex items-center gap-1.5 px-3.5 py-2 rounded-2xl bg-indigo-50 border-2 border-indigo-300 text-indigo-950 font-extrabold text-xs sm:text-sm">
+            <span class="text-base leading-none" aria-hidden="true">⭐</span>
+            <span>Звёзды: <span id="starCounterNum">0</span></span>
+          </div>
+
+          <button
+            id="resetProgressBtn"
+            type="button"
+            class="tap-btn px-3.5 py-2 rounded-2xl bg-slate-100 hover:bg-slate-200 text-slate-700 border border-slate-200 font-semibold text-xs sm:text-sm"
+          >
+            Сбросить прогресс
+          </button>
+        </div>
+      </div>
+
+      <!-- Safe Fallback Notice when speechSynthesis is unavailable -->
+      <div id="speechFallbackNotice" class="hidden mt-3 px-3.5 py-2.5 rounded-2xl bg-sky-50 border border-sky-200 text-xs sm:text-sm text-sky-900">
+        Озвучка на этом устройстве сейчас недоступна или выключена — смело читай фразы вслух сам(а) и опирайся на подсказки и перевод!
+      </div>
+    </header>
+
+    <!-- 4 Main Section Tabs -->
+    <nav aria-label="Разделы 5–6 класса" role="tablist" class="grid grid-cols-2 sm:grid-cols-4 gap-2.5 sm:gap-3 mb-5">
+      <button
+        id="tab-grammar"
+        role="tab"
+        aria-selected="true"
+        aria-controls="panel-grammar"
+        type="button"
+        data-tab="grammar"
+        class="tab-btn tap-btn flex items-center justify-center gap-2 px-3 py-3 font-bold text-sm sm:text-base bg-indigo-600 text-white"
+      >
+        <span class="text-lg leading-none" aria-hidden="true">📘</span>
+        <span>Грамматика</span>
+      </button>
+
+      <button
+        id="tab-games"
+        role="tab"
+        aria-selected="false"
+        aria-controls="panel-games"
+        type="button"
+        data-tab="games"
+        class="tab-btn tap-btn flex items-center justify-center gap-2 px-3 py-3 font-bold text-sm sm:text-base bg-white text-slate-800 border-slate-200 hover:border-amber-300"
+      >
+        <span class="text-lg leading-none" aria-hidden="true">🎮</span>
+        <span>Игры</span>
+      </button>
+
+      <button
+        id="tab-quest"
+        role="tab"
+        aria-selected="false"
+        aria-controls="panel-quest"
+        type="button"
+        data-tab="quest"
+        class="tab-btn tap-btn flex items-center justify-center gap-2 px-3 py-3 font-bold text-sm sm:text-base bg-white text-slate-800 border-slate-200 hover:border-violet-300"
+      >
+        <span class="text-lg leading-none" aria-hidden="true">📓</span>
+        <span>Квест</span>
+      </button>
+
+      <button
+        id="tab-speaking"
+        role="tab"
+        aria-selected="false"
+        aria-controls="panel-speaking"
+        type="button"
+        data-tab="speaking"
+        class="tab-btn tap-btn flex items-center justify-center gap-2 px-3 py-3 font-bold text-sm sm:text-base bg-white text-slate-800 border-slate-200 hover:border-emerald-300"
+      >
+        <span class="text-lg leading-none" aria-hidden="true">💬</span>
+        <span>Разговорный</span>
+      </button>
+    </nav>
+
+    <!-- ===================================================================== -->
+    <!-- TAB 1: ГРАММАТИКА (4 Core 5–6 Grade Topics)                          -->
+    <!-- ===================================================================== -->
+    <section id="panel-grammar" role="tabpanel" aria-labelledby="tab-grammar" class="space-y-5 panel-enter">
+
+      <!-- Topic 1: Past Simple -->
+      <article class="card-panel p-4 sm:p-6 space-y-4">
+        <div class="flex flex-wrap items-center justify-between gap-2">
+          <div>
+            <span class="inline-block text-xs font-extrabold uppercase tracking-wider px-2.5 py-0.5 rounded-full bg-indigo-100 text-indigo-900 mb-1">
+              Тема 1 • Прошедшее завершённое время
+            </span>
+            <h2 class="text-xl sm:text-2xl font-bold text-slate-900">Past Simple: правильные глаголы (-ed) и неправильные</h2>
+          </div>
+          <button
+            type="button"
+            data-toggle-panel="hint-top1"
+            class="tap-btn px-3.5 py-2 rounded-xl bg-amber-100 hover:bg-amber-200 text-amber-950 border border-amber-300 text-xs sm:text-sm font-bold"
+          >
+            💡 Подсказка
+          </button>
+        </div>
+
+        <p class="text-sm sm:text-base text-slate-700 leading-relaxed">
+          <strong>Past Simple</strong> описывает законченное действие в прошлом. Правильные глаголы получают окончание <strong>-ed</strong> (<em>played, visited, walked</em>), а неправильные меняют форму целиком: <strong>go → went</strong>, <strong>see → saw</strong>, <strong>have → had</strong>, <strong>do → did</strong>, <strong>take → took</strong>, <strong>come → came</strong>, <strong>make → made</strong>. В отрицании и вопросе появляется помощник <strong>did / didn't</strong>, и глагол возвращается в начальную форму (<strong>didn't go</strong>, <strong>Did she see...?</strong>)!
+        </p>
+
+        <div id="hint-top1" class="hidden p-3.5 rounded-2xl bg-amber-50 border-2 border-amber-200 text-xs sm:text-sm text-amber-950">
+          <strong>Формулы и пары:</strong>
+          <ul class="list-disc pl-5 mt-1 space-y-1">
+            <li><strong>+</strong> <em>I walked / She went / We saw / He had / They did / I took / She came / We made</em>.</li>
+            <li><strong>−</strong> <em>didn't + начальная форма</em>: <strong>didn't go</strong>, <strong>didn't see</strong>.</li>
+            <li><strong>?</strong> <em>Did + герой + начальная форма?</em>: <strong>Did you take...?</strong></li>
+          </ul>
+        </div>
+
+        <div class="grid grid-cols-1 sm:grid-cols-3 gap-3">
+          <div class="p-3.5 rounded-2xl bg-indigo-50/70 border border-indigo-200 space-y-2">
+            <div class="text-xs font-bold text-indigo-900">Неправильный глагол (+)</div>
+            <div class="text-base font-extrabold text-slate-900">We went to the museum and saw old maps.</div>
+            <div class="hint-item text-xs text-slate-600">Мы ходили в музей и видели старинные карты.</div>
+            <div class="flex gap-1.5">
+              <button type="button" data-speak="We went to the museum and saw old maps." data-rate="0.95" class="tap-btn flex-1 py-1.5 px-2.5 bg-white hover:bg-indigo-100 text-indigo-950 border border-indigo-300 text-xs font-bold">🔊 Озвучить</button>
+              <button type="button" data-speak="We went to the museum and saw old maps." data-rate="0.72" class="tap-btn py-1.5 px-2.5 bg-white hover:bg-indigo-100 text-indigo-950 border border-indigo-300 text-xs font-bold">🐢</button>
+            </div>
+          </div>
+
+          <div class="p-3.5 rounded-2xl bg-violet-50/70 border border-violet-200 space-y-2">
+            <div class="text-xs font-bold text-violet-900">Отрицание (didn't)</div>
+            <div class="text-base font-extrabold text-slate-900">He didn't take his umbrella yesterday.</div>
+            <div class="hint-item text-xs text-slate-600">Он не взял свой зонт вчера.</div>
+            <div class="flex gap-1.5">
+              <button type="button" data-speak="He didn't take his umbrella yesterday." data-rate="0.95" class="tap-btn flex-1 py-1.5 px-2.5 bg-white hover:bg-violet-100 text-violet-950 border border-violet-300 text-xs font-bold">🔊 Озвучить</button>
+              <button type="button" data-speak="He didn't take his umbrella yesterday." data-rate="0.72" class="tap-btn py-1.5 px-2.5 bg-white hover:bg-violet-100 text-violet-950 border border-violet-300 text-xs font-bold">🐢</button>
+            </div>
+          </div>
+
+          <div class="p-3.5 rounded-2xl bg-sky-50/70 border border-sky-200 space-y-2">
+            <div class="text-xs font-bold text-sky-900">Вопрос (Did...?)</div>
+            <div class="text-base font-extrabold text-slate-900">Did she make a cake last Sunday?</div>
+            <div class="hint-item text-xs text-slate-600">Она испекла торт в прошлое воскресенье?</div>
+            <div class="flex gap-1.5">
+              <button type="button" data-speak="Did she make a cake last Sunday?" data-rate="0.95" class="tap-btn flex-1 py-1.5 px-2.5 bg-white hover:bg-sky-100 text-sky-950 border border-sky-300 text-xs font-bold">🔊 Озвучить</button>
+              <button type="button" data-speak="Did she make a cake last Sunday?" data-rate="0.72" class="tap-btn py-1.5 px-2.5 bg-white hover:bg-sky-100 text-sky-950 border border-sky-300 text-xs font-bold">🐢</button>
+            </div>
+          </div>
+        </div>
+
+        <div id="practice-top1" class="space-y-3 pt-1"></div>
+      </article>
+
+      <!-- Topic 2: Past Simple vs. Present Continuous / Present Simple -->
+      <article class="card-panel p-4 sm:p-6 space-y-4">
+        <div class="flex flex-wrap items-center justify-between gap-2">
+          <div>
+            <span class="inline-block text-xs font-extrabold uppercase tracking-wider px-2.5 py-0.5 rounded-full bg-amber-100 text-amber-900 mb-1">
+              Тема 2 • Сравнение времён и маркеры времени
+            </span>
+            <h2 class="text-xl sm:text-2xl font-bold text-slate-900">Past Simple vs. Present Continuous / Present Simple</h2>
+          </div>
+          <button
+            type="button"
+            data-toggle-panel="hint-top2"
+            class="tap-btn px-3.5 py-2 rounded-xl bg-amber-100 hover:bg-amber-200 text-amber-950 border border-amber-300 text-xs sm:text-sm font-bold"
+          >
+            💡 Подсказка
+          </button>
+        </div>
+
+        <p class="text-sm sm:text-base text-slate-700 leading-relaxed">
+          Маркеры времени подсказывают, какое время выбрать: <strong>yesterday</strong>, <strong>last week</strong> → прошлое (<strong>Past Simple</strong>); <strong>now</strong>, <strong>at the moment</strong> → прямо сейчас (<strong>Present Continuous: am/is/are + V-ing</strong>); <strong>every day</strong>, <strong>always</strong> → регулярность (<strong>Present Simple</strong>).
+        </p>
+
+        <div id="hint-top2" class="hidden p-3.5 rounded-2xl bg-amber-50 border-2 border-amber-200 text-xs sm:text-sm text-amber-950">
+          <strong>Ориентиры:</strong> <em>yesterday / last week</em> → went / played; <em>now</em> → am/is/are going/playing; <em>every day</em> → go/goes / play/plays.
+        </div>
+
+        <div class="grid grid-cols-1 sm:grid-cols-3 gap-3">
+          <div class="p-3.5 rounded-2xl bg-amber-50/70 border border-amber-200 space-y-2">
+            <div class="text-xs font-bold text-amber-900">Past Simple (last week)</div>
+            <div class="text-base font-extrabold text-slate-900">I came home late last week.</div>
+            <div class="hint-item text-xs text-slate-600">На прошлой неделе я пришёл домой поздно.</div>
+            <div class="flex gap-1.5">
+              <button type="button" data-speak="I came home late last week." data-rate="0.95" class="tap-btn flex-1 py-1.5 px-2.5 bg-white hover:bg-amber-100 text-amber-950 border border-amber-300 text-xs font-bold">🔊 Озвучить</button>
+              <button type="button" data-speak="I came home late last week." data-rate="0.72" class="tap-btn py-1.5 px-2.5 bg-white hover:bg-amber-100 text-amber-950 border border-amber-300 text-xs font-bold">🐢</button>
+            </div>
+          </div>
+
+          <div class="p-3.5 rounded-2xl bg-emerald-50/70 border border-emerald-200 space-y-2">
+            <div class="text-xs font-bold text-emerald-900">Present Continuous (now)</div>
+            <div class="text-base font-extrabold text-slate-900">They are doing a project now.</div>
+            <div class="hint-item text-xs text-slate-600">Сейчас они делают проект.</div>
+            <div class="flex gap-1.5">
+              <button type="button" data-speak="They are doing a project now." data-rate="0.95" class="tap-btn flex-1 py-1.5 px-2.5 bg-white hover:bg-emerald-100 text-emerald-950 border border-emerald-300 text-xs font-bold">🔊 Озвучить</button>
+              <button type="button" data-speak="They are doing a project now." data-rate="0.72" class="tap-btn py-1.5 px-2.5 bg-white hover:bg-emerald-100 text-emerald-950 border border-emerald-300 text-xs font-bold">🐢</button>
+            </div>
+          </div>
+
+          <div class="p-3.5 rounded-2xl bg-sky-50/70 border border-sky-200 space-y-2">
+            <div class="text-xs font-bold text-sky-900">Present Simple (every day)</div>
+            <div class="text-base font-extrabold text-slate-900">She has tea every day.</div>
+            <div class="hint-item text-xs text-slate-600">Она пьёт чай каждый день.</div>
+            <div class="flex gap-1.5">
+              <button type="button" data-speak="She has tea every day." data-rate="0.95" class="tap-btn flex-1 py-1.5 px-2.5 bg-white hover:bg-sky-100 text-sky-950 border border-sky-300 text-xs font-bold">🔊 Озвучить</button>
+              <button type="button" data-speak="She has tea every day." data-rate="0.72" class="tap-btn py-1.5 px-2.5 bg-white hover:bg-sky-100 text-sky-950 border border-sky-300 text-xs font-bold">🐢</button>
+            </div>
+          </div>
+        </div>
+
+        <div id="practice-top2" class="space-y-3 pt-1"></div>
+      </article>
+
+      <!-- Topic 3: Countable / Uncountable & Quantifiers -->
+      <article class="card-panel p-4 sm:p-6 space-y-4">
+        <div class="flex flex-wrap items-center justify-between gap-2">
+          <div>
+            <span class="inline-block text-xs font-extrabold uppercase tracking-wider px-2.5 py-0.5 rounded-full bg-emerald-100 text-emerald-900 mb-1">
+              Тема 3 • Исчисляемые, неисчисляемые и количество
+            </span>
+            <h2 class="text-xl sm:text-2xl font-bold text-slate-900">some, any, much, many, a lot of, a few, a little</h2>
+          </div>
+          <button
+            type="button"
+            data-toggle-panel="hint-top3"
+            class="tap-btn px-3.5 py-2 rounded-xl bg-amber-100 hover:bg-amber-200 text-amber-950 border border-amber-300 text-xs sm:text-sm font-bold"
+          >
+            💡 Подсказка
+          </button>
+        </div>
+
+        <p class="text-sm sm:text-base text-slate-700 leading-relaxed">
+          Предметы, которые можно посчитать поштучно (<em>apples, books, friends</em>), — исчисляемые. То, что измеряется как масса или жидкость (<em>water, milk, cheese, time, money</em>), — неисчисляемые. Для количества выбираем: <strong>some</strong> (в утверждениях и вежливых предложениях), <strong>any</strong> (в отрицаниях и вопросах), <strong>many / a few</strong> (с исчисляемыми во множественном), <strong>much / a little</strong> (с неисчисляемыми), <strong>a lot of</strong> (много — универсально!).
+        </p>
+
+        <div id="hint-top3" class="hidden p-3.5 rounded-2xl bg-amber-50 border-2 border-amber-200 text-xs sm:text-sm text-amber-950">
+          <strong>Быстрая схема:</strong>
+          <ul class="list-disc pl-5 mt-1 space-y-1">
+            <li><strong>many / a few</strong> → можно посчитать (<em>many apples, a few minutes</em>).</li>
+            <li><strong>much / a little</strong> → нельзя посчитать поштучно (<em>much water, a little sugar</em>).</li>
+            <li><strong>some</strong> (+) / <strong>any</strong> (−, ?).</li>
+          </ul>
+        </div>
+
+        <div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
+          <div class="p-3.5 rounded-2xl bg-emerald-50/70 border border-emerald-200 space-y-2">
+            <div class="text-xs font-bold text-emerald-900">some / any / a lot of</div>
+            <div class="text-base font-extrabold text-slate-900">We have some berries, a lot of juice, and aren't any cookies.</div>
+            <div class="hint-item text-xs text-slate-600">У нас есть немного ягод, много сока и нет никакого печенья.</div>
+            <div class="flex gap-1.5">
+              <button type="button" data-speak="We have some berries and a lot of juice, but we haven't got any cookies." data-rate="0.95" class="tap-btn flex-1 py-1.5 px-2.5 bg-white hover:bg-emerald-100 text-emerald-950 border border-emerald-300 text-xs font-bold">🔊 Озвучить</button>
+              <button type="button" data-speak="We have some berries and a lot of juice, but we haven't got any cookies." data-rate="0.72" class="tap-btn py-1.5 px-2.5 bg-white hover:bg-emerald-100 text-emerald-950 border border-emerald-300 text-xs font-bold">🐢</button>
+            </div>
+          </div>
+
+          <div class="p-3.5 rounded-2xl bg-teal-50/70 border border-teal-200 space-y-2">
+            <div class="text-xs font-bold text-teal-900">many / a few vs. much / a little</div>
+            <div class="text-base font-extrabold text-slate-900">How many apples? A few. How much milk? A little.</div>
+            <div class="hint-item text-xs text-slate-600">Сколько яблок? Немного. Сколько молока? Чуть-чуть.</div>
+            <div class="flex gap-1.5">
+              <button type="button" data-speak="How many apples? A few. How much milk? A little." data-rate="0.95" class="tap-btn flex-1 py-1.5 px-2.5 bg-white hover:bg-teal-100 text-teal-950 border border-teal-300 text-xs font-bold">🔊 Озвучить</button>
+              <button type="button" data-speak="How many apples? A few. How much milk? A little." data-rate="0.72" class="tap-btn py-1.5 px-2.5 bg-white hover:bg-teal-100 text-teal-950 border border-teal-300 text-xs font-bold">🐢</button>
+            </div>
+          </div>
+        </div>
+
+        <div id="practice-top3" class="space-y-3 pt-1"></div>
+      </article>
+
+      <!-- Topic 4: Modal Verbs & Comparison / Adverbs -->
+      <article class="card-panel p-4 sm:p-6 space-y-4">
+        <div class="flex flex-wrap items-center justify-between gap-2">
+          <div>
+            <span class="inline-block text-xs font-extrabold uppercase tracking-wider px-2.5 py-0.5 rounded-full bg-violet-100 text-violet-900 mb-1">
+              Тема 4 • Советы, правила, сравнения и наречия
+            </span>
+            <h2 class="text-xl sm:text-2xl font-bold text-slate-900">have to / should / must, степени сравнения и наречия</h2>
+          </div>
+          <button
+            type="button"
+            data-toggle-panel="hint-top4"
+            class="tap-btn px-3.5 py-2 rounded-xl bg-amber-100 hover:bg-amber-200 text-amber-950 border border-amber-300 text-xs sm:text-sm font-bold"
+          >
+            💡 Подсказка
+          </button>
+        </div>
+
+        <p class="text-sm sm:text-base text-slate-700 leading-relaxed">
+          <strong>Should</strong> — дружеский совет («стоит / лучше бы»). <strong>Have to / must</strong> — обязанность или строгое правило («приходится / нужно»). В степенях сравнения запоминаем особые пары: <strong>good → better → the best</strong> (хороший → лучше → самый лучший) и <strong>bad → worse → the worst</strong> (плохой → хуже → самый плохой). А наречия показывают, <em>как</em> сделано действие: <strong>quickly</strong> (быстро), <strong>carefully</strong> (осторожно/внимательно), <strong>well</strong> (хорошо).
+        </p>
+
+        <div id="hint-top4" class="hidden p-3.5 rounded-2xl bg-amber-50 border-2 border-amber-200 text-xs sm:text-sm text-amber-950">
+          <strong>Важно:</strong> Не говорим <em>«more better»</em> — сразу <strong>better / the best</strong>! И <em>«worse / the worst»</em> — для «плохой». Наречия отвечают на вопрос «как?»: <em>speak clearly, do it carefully, play well</em>.
+        </div>
+
+        <div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
+          <div class="p-3.5 rounded-2xl bg-violet-50/70 border border-violet-200 space-y-2">
+            <div class="text-xs font-bold text-violet-900">Совет и правило (should / have to / must)</div>
+            <div class="text-base font-extrabold text-slate-900">You should rest. We have to finish on time.</div>
+            <div class="hint-item text-xs text-slate-600">Тебе стоит отдохнуть. Нам нужно/приходится закончить вовремя.</div>
+            <div class="flex gap-1.5">
+              <button type="button" data-speak="You should rest. We have to finish on time." data-rate="0.95" class="tap-btn flex-1 py-1.5 px-2.5 bg-white hover:bg-violet-100 text-violet-950 border border-violet-300 text-xs font-bold">🔊 Озвучить</button>
+              <button type="button" data-speak="You should rest. We have to finish on time." data-rate="0.72" class="tap-btn py-1.5 px-2.5 bg-white hover:bg-violet-100 text-violet-950 border border-violet-300 text-xs font-bold">🐢</button>
+            </div>
+          </div>
+
+          <div class="p-3.5 rounded-2xl bg-fuchsia-50/70 border border-fuchsia-200 space-y-2">
+            <div class="text-xs font-bold text-fuchsia-900">Сравнение и наречия</div>
+            <div class="text-base font-extrabold text-slate-900">Today is better than yesterday. Read carefully and speak well!</div>
+            <div class="hint-item text-xs text-slate-600">Сегодня лучше, чем вчера. Читай внимательно и говори хорошо!</div>
+            <div class="flex gap-1.5">
+              <button type="button" data-speak="Today is better than yesterday. Read carefully and speak well!" data-rate="0.95" class="tap-btn flex-1 py-1.5 px-2.5 bg-white hover:bg-fuchsia-100 text-fuchsia-950 border border-fuchsia-300 text-xs font-bold">🔊 Озвучить</button>
+              <button type="button" data-speak="Today is better than yesterday. Read carefully and speak well!" data-rate="0.72" class="tap-btn py-1.5 px-2.5 bg-white hover:bg-fuchsia-100 text-fuchsia-950 border border-fuchsia-300 text-xs font-bold">🐢</button>
+            </div>
+          </div>
+        </div>
+
+        <div id="practice-top4" class="space-y-3 pt-1"></div>
+      </article>
+    </section>
+
+    <!-- ===================================================================== -->
+    <!-- TAB 2: ИГРЫ (3 Clean Interactive Mini-Games)                        -->
+    <!-- ===================================================================== -->
+    <section id="panel-games" role="tabpanel" aria-labelledby="tab-games" class="hidden space-y-6 panel-enter">
+
+      <!-- Game 1: Прошлое или сейчас? -->
+      <article class="card-panel p-4 sm:p-6 space-y-4">
+        <div class="flex flex-wrap items-center justify-between gap-2">
+          <div>
+            <span class="inline-block text-xs font-extrabold uppercase tracking-wider px-2.5 py-0.5 rounded-full bg-indigo-100 text-indigo-900 mb-1">
+              Игра 1 • Времена и маркеры
+            </span>
+            <h2 class="text-xl sm:text-2xl font-bold text-slate-900">Прошлое или сейчас?</h2>
+            <p class="text-xs sm:text-sm text-slate-600">
+              Выбери верную форму глагола или маркер времени и набери больше звёзд!
+            </p>
+          </div>
+          <div class="flex items-center gap-2">
+            <span class="px-3 py-1.5 rounded-xl bg-indigo-50 border border-indigo-200 text-xs font-extrabold text-indigo-950">
+              Счёт игры: <span id="g1ScoreVal">0</span> • Раунд <span id="g1RoundVal">1 / 6</span>
+            </span>
+            <button type="button" data-toggle-panel="hint-g1-game" class="tap-btn px-3 py-2 rounded-xl bg-amber-100 hover:bg-amber-200 text-amber-950 border border-amber-300 text-xs font-bold">
+              💡 Подсказка
+            </button>
+          </div>
+        </div>
+
+        <div id="hint-g1-game" class="hidden p-3.5 rounded-2xl bg-amber-50 border-2 border-amber-200 text-xs sm:text-sm text-amber-950">
+          <strong>Как выбрать:</strong> Если есть <em>yesterday / last week</em> — берём прошлое (<em>went, saw, played</em>). Если <em>now / right now</em> — берём <em>am/is/are + -ing</em>. Если <em>every day</em> — настоящее регулярное.
+        </div>
+
+        <div id="game1Arena" class="p-4 sm:p-5 rounded-3xl bg-indigo-50/50 border-2 border-indigo-200 space-y-4"></div>
+      </article>
+
+      <!-- Game 2: Почини предложение -->
+      <article class="card-panel p-4 sm:p-6 space-y-4">
+        <div class="flex flex-wrap items-center justify-between gap-2">
+          <div>
+            <span class="inline-block text-xs font-extrabold uppercase tracking-wider px-2.5 py-0.5 rounded-full bg-rose-100 text-rose-900 mb-1">
+              Игра 2 • Почини предложение
+            </span>
+            <h2 class="text-xl sm:text-2xl font-bold text-slate-900">Исправь типичную ловушку 5–6 класса</h2>
+            <p class="text-xs sm:text-sm text-slate-600">
+              Выбери правильный вариант вместо фразы с частой ошибкой.
+            </p>
+          </div>
+          <div class="flex items-center gap-2">
+            <span class="px-3 py-1.5 rounded-xl bg-rose-50 border border-rose-200 text-xs font-extrabold text-rose-950">
+              Задание <span id="g2RoundVal">1 / 6</span>
+            </span>
+            <button type="button" data-toggle-panel="hint-g2-game" class="tap-btn px-3 py-2 rounded-xl bg-amber-100 hover:bg-amber-200 text-amber-950 border border-amber-300 text-xs font-bold">
+              💡 Подсказка
+            </button>
+          </div>
+        </div>
+
+        <div id="hint-g2-game" class="hidden p-3.5 rounded-2xl bg-amber-50 border-2 border-amber-200 text-xs sm:text-sm text-amber-950">
+          <strong>Проверь себя:</strong> После <em>Did</em> ставим начальную форму (<em>Did she go?</em>). С исчисляемыми во множественном — <em>many</em> (<em>many apples</em>). Не пишем <em>more better</em> — только <em>better</em>.
+        </div>
+
+        <div id="game2Arena" class="p-4 sm:p-5 rounded-3xl bg-rose-50/50 border-2 border-rose-200 space-y-4"></div>
+      </article>
+
+      <!-- Game 3: Конструктор фразы -->
+      <article class="card-panel p-4 sm:p-6 space-y-4">
+        <div class="flex flex-wrap items-center justify-between gap-2">
+          <div>
+            <span class="inline-block text-xs font-extrabold uppercase tracking-wider px-2.5 py-0.5 rounded-full bg-emerald-100 text-emerald-900 mb-1">
+              Игра 3 • Конструктор фразы
+            </span>
+            <h2 class="text-xl sm:text-2xl font-bold text-slate-900">Собери фразу по порядку</h2>
+            <p class="text-xs sm:text-sm text-slate-600">
+              Нажимай на слова по порядку, слушай озвучку и проверяй сборку.
+            </p>
+          </div>
+          <button type="button" data-toggle-panel="hint-g3-game" class="tap-btn px-3 py-2 rounded-xl bg-amber-100 hover:bg-amber-200 text-amber-950 border border-amber-300 text-xs font-bold">
+            💡 Подсказка
+          </button>
+        </div>
+
+        <div id="hint-g3-game" class="hidden p-3.5 rounded-2xl bg-amber-50 border-2 border-amber-200 text-xs sm:text-sm text-amber-950">
+          <strong>Совет:</strong> Собери фразу шаг за шагом. Если нажал лишнее слово — нажми на него в строке сборки, чтобы вернуть обратно.
+        </div>
+
+        <div id="game3Arena" class="p-4 sm:p-5 rounded-3xl bg-emerald-50/50 border-2 border-emerald-200 space-y-4"></div>
+      </article>
+    </section>
+
+    <!-- ===================================================================== -->
+    <!-- TAB 3: КВЕСТ («Секрет старого дневника», 5 Steps)                    -->
+    <!-- ===================================================================== -->
+    <section id="panel-quest" role="tabpanel" aria-labelledby="tab-quest" class="hidden space-y-4 panel-enter">
+      <div class="card-panel p-4 sm:p-6 space-y-4">
+        <div class="flex flex-wrap items-center justify-between gap-2">
+          <div>
+            <span class="inline-block text-xs font-extrabold uppercase tracking-wider px-2.5 py-0.5 rounded-full bg-violet-100 text-violet-900 mb-1">
+              Сюжетная экспедиция • 5 шагов
+            </span>
+            <h2 class="text-xl sm:text-2xl font-bold text-slate-900">Секрет старого дневника</h2>
+            <p class="text-xs sm:text-sm text-slate-600">
+              На чердаке найден старый дневник путешественника! Разгадай 5 записей, зарабатывай <span class="font-bold text-amber-600">+1 ⭐</span> за каждый шаг и открой финал.
+            </p>
+          </div>
+          <button id="questClueBtn" type="button" class="tap-btn px-3.5 py-2 rounded-xl bg-amber-100 hover:bg-amber-200 text-amber-950 border border-amber-300 text-xs sm:text-sm font-bold">
+            💡 Подсказка дневника
+          </button>
+        </div>
+
+        <!-- Quest Progress -->
+        <div class="space-y-1.5">
+          <div class="flex items-center justify-between text-xs font-bold text-slate-600">
+            <span id="questStepLabel">Шаг 1 из 5</span>
+            <span id="questPercentLabel">20%</span>
+          </div>
+          <div class="w-full h-3.5 rounded-full bg-slate-100 overflow-hidden border border-slate-200">
+            <div id="questProgressBar" class="h-full bg-gradient-to-r from-indigo-500 via-violet-500 to-emerald-500 transition-all duration-300" style="width: 20%;"></div>
+          </div>
+        </div>
+
+        <div id="questClueBox" class="hidden p-3.5 rounded-2xl bg-amber-50 border-2 border-amber-200 text-xs sm:text-sm text-amber-950"></div>
+
+        <div id="questCardBox" class="p-4 sm:p-6 rounded-3xl bg-gradient-to-b from-violet-50/70 via-white to-amber-50/60 border-2 border-violet-200 space-y-4"></div>
+      </div>
+    </section>
+
+    <!-- ===================================================================== -->
+    <!-- TAB 4: РАЗГОВОРНЫЙ (Speaking Cards & Mini-Dialogues)                 -->
+    <!-- ===================================================================== -->
+    <section id="panel-speaking" role="tabpanel" aria-labelledby="tab-speaking" class="hidden space-y-5 panel-enter">
+      <div class="card-panel p-4 sm:p-5 bg-gradient-to-r from-emerald-50 via-white to-indigo-50 border-emerald-200">
+        <h2 class="text-xl sm:text-2xl font-bold text-slate-900">Разговорный: говорим на темы 5–6 класса</h2>
+        <p class="text-xs sm:text-sm text-slate-600 mt-1">
+          Прошлые выходные, покупки и еда, советы и правила, впечатления и мнения. Слушай в обычном или медленном темпе и жми «Сказал вслух (+1⭐)».
+        </p>
+      </div>
+
+      <div id="speakingCardsContainer" class="space-y-4"></div>
+    </section>
+
+  </div>
+
+  <script>
+    (function () {
+      'use strict';
+
+      // =====================================================================
+      // 1. STATE & SAFE STORAGE
+      // =====================================================================
+      const STORAGE_KEY = 'eio_brave_grade56_v1';
+
+      const defaultState = {
+        stars: 0,
+        activeTab: 'grammar',
+        hintsOn: true,
+        solvedGrammarIds: [],
+        game1Index: 0,
+        game1Score: 0,
+        solvedGame1Ids: [],
+        game2Index: 0,
+        solvedGame2Ids: [],
+        game3Index: 0,
+        solvedGame3Ids: [],
+        questStep: 0,
+        solvedQuestIds: [],
+        questFinished: false,
+        spokenSpeakingIds: []
+      };
+
+      function loadState() {
+        try {
+          const raw = localStorage.getItem(STORAGE_KEY);
+          if (!raw) return { ...defaultState };
+          const parsed = JSON.parse(raw);
+          return {
+            ...defaultState,
+            ...parsed,
+            stars: Number.isFinite(Number(parsed.stars)) ? Math.max(0, Number(parsed.stars)) : 0,
+            game1Score: Number.isFinite(Number(parsed.game1Score)) ? Math.max(0, Number(parsed.game1Score)) : 0,
+            hintsOn: typeof parsed.hintsOn === 'boolean' ? parsed.hintsOn : true,
+            solvedGrammarIds: Array.isArray(parsed.solvedGrammarIds) ? parsed.solvedGrammarIds : [],
+            solvedGame1Ids: Array.isArray(parsed.solvedGame1Ids) ? parsed.solvedGame1Ids : [],
+            solvedGame2Ids: Array.isArray(parsed.solvedGame2Ids) ? parsed.solvedGame2Ids : [],
+            solvedGame3Ids: Array.isArray(parsed.solvedGame3Ids) ? parsed.solvedGame3Ids : [],
+            solvedQuestIds: Array.isArray(parsed.solvedQuestIds) ? parsed.solvedQuestIds : [],
+            questFinished: Boolean(parsed.questFinished),
+            spokenSpeakingIds: Array.isArray(parsed.spokenSpeakingIds) ? parsed.spokenSpeakingIds : []
+          };
+        } catch (err) {
+          return { ...defaultState };
+        }
+      }
+
+      function saveState() {
+        try {
+          localStorage.setItem(STORAGE_KEY, JSON.stringify(state));
+        } catch (err) {
+          // Ignore storage restrictions safely
+        }
+      }
+
+      let state = loadState();
+
+      function addStars(amount = 1) {
+        state.stars += amount;
+        saveState();
+        updateStarBadge(true);
+      }
+
+      function updateStarBadge(animate = false) {
+        const valEl = document.getElementById('starCounterNum');
+        const badgeEl = document.getElementById('starCounterBadge');
+        if (valEl) valEl.textContent = String(state.stars);
+        if (animate && badgeEl) {
+          badgeEl.classList.remove('star-bounce');
+          void badgeEl.offsetWidth;
+          badgeEl.classList.add('star-bounce');
+        }
+      }
+
+      // =====================================================================
+      // 2. SPEECH SYNTHESIS (NORMAL + SLOW + SAFE FALLBACK)
+      // =====================================================================
+      const speechSupported =
+        typeof window !== 'undefined' &&
+        'speechSynthesis' in window &&
+        typeof window.SpeechSynthesisUtterance === 'function';
+
+      let fallbackShown = false;
+
+      function showFallbackNotice() {
+        if (fallbackShown) return;
+        fallbackShown = true;
+        const notice = document.getElementById('speechFallbackNotice');
+        if (notice) notice.classList.remove('hidden');
+      }
+
+      function speakText(text, rate = 0.94) {
+        if (!text) return;
+        if (!speechSupported) {
+          showFallbackNotice();
+          return;
+        }
+        try {
+          window.speechSynthesis.cancel();
+          const utterance = new window.SpeechSynthesisUtterance(text);
+          const voices = window.speechSynthesis.getVoices ? window.speechSynthesis.getVoices() : [];
+          const enVoice =
+            voices.find((v) => v.lang && (v.lang.toLowerCase().startsWith('en-gb') || v.lang.toLowerCase().startsWith('en-us'))) ||
+            voices.find((v) => v.lang && v.lang.toLowerCase().startsWith('en'));
+
+          utterance.lang = enVoice && enVoice.lang ? enVoice.lang : 'en-US';
+          if (enVoice) utterance.voice = enVoice;
+          utterance.rate = rate;
+          utterance.pitch = 1.02;
+
+          utterance.onerror = function () {
+            showFallbackNotice();
+          };
+
+          window.speechSynthesis.speak(utterance);
+        } catch (err) {
+          showFallbackNotice();
+        }
+      }
+
+      // =====================================================================
+      // 3. GLOBAL HINTS & TRANSLATION TOGGLE + TAB NAVIGATION
+      // =====================================================================
+      const globalHintsBtn = document.getElementById('globalHintsBtn');
+
+      function applyHintsState() {
+        if (globalHintsBtn) {
+          globalHintsBtn.setAttribute('aria-pressed', String(state.hintsOn));
+          globalHintsBtn.textContent = state.hintsOn
+            ? '💡 Подсказки и перевод: ВКЛ'
+            : '🙈 Подсказки и перевод: ВЫКЛ';
+        }
+        document.querySelectorAll('.hint-item').forEach((el) => {
+          if (state.hintsOn) {
+            el.classList.remove('hidden');
+          } else {
+            el.classList.add('hidden');
+          }
+        });
+      }
+
+      if (globalHintsBtn) {
+        globalHintsBtn.addEventListener('click', () => {
+          state.hintsOn = !state.hintsOn;
+          saveState();
+          applyHintsState();
+        });
+      }
+
+      const tabButtons = Array.from(document.querySelectorAll('[role="tab"]'));
+      const tabPanels = {
+        grammar: document.getElementById('panel-grammar'),
+        games: document.getElementById('panel-games'),
+        quest: document.getElementById('panel-quest'),
+        speaking: document.getElementById('panel-speaking')
+      };
+
+      const activeTabColors = {
+        grammar: 'bg-indigo-600 text-white border-indigo-700',
+        games: 'bg-amber-500 text-white border-amber-600',
+        quest: 'bg-violet-600 text-white border-violet-700',
+        speaking: 'bg-emerald-500 text-white border-emerald-600'
+      };
+
+      function switchTab(tabKey) {
+        if (!tabPanels[tabKey]) tabKey = 'grammar';
+        state.activeTab = tabKey;
+        saveState();
+
+        tabButtons.forEach((btn) => {
+          const selected = btn.dataset.tab === tabKey;
+          btn.setAttribute('aria-selected', String(selected));
+          btn.className = 'tab-btn tap-btn flex items-center justify-center gap-2 px-3 py-3 font-bold text-sm sm:text-base ';
+          if (selected) {
+            btn.className += activeTabColors[tabKey];
+          } else {
+            btn.className += 'bg-white text-slate-800 border-slate-200 hover:border-indigo-300';
+          }
+        });
+
+        Object.keys(tabPanels).forEach((key) => {
+          const panel = tabPanels[key];
+          if (!panel) return;
+          if (key === tabKey) {
+            panel.classList.remove('hidden');
+            panel.classList.remove('panel-enter');
+            void panel.offsetWidth;
+            panel.classList.add('panel-enter');
+          } else {
+            panel.classList.add('hidden');
+          }
+        });
+      }
+
+      tabButtons.forEach((btn) => {
+        btn.addEventListener('click', () => switchTab(btn.dataset.tab));
+      });
+
+      document.addEventListener('click', (event) => {
+        const toggleBtn = event.target.closest('[data-toggle-panel]');
+        if (toggleBtn) {
+          const targetId = toggleBtn.getAttribute('data-toggle-panel');
+          const box = document.getElementById(targetId);
+          if (box) box.classList.toggle('hidden');
+          return;
+        }
+
+        const speakBtn = event.target.closest('[data-speak]');
+        if (speakBtn) {
+          const phrase = speakBtn.getAttribute('data-speak');
+          const rate = parseFloat(speakBtn.getAttribute('data-rate') || '0.94');
+          speakText(phrase, Number.isFinite(rate) ? rate : 0.94);
+        }
+      });
+
+      // =====================================================================
+      // 4. GRAMMAR PRACTICE (4 Core Topics)
+      // =====================================================================
+      const grammarChecks = {
+        top1: [
+          {
+            id: 'g56-1a',
+            prompt: 'Yesterday we ___ to the park and ___ a new game.',
+            translation: 'Вчера мы ходили в парк и сыграли в новую игру.',
+            options: ['went / played', 'go / play', 'went / plays'],
+            answer: 'went / played',
+            spoken: 'Yesterday we went to the park and played a new game.',
+            hint: 'Слово «yesterday» указывает на прошлое: go → went, play → played.'
+          },
+          {
+            id: 'g56-1b',
+            prompt: '___ she ___ her homework yesterday evening?',
+            translation: 'Она сделала домашнее задание вчера вечером?',
+            options: ['Did / do', 'Did / did', 'Does / did'],
+            answer: 'Did / do',
+            spoken: 'Did she do her homework yesterday evening?',
+            hint: 'Вопрос в Past Simple начинается с «Did», а основной глагол остаётся в начальной форме «do».'
+          }
+        ],
+        top2: [
+          {
+            id: 'g56-2a',
+            prompt: 'Look! Leo ___ a funny story now, and he ___ it every day.',
+            translation: 'Смотри! Лео сейчас рассказывает смешную историю, и он делает это каждый день.',
+            options: ['is telling / tells', 'told / is telling', 'tells / is telling'],
+            answer: 'is telling / tells',
+            spoken: 'Look! Leo is telling a funny story now, and he tells it every day.',
+            hint: '«Look! ... now» → is telling; «every day» → tells.'
+          },
+          {
+            id: 'g56-2b',
+            prompt: 'Last week we ___ a great movie, so we ___ tired now.',
+            translation: 'На прошлой неделе мы посмотрели классный фильм, поэтому сейчас устали.',
+            options: ['watched / are', 'watch / were', 'are watching / are'],
+            answer: 'watched / are',
+            spoken: 'Last week we watched a great movie, so we are tired now.',
+            hint: '«Last week» — прошлое (watched); «now» — настоящее (are).'
+          }
+        ],
+        top3: [
+          {
+            id: 'g56-3a',
+            prompt: 'How ___ apples and how ___ juice do we need?',
+            translation: 'Сколько яблок и сколько сока нам нужно?',
+            options: ['many / much', 'much / many', 'a few / a little'],
+            answer: 'many / much',
+            spoken: 'How many apples and how much juice do we need?',
+            hint: 'Яблоки можно посчитать (many), а сок — жидкость (much).'
+          },
+          {
+            id: 'g56-3b',
+            prompt: 'I have ___ water and ___ friends here, but I don’t have ___ money.',
+            translation: 'У меня есть немного воды и несколько друзей здесь, но нет денег.',
+            options: ['a little / a few / any', 'a few / a little / some', 'much / many / some'],
+            answer: 'a little / a few / any',
+            spoken: "I have a little water and a few friends here, but I don't have any money.",
+            hint: 'Вода → a little; друзья → a few; в отрицании «don’t have» → any.'
+          }
+        ],
+        top4: [
+          {
+            id: 'g56-4a',
+            prompt: 'This book is ___ than that one, and she speaks English ___ .',
+            translation: 'Эта книга лучше той, а она говорит по-английски хорошо.',
+            options: ['better / well', 'more better / good', 'the best / bad'],
+            answer: 'better / well',
+            spoken: 'This book is better than that one, and she speaks English well.',
+            hint: 'Сравнение с «than» от good → better; наречие «хорошо» → well.'
+          },
+          {
+            id: 'g56-4b',
+            prompt: 'You ___ wear a helmet when you ride fast and cross carefully.',
+            translation: 'Тебе стоит/нужно надевать шлем, когда катаешься быстро, и переходить осторожно.',
+            options: ['should', 'worse', 'a few'],
+            answer: 'should',
+            spoken: 'You should wear a helmet when you ride fast and cross carefully.',
+            hint: 'Для совета или рекомендации в этой фразе подходит «should».'
+          }
+        ]
+      };
+
+      function renderGrammarTopicList(containerId, items) {
+        const container = document.getElementById(containerId);
+        if (!container) return;
+        container.innerHTML = '';
+
+        items.forEach((q, idx) => {
+          const solved = state.solvedGrammarIds.includes(q.id);
+          const card = document.createElement('div');
+          card.className = 'p-3.5 sm:p-4 rounded-2xl bg-slate-50 border border-slate-200 space-y-2.5';
+
+          const topRow = document.createElement('div');
+          topRow.className = 'flex items-start justify-between gap-2';
+          topRow.innerHTML = `
+            <div>
+              <div class="text-xs font-bold text-slate-500">Мини-проверка ${idx + 1}</div>
+              <div class="text-base sm:text-lg font-extrabold text-slate-900 mt-0.5">${q.prompt}</div>
+              <div class="hint-item text-xs sm:text-sm text-slate-600">${q.translation}</div>
+            </div>
+          `;
+
+          const hintBtn = document.createElement('button');
+          hintBtn.type = 'button';
+          hintBtn.className = 'tap-btn shrink-0 px-3 py-1.5 rounded-xl bg-amber-100 hover:bg-amber-200 text-amber-950 border border-amber-300 text-xs font-bold';
+          hintBtn.textContent = '💡 Подсказка';
+
+          const hintBox = document.createElement('div');
+          hintBox.className = 'hidden p-2.5 rounded-xl bg-amber-50 border border-amber-200 text-xs sm:text-sm text-amber-950';
+          hintBox.textContent = q.hint;
+
+          hintBtn.addEventListener('click', () => hintBox.classList.toggle('hidden'));
+          topRow.appendChild(hintBtn);
+
+          const optsRow = document.createElement('div');
+          optsRow.className = 'flex flex-wrap gap-2';
+
+          const fbEl = document.createElement('div');
+          fbEl.className = 'text-xs sm:text-sm font-bold min-h-[20px] ' + (solved ? 'text-emerald-700' : 'text-slate-700');
+          if (solved) {
+            fbEl.textContent = `✅ Верно! «${q.spoken}»`;
+          }
+
+          q.options.forEach((opt) => {
+            const btn = document.createElement('button');
+            btn.type = 'button';
+            const isCorrectSolved = solved && opt === q.answer;
+            btn.className =
+              'tap-btn px-4 py-2 rounded-xl font-extrabold text-sm border ' +
+              (isCorrectSolved
+                ? 'bg-emerald-500 text-white border-emerald-600'
+                : 'bg-white hover:bg-indigo-50 text-slate-900 border-slate-300');
+            btn.textContent = opt;
+
+            btn.addEventListener('click', () => {
+              speakText(q.spoken, 0.94);
+              if (opt === q.answer) {
+                btn.className = 'tap-btn px-4 py-2 rounded-xl font-extrabold text-sm bg-emerald-500 text-white border border-emerald-600 star-bounce';
+                if (!state.solvedGrammarIds.includes(q.id)) {
+                  state.solvedGrammarIds.push(q.id);
+                  saveState();
+                  addStars(1);
+                  fbEl.className = 'text-xs sm:text-sm font-bold text-emerald-700 min-h-[20px]';
+                  fbEl.textContent = `🎉 Верно! «${q.spoken}». +1 ⭐`;
+                } else {
+                  fbEl.className = 'text-xs sm:text-sm font-bold text-emerald-700 min-h-[20px]';
+                  fbEl.textContent = `✅ Верно! «${q.spoken}».`;
+                }
+              } else {
+                btn.className = 'tap-btn px-4 py-2 rounded-xl font-extrabold text-sm bg-rose-100 text-rose-900 border border-rose-300';
+                fbEl.className = 'text-xs sm:text-sm font-bold text-rose-700 min-h-[20px]';
+                fbEl.textContent = 'Не этот вариант! Нажми «💡 Подсказка» и попробуй ещё раз.';
+              }
+            });
+
+            optsRow.appendChild(btn);
+          });
+
+          card.appendChild(topRow);
+          card.appendChild(hintBox);
+          card.appendChild(optsRow);
+          card.appendChild(fbEl);
+          container.appendChild(card);
+        });
+      }
+
+      function renderAllGrammar() {
+        renderGrammarTopicList('practice-top1', grammarChecks.top1);
+        renderGrammarTopicList('practice-top2', grammarChecks.top2);
+        renderGrammarTopicList('practice-top3', grammarChecks.top3);
+        renderGrammarTopicList('practice-top4', grammarChecks.top4);
+        applyHintsState();
+      }
+
+      // =====================================================================
+      // 5. GAME 1: ПРОШЛОЕ ИЛИ СЕЙЧАС?
+      // =====================================================================
+      const game1Rounds = [
+        {
+          id: 'g1r-1',
+          sentence: 'Yesterday we ___ to the science club.',
+          translation: 'Вчера мы ходили в научный клуб.',
+          options: ['went', 'are going', 'go'],
+          answer: 'went',
+          spoken: 'Yesterday we went to the science club.',
+          explain: '«Yesterday» — вчера, поэтому прошедшее время: went.'
+        },
+        {
+          id: 'g1r-2',
+          sentence: 'Listen! The music ___ loudly right now.',
+          translation: 'Послушай! Музыка играет громко прямо сейчас.',
+          options: ['is playing', 'played', 'plays'],
+          answer: 'is playing',
+          spoken: 'Listen! The music is playing loudly right now.',
+          explain: '«Listen!» и «right now» указывают на действие прямо сейчас → is playing.'
+        },
+        {
+          id: 'g1r-3',
+          sentence: 'Last weekend I ___ a big pizza with my family.',
+          translation: 'На прошлых выходных я съел/приготовил большую пиццу с семьёй.',
+          options: ['had', 'am having', 'have'],
+          answer: 'had',
+          spoken: 'Last weekend I had a big pizza with my family.',
+          explain: '«Last weekend» — прошлые выходные → had.'
+        },
+        {
+          id: 'g1r-4',
+          sentence: 'We ___ English exercises every Tuesday.',
+          translation: 'Мы делаем английские упражнения каждый вторник.',
+          options: ['do', 'did', 'are doing'],
+          answer: 'do',
+          spoken: 'We do English exercises every Tuesday.',
+          explain: '«Every Tuesday» — регулярное действие → Present Simple: do.'
+        },
+        {
+          id: 'g1r-5',
+          sentence: 'At the moment she ___ her notes carefully.',
+          translation: 'В данный момент она внимательно переписывает заметки.',
+          options: ['is writing', 'wrote', 'writes'],
+          answer: 'is writing',
+          spoken: 'At the moment she is writing her notes carefully.',
+          explain: '«At the moment» — в данный момент → is writing.'
+        },
+        {
+          id: 'g1r-6',
+          sentence: 'He ___ his friend in the park two days ago.',
+          translation: 'Он увидел своего друга в парке два дня назад.',
+          options: ['saw', 'sees', 'is seeing'],
+          answer: 'saw',
+          spoken: 'He saw his friend in the park two days ago.',
+          explain: '«Two days ago» — два дня назад → saw.'
+        }
+      ];
+
+      function renderGame1() {
+        const arena = document.getElementById('game1Arena');
+        const scoreEl = document.getElementById('g1ScoreVal');
+        const roundEl = document.getElementById('g1RoundVal');
+        if (!arena) return;
+
+        const idx = ((state.game1Index % game1Rounds.length) + game1Rounds.length) % game1Rounds.length;
+        state.game1Index = idx;
+        const round = game1Rounds[idx];
+        const solved = state.solvedGame1Ids.includes(round.id);
+
+        if (scoreEl) scoreEl.textContent = String(state.game1Score);
+        if (roundEl) roundEl.textContent = `${idx + 1} / ${game1Rounds.length}`;
+
+        arena.innerHTML = `
+          <div class="flex items-start justify-between gap-2">
+            <div>
+              <div class="text-xl sm:text-2xl font-extrabold text-slate-900">${round.sentence}</div>
+              <div class="hint-item text-xs sm:text-sm text-slate-600 mt-0.5">${round.translation}</div>
+            </div>
+            <button id="g1SpeakBtn" type="button" class="tap-btn shrink-0 px-3.5 py-2 rounded-xl bg-white hover:bg-indigo-100 text-indigo-950 border border-indigo-300 text-xs font-bold">
+              🔊 Озвучить
+            </button>
+          </div>
+
+          <div id="g1Choices" class="flex flex-wrap gap-2.5"></div>
+          <div id="g1Feedback" class="min-h-[24px] text-xs sm:text-sm font-bold ${solved ? 'text-emerald-700' : 'text-slate-800'}">
+            ${solved ? `✅ Уже засчитано: «${round.spoken}»` : ''}
+          </div>
+          <div class="flex justify-end pt-1">
+            <button id="g1NextBtn" type="button" class="tap-btn px-4 py-2 bg-indigo-600 hover:bg-indigo-700 text-white font-bold text-xs sm:text-sm">
+              Следующий раунд →
+            </button>
+          </div>
+        `;
+
+        document.getElementById('g1SpeakBtn')?.addEventListener('click', () => speakText(round.spoken, 0.94));
+        document.getElementById('g1NextBtn')?.addEventListener('click', () => {
+          state.game1Index = (state.game1Index + 1) % game1Rounds.length;
+          saveState();
+          renderGame1();
+        });
+
+        const choicesWrap = document.getElementById('g1Choices');
+        const fbEl = document.getElementById('g1Feedback');
+
+        round.options.forEach((opt) => {
+          const btn = document.createElement('button');
+          btn.type = 'button';
+          btn.className = 'tap-btn px-5 py-2.5 rounded-2xl bg-white hover:bg-indigo-100 text-slate-900 font-extrabold text-base border-2 border-indigo-200 hover:border-indigo-500';
+          btn.textContent = opt;
+
+          btn.addEventListener('click', () => {
+            speakText(round.spoken, 0.94);
+            if (opt === round.answer) {
+              btn.className = 'tap-btn px-5 py-2.5 rounded-2xl bg-emerald-500 text-white font-extrabold text-base border-2 border-emerald-600 star-bounce';
+              if (!state.solvedGame1Ids.includes(round.id)) {
+                state.solvedGame1Ids.push(round.id);
+                state.game1Score += 1;
+                saveState();
+                addStars(1);
+                if (scoreEl) scoreEl.textContent = String(state.game1Score);
+                if (fbEl) {
+                  fbEl.className = 'min-h-[24px] text-xs sm:text-sm font-bold text-emerald-700';
+                  fbEl.textContent = `🎉 Верно! ${round.explain} +1 ⭐`;
+                }
+              } else if (fbEl) {
+                fbEl.className = 'min-h-[24px] text-xs sm:text-sm font-bold text-emerald-700';
+                fbEl.textContent = `✅ Верно! ${round.explain}`;
+              }
+            } else {
+              btn.className = 'tap-btn px-5 py-2.5 rounded-2xl bg-rose-100 text-rose-900 font-extrabold text-base border-2 border-rose-300';
+              if (fbEl) {
+                fbEl.className = 'min-h-[24px] text-xs sm:text-sm font-bold text-rose-700';
+                fbEl.textContent = `Подумай ещё раз: ${round.explain}`;
+              }
+            }
+          });
+
+          choicesWrap?.appendChild(btn);
+        });
+
+        applyHintsState();
+      }
+
+      // =====================================================================
+      // 6. GAME 2: ПОЧИНИ ПРЕДЛОЖЕНИЕ
+      // =====================================================================
+      const game2Items = [
+        {
+          id: 'g2-p1',
+          tricky: 'Did she went to school yesterday?',
+          translation: 'Она ходила в школу вчера?',
+          options: ['Did she go to school yesterday?', 'Did she goes to school yesterday?'],
+          fixed: 'Did she go to school yesterday?',
+          note: 'После «Did» глагол всегда в начальной форме: go (не went).'
+        },
+        {
+          id: 'g2-p2',
+          tricky: 'There are much apples in the basket.',
+          translation: 'В корзине много яблок.',
+          options: ['There are many apples in the basket.', 'There is much apples in the basket.'],
+          fixed: 'There are many apples in the basket.',
+          note: 'Яблоки исчисляемые во множественном числе — говорим «many apples».'
+        },
+        {
+          id: 'g2-p3',
+          tricky: 'This game is more better than the old one.',
+          translation: 'Эта игра лучше старой.',
+          options: ['This game is better than the old one.', 'This game is most better than the old one.'],
+          fixed: 'This game is better than the old one.',
+          note: 'Слово «better» уже сравнительное — «more» перед ним не ставится.'
+        },
+        {
+          id: 'g2-p4',
+          tricky: 'We don’t have some milk for tea.',
+          translation: 'У нас нет молока к чаю.',
+          options: ["We don't have any milk for tea.", "We don't have a few milk for tea."],
+          fixed: "We don't have any milk for tea.",
+          note: 'В отрицании с неисчисляемым «milk» ставим «any».'
+        },
+        {
+          id: 'g2-p5',
+          tricky: 'He didn’t saw his keys.',
+          translation: 'Он не увидел свои ключи.',
+          options: ["He didn't see his keys.", "He didn't saw his key."],
+          fixed: "He didn't see his keys.",
+          note: 'После «didn’t» используем форму «see» (не saw).'
+        },
+        {
+          id: 'g2-p6',
+          tricky: 'She runs very quick and good.',
+          translation: 'Она бегает очень быстро и хорошо.',
+          options: ['She runs very quickly and well.', 'She runs very quick and best.'],
+          fixed: 'She runs very quickly and well.',
+          note: 'Наречия от quick и good: «quickly» и «well».'
+        }
+      ];
+
+      function renderGame2() {
+        const arena = document.getElementById('game2Arena');
+        const roundEl = document.getElementById('g2RoundVal');
+        if (!arena) return;
+
+        const idx = ((state.game2Index % game2Items.length) + game2Items.length) % game2Items.length;
+        state.game2Index = idx;
+        const item = game2Items[idx];
+        const solved = state.solvedGame2Ids.includes(item.id);
+
+        if (roundEl) roundEl.textContent = `${idx + 1} / ${game2Items.length}`;
+
+        arena.innerHTML = `
+          <div class="space-y-1">
+            <div class="text-xs font-extrabold uppercase text-rose-800">Ловушка в фразе:</div>
+            <div class="text-xl sm:text-2xl font-extrabold text-rose-900 line-through decoration-2">${item.tricky}</div>
+            <div class="hint-item text-xs sm:text-sm text-slate-600">${item.translation}</div>
+          </div>
+
+          <div id="g2Choices" class="grid grid-cols-1 sm:grid-cols-2 gap-2.5"></div>
+          <div id="g2Feedback" class="min-h-[24px] text-xs sm:text-sm font-bold ${solved ? 'text-emerald-700' : 'text-slate-800'}">
+            ${solved ? `✅ Исправлено: «${item.fixed}»` : ''}
+          </div>
+          <div class="flex justify-end pt-1">
+            <button id="g2NextBtn" type="button" class="tap-btn px-4 py-2 bg-rose-600 hover:bg-rose-700 text-white font-bold text-xs sm:text-sm">
+              Следующее задание →
+            </button>
+          </div>
+        `;
+
+        document.getElementById('g2NextBtn')?.addEventListener('click', () => {
+          state.game2Index = (state.game2Index + 1) % game2Items.length;
+          saveState();
+          renderGame2();
+        });
+
+        const choicesWrap = document.getElementById('g2Choices');
+        const fbEl = document.getElementById('g2Feedback');
+
+        item.options.forEach((opt) => {
+          const btn = document.createElement('button');
+          btn.type = 'button';
+          btn.className = 'tap-btn p-3.5 rounded-2xl bg-white hover:bg-emerald-50 text-slate-900 font-extrabold text-sm sm:text-base border-2 border-slate-200 hover:border-emerald-400 text-left';
+          btn.textContent = opt;
+
+          btn.addEventListener('click', () => {
+            if (opt === item.fixed) {
+              speakText(item.fixed, 0.94);
+              btn.className = 'tap-btn p-3.5 rounded-2xl bg-emerald-500 text-white font-extrabold text-sm sm:text-base border-2 border-emerald-600 star-bounce text-left';
+              if (!state.solvedGame2Ids.includes(item.id)) {
+                state.solvedGame2Ids.push(item.id);
+                saveState();
+                addStars(1);
+                if (fbEl) {
+                  fbEl.className = 'min-h-[24px] text-xs sm:text-sm font-bold text-emerald-700';
+                  fbEl.textContent = `🛠️ Отлично исправлено! ${item.note} +1 ⭐`;
+                }
+              } else if (fbEl) {
+                fbEl.className = 'min-h-[24px] text-xs sm:text-sm font-bold text-emerald-700';
+                fbEl.textContent = `✅ Верно! ${item.note}`;
+              }
+            } else {
+              btn.className = 'tap-btn p-3.5 rounded-2xl bg-rose-100 text-rose-900 font-extrabold text-sm sm:text-base border-2 border-rose-300 text-left';
+              if (fbEl) {
+                fbEl.className = 'min-h-[24px] text-xs sm:text-sm font-bold text-rose-700';
+                fbEl.textContent = `Здесь всё ещё ошибка. ${item.note}`;
+              }
+            }
+          });
+
+          choicesWrap?.appendChild(btn);
+        });
+
+        applyHintsState();
+      }
+
+      // =====================================================================
+      // 7. GAME 3: КОНСТРУКТОР ФРАЗЫ
+      // =====================================================================
+      const game3Phrases = [
+        {
+          id: 'g3-1',
+          ru: 'Вчера мы видели старый замок.',
+          target: ['Yesterday', 'we', 'saw', 'an', 'old', 'castle.'],
+          tiles: ['saw', 'Yesterday', 'castle.', 'we', 'an', 'old']
+        },
+        {
+          id: 'g3-2',
+          ru: 'Тебе стоит выпить немного воды.',
+          target: ['You', 'should', 'drink', 'a', 'little', 'water.'],
+          tiles: ['drink', 'You', 'water.', 'should', 'a', 'little']
+        },
+        {
+          id: 'g3-3',
+          ru: 'Она внимательно читает письмо сейчас.',
+          target: ['She', 'is', 'reading', 'a', 'letter', 'carefully', 'now.'],
+          tiles: ['reading', 'She', 'carefully', 'is', 'a', 'letter', 'now.']
+        },
+        {
+          id: 'g3-4',
+          ru: 'Нам нужно сделать много дел.',
+          target: ['We', 'have', 'to', 'do', 'a', 'lot', 'of', 'things.'],
+          tiles: ['have', 'We', 'things.', 'to', 'do', 'a', 'lot', 'of']
+        }
+      ];
+
+      let selectedG3Indices = [];
+
+      function getCurrentG3Phrase() {
+        const idx = ((state.game3Index % game3Phrases.length) + game3Phrases.length) % game3Phrases.length;
+        state.game3Index = idx;
+        return game3Phrases[idx];
+      }
+
+      function renderGame3() {
+        const arena = document.getElementById('game3Arena');
+        if (!arena) return;
+
+        const item = getCurrentG3Phrase();
+        const targetText = item.target.join(' ');
+
+        arena.innerHTML = `
+          <div class="flex flex-wrap items-center justify-between gap-2">
+            <div>
+              <div class="text-xs font-bold uppercase text-emerald-800">
+                Фраза ${state.game3Index + 1} из ${game3Phrases.length}
+              </div>
+              <div class="hint-item text-lg sm:text-xl font-extrabold text-slate-900 mt-0.5">${item.ru}</div>
+            </div>
+            <button id="g3ListenBtn" type="button" class="tap-btn px-3.5 py-2 rounded-xl bg-white hover:bg-emerald-100 text-emerald-950 border border-emerald-300 text-xs sm:text-sm font-bold">
+              🔊 Озвучить фразу
+            </button>
+          </div>
+
+          <div id="g3Slot" class="min-h-[62px] p-3 rounded-2xl bg-white border-2 border-dashed border-emerald-300 flex flex-wrap items-center gap-2"></div>
+          <div id="g3Pool" class="flex flex-wrap gap-2"></div>
+
+          <div class="flex flex-wrap items-center gap-2.5 pt-1">
+            <button id="g3CheckBtn" type="button" class="tap-btn px-5 py-2.5 bg-emerald-600 hover:bg-emerald-700 text-white font-bold text-sm">
+              Проверить
+            </button>
+            <button id="g3ClearBtn" type="button" class="tap-btn px-4 py-2.5 bg-white hover:bg-slate-100 text-slate-700 border border-slate-300 font-bold text-sm">
+              Очистить
+            </button>
+            <button id="g3NextBtn" type="button" class="tap-btn px-4 py-2.5 bg-indigo-600 hover:bg-indigo-700 text-white font-bold text-sm sm:ml-auto">
+              Следующая фраза →
+            </button>
+          </div>
+
+          <div id="g3Feedback" class="min-h-[26px] text-sm font-bold text-slate-800"></div>
+        `;
+
+        document.getElementById('g3ListenBtn')?.addEventListener('click', () => {
+          speakText(targetText, 0.94);
+        });
+
+        document.getElementById('g3ClearBtn')?.addEventListener('click', () => {
+          selectedG3Indices = [];
+          renderGame3Board();
+          const fb = document.getElementById('g3Feedback');
+          if (fb) fb.textContent = '';
+        });
+
+        document.getElementById('g3NextBtn')?.addEventListener('click', () => {
+          state.game3Index = (state.game3Index + 1) % game3Phrases.length;
+          selectedG3Indices = [];
+          saveState();
+          renderGame3();
+        });
+
+        document.getElementById('g3CheckBtn')?.addEventListener('click', () => {
+          const fb = document.getElementById('g3Feedback');
+          const builtWords = selectedG3Indices.map((i) => item.tiles[i]);
+          if (builtWords.length === 0) {
+            if (fb) {
+              fb.className = 'min-h-[26px] text-sm font-bold text-amber-800';
+              fb.textContent = 'Нажми на слова ниже, чтобы собрать фразу.';
+            }
+            return;
+          }
+
+          if (builtWords.length === item.target.length && builtWords.every((w, i) => w === item.target[i])) {
+            speakText(targetText, 0.94);
+            if (!state.solvedGame3Ids.includes(item.id)) {
+              state.solvedGame3Ids.push(item.id);
+              saveState();
+              addStars(1);
+              if (fb) {
+                fb.className = 'min-h-[26px] text-sm font-bold text-emerald-700';
+                fbElSet(fb, `🌟 Супер! Фраза собрана: «${targetText}». +1 ⭐`);
+              }
+            } else if (fb) {
+              fb.className = 'min-h-[26px] text-sm font-bold text-emerald-700';
+              fb.textContent = `✅ Верно! «${targetText}».`;
+            }
+          } else if (fb) {
+            fb.className = 'min-h-[26px] text-sm font-bold text-rose-700';
+            fb.textContent = `Пока вышло: «${builtWords.join(' ')}». Нажми на слово в строке выше, чтобы убрать его, или «Очистить».`;
+          }
+        });
+
+        function fbElSet(el, msg) {
+          el.textContent = msg;
+        }
+
+        renderGame3Board();
+        applyHintsState();
+      }
+
+      function renderGame3Board() {
+        const item = getCurrentG3Phrase();
+        const slot = document.getElementById('g3Slot');
+        const pool = document.getElementById('g3Pool');
+
+        if (slot) {
+          slot.innerHTML = '';
+          if (selectedG3Indices.length === 0) {
+            const ph = document.createElement('span');
+            ph.className = 'text-sm text-slate-400';
+            ph.textContent = 'Нажимай на слова ниже — они появятся здесь по порядку...';
+            slot.appendChild(ph);
+          } else {
+            selectedG3Indices.forEach((tileIdx, pos) => {
+              const word = item.tiles[tileIdx];
+              const chip = document.createElement('button');
+              chip.type = 'button';
+              chip.className = 'word-chip px-3.5 py-2 bg-emerald-600 text-white border-emerald-700';
+              chip.textContent = word;
+              chip.title = 'Вернуть слово в набор';
+              chip.addEventListener('click', () => {
+                selectedG3Indices.splice(pos, 1);
+                renderGame3Board();
+              });
+              slot.appendChild(chip);
+            });
+          }
+        }
+
+        if (pool) {
+          pool.innerHTML = '';
+          item.tiles.forEach((word, idx) => {
+            const used = selectedG3Indices.includes(idx);
+            const btn = document.createElement('button');
+            btn.type = 'button';
+            btn.disabled = used;
+            btn.className = 'word-chip px-4 py-2 ' + (used ? 'used' : 'hover:border-emerald-400 hover:bg-emerald-50');
+            btn.textContent = word;
+            btn.addEventListener('click', () => {
+              if (used) return;
+              selectedG3Indices.push(idx);
+              speakText(word, 0.94);
+              renderGame3Board();
+            });
+            pool.appendChild(btn);
+          });
+        }
+      }
+
+      // =====================================================================
+      // 8. QUEST: «СЕКРЕТ СТАРОГО ДНЕВНИКА» (5 Steps)
+      // =====================================================================
+      const diarySteps = [
+        {
+          id: 'diary-1',
+          emoji: '📓🗝️',
+          heading: 'Шаг 1. Первая страница в пыли',
+          story: 'На первой странице дневника написано, куда путешественник отправился прошлым летом. Какая форма глагола пропущена?',
+          sentence: 'Last summer I ___ to a quiet island.',
+          spokenFull: 'Last summer I went to a quiet island.',
+          options: ['went', 'go', 'am going'],
+          correct: 'went',
+          clue: '«Last summer» — прошлое лето. Неправильный глагол go в Past Simple → went.'
+        },
+        {
+          id: 'diary-2',
+          emoji: '🗺️🧭',
+          heading: 'Шаг 2. Записка о припасах',
+          story: 'Путешественник проверяет припасы перед походом по тропе: немного воды и много орехов.',
+          sentence: 'I took ___ water and ___ nuts in my bag.',
+          spokenFull: 'I took some water and many nuts in my bag.',
+          options: ['some / many', 'many / much', 'any / a little'],
+          correct: 'some / many',
+          clue: 'Вода → some (немного); орехи (nuts) можно посчитать → many.'
+        },
+        {
+          id: 'diary-3',
+          emoji: '🌧️⛰️',
+          heading: 'Шаг 3. Предупреждение в горах',
+          story: 'В дневнике записан важный совет для тех, кто поднимается в горы в туманную погоду.',
+          sentence: 'You ___ walk slowly and watch your step.',
+          spokenFull: 'You should walk slowly and watch your step.',
+          options: ['should', 'did', 'were'],
+          correct: 'should',
+          clue: 'Для дружеского совета или рекомендации используем «should».'
+        },
+        {
+          id: 'diary-4',
+          emoji: '🔦📜',
+          heading: 'Шаг 4. Вопрос старого смотрителя',
+          story: 'Смотритель маяка задаёт вопрос о прошлом походе путешественника.',
+          sentence: '___ you ___ the old lighthouse last week?',
+          spokenFull: 'Did you see the old lighthouse last week?',
+          options: ['Did / see', 'Did / saw', 'Do / see'],
+          correct: 'Did / see',
+          clue: '«Last week» + вопрос с «Did» → основной глагол без изменения: see.'
+        },
+        {
+          id: 'diary-5',
+          emoji: '💎🏆',
+          heading: 'Шаг 5. Тайник на последней странице',
+          story: 'Последняя запись открывает главный секрет дневника — дружбу и смелость!',
+          sentence: 'Friendship is the ___ treasure, and we must keep it safe!',
+          spokenFull: 'Friendship is the best treasure, and we must keep it safe!',
+          options: ['best', 'better', 'good'],
+          correct: 'best',
+          clue: 'Перед существительным с артиклем «the» для «самый лучший» берём «best».'
+        }
+      ];
+
+      function renderQuestSection() {
+        const cardBox = document.getElementById('questCardBox');
+        const stepLabel = document.getElementById('questStepLabel');
+        const percentLabel = document.getElementById('questPercentLabel');
+        const barFill = document.getElementById('questProgressBar');
+        const clueBox = document.getElementById('questClueBox');
+
+        if (!cardBox) return;
+
+        if (state.questFinished) {
+          if (stepLabel) stepLabel.textContent = 'Секрет дневника раскрыт! 5 / 5';
+          if (percentLabel) percentLabel.textContent = '100%';
+          if (barFill) barFill.style.width = '100%';
+          if (clueBox) clueBox.classList.add('hidden');
+
+          cardBox.innerHTML = `
+            <div class="text-center space-y-3 py-2">
+              <div class="text-5xl sm:text-6xl" aria-hidden="true">📓💎🏅</div>
+              <div class="inline-block px-3.5 py-1 rounded-full bg-amber-100 border border-amber-300 text-xs font-extrabold uppercase text-amber-950">
+                Значок «Хранитель дневника» получен
+              </div>
+              <h3 class="text-2xl font-bold text-slate-900">Поздравляем! Секрет старого дневника разгадан!</h3>
+              <p class="text-sm sm:text-base text-slate-700 max-w-xl mx-auto">
+                Ты прошёл все 5 шагов экспедиции, разобрался с прошлым временем, количеством, советами и степенями сравнения.
+              </p>
+              <div class="pt-2">
+                <button id="questReplayBtn" type="button" class="tap-btn px-6 py-3 bg-violet-600 hover:bg-violet-700 text-white font-extrabold text-sm sm:text-base shadow-xs">
+                  Пройти экспедицию ещё раз
+                </button>
+              </div>
+            </div>
+          `;
+
+          document.getElementById('questReplayBtn')?.addEventListener('click', () => {
+            state.questFinished = false;
+            state.questStep = 0;
+            saveState();
+            renderQuestSection();
+          });
+          return;
+        }
+
+        const idx = Math.min(Math.max(0, state.questStep), diarySteps.length - 1);
+        state.questStep = idx;
+        const step = diarySteps[idx];
+        const pct = Math.round(((idx + 1) / diarySteps.length) * 100);
+
+        if (stepLabel) stepLabel.textContent = `Шаг ${idx + 1} из ${diarySteps.length}`;
+        if (percentLabel) percentLabel.textContent = `${pct}%`;
+        if (barFill) barFill.style.width = `${pct}%`;
+        if (clueBox) clueBox.textContent = `💡 Подсказка дневника: ${step.clue}`;
+
+        cardBox.innerHTML = `
+          <div class="flex flex-wrap items-center justify-between gap-2">
+            <div class="flex items-center gap-3">
+              <span class="text-4xl sm:text-5xl leading-none select-none" aria-hidden="true">${step.emoji}</span>
+              <h3 class="text-lg sm:text-xl font-bold text-slate-900">${step.heading}</h3>
+            </div>
+            <button id="questSpeakBtn" type="button" class="tap-btn px-3.5 py-2 rounded-xl bg-white hover:bg-violet-50 text-violet-950 border border-violet-300 text-xs sm:text-sm font-bold">
+              🔊 Озвучить запись
+            </button>
+          </div>
+
+          <p class="text-sm sm:text-base text-slate-700 leading-relaxed">${step.story}</p>
+
+          <div class="p-4 rounded-2xl bg-white border border-violet-200">
+            <div class="text-xs font-bold uppercase text-violet-700 mb-1">Строка из дневника</div>
+            <div class="text-lg sm:text-xl font-extrabold text-slate-900">${step.sentence}</div>
+          </div>
+
+          <div id="questOptsRow" class="flex flex-wrap gap-2.5"></div>
+          <div id="questFbRow" class="min-h-[26px] text-sm font-bold text-slate-800"></div>
+        `;
+
+        document.getElementById('questSpeakBtn')?.addEventListener('click', () => {
+          speakText(step.spokenFull, 0.94);
+        });
+
+        const optsRow = document.getElementById('questOptsRow');
+        const fbRow = document.getElementById('questFbRow');
+
+        step.options.forEach((opt) => {
+          const btn = document.createElement('button');
+          btn.type = 'button';
+          btn.className = 'tap-btn px-5 py-2.5 rounded-2xl bg-white hover:bg-violet-50 text-slate-900 font-extrabold text-base border-2 border-violet-200 hover:border-violet-500';
+          btn.textContent = opt;
+
+          btn.addEventListener('click', () => {
+            speakText(step.spokenFull, 0.94);
+            if (opt === step.correct) {
+              btn.className = 'tap-btn px-5 py-2.5 rounded-2xl bg-emerald-500 text-white font-extrabold text-base border-2 border-emerald-600 star-bounce';
+              if (!state.solvedQuestIds.includes(step.id)) {
+                state.solvedQuestIds.push(step.id);
+                addStars(1);
+              }
+              if (fbRow) {
+                fbRow.className = 'min-h-[26px] text-sm font-bold text-emerald-700';
+                fbRow.textContent = `🔓 Верно! «${step.spokenFull}». Листаем дальше!`;
+              }
+              setTimeout(() => {
+                if (state.questStep < diarySteps.length - 1) {
+                  state.questStep += 1;
+                } else {
+                  state.questFinished = true;
+                }
+                saveState();
+                renderQuestSection();
+              }, 900);
+            } else {
+              btn.className = 'tap-btn px-5 py-2.5 rounded-2xl bg-rose-100 text-rose-900 font-extrabold text-base border-2 border-rose-300';
+              if (fbRow) {
+                fbRow.className = 'min-h-[26px] text-sm font-bold text-rose-700';
+                fbRow.textContent = 'Не этот вариант! Нажми «💡 Подсказка дневника» и попробуй снова.';
+              }
+            }
+          });
+
+          optsRow?.appendChild(btn);
+        });
+      }
+
+      document.getElementById('questClueBtn')?.addEventListener('click', () => {
+        document.getElementById('questClueBox')?.classList.toggle('hidden');
+      });
+
+      // =====================================================================
+      // 9. SPEAKING SECTION (Cards & Mini-Dialogues for 5–6 Grade)
+      // =====================================================================
+      const speakingThemes = [
+        {
+          id: 'weekend',
+          badge: 'Блок 1 • Прошлые выходные',
+          title: 'Last Weekend (Как прошли выходные)',
+          accent: 'border-indigo-200 bg-indigo-50/40',
+          cards: [
+            {
+              id: 'sp-w1',
+              promptEn: 'What did you do last weekend? Say: "Last weekend I went to... and saw..."',
+              promptRu: 'Что ты делал(а) в прошлые выходные? Скажи: «В прошлые выходные я ходил(а) в... и видел(а)...»',
+              hint: 'Подставь своё место (the park, the cinema, my grandma) и скажи фразу вслух.'
+            },
+            {
+              id: 'sp-w2',
+              promptEn: 'Did you have a busy day? Say: "Yes, I had a great time!" or "No, I stayed home and rested."',
+              promptRu: 'Был ли у тебя насыщенный день? Ответь вслух о своих выходных.',
+              hint: 'Говори чётко и уверенно — можно выбрать свой вариант.'
+            }
+          ]
+        },
+        {
+          id: 'shopping',
+          badge: 'Блок 2 • Покупки и еда',
+          title: 'Shopping & Food Quantities (В магазине и за столом)',
+          accent: 'border-emerald-200 bg-emerald-50/40',
+          cards: [
+            {
+              id: 'sp-s1',
+              promptEn: 'Ask about quantities: "How many apples do we have? Do we have any juice?"',
+              promptRu: 'Спроси о количестве: «Сколько у нас яблок? Есть ли у нас какой-нибудь сок?»',
+              hint: 'Помни: many — для счёта поштучно, any — в вопросе.'
+            },
+            {
+              id: 'sp-s2',
+              promptEn: 'Say what you have: "We have some fruit, a little milk, and a lot of snacks."',
+              promptRu: 'Скажи, что есть: «У нас есть немного фруктов, чуть-чуть молока и много перекусов».',
+              hint: 'Произнеси медленно, выделяя слова количества.'
+            }
+          ]
+        },
+        {
+          id: 'advice',
+          badge: 'Блок 3 • Советы и правила',
+          title: 'Advice & Rules (Советы и важные правила)',
+          accent: 'border-amber-200 bg-amber-50/40',
+          cards: [
+            {
+              id: 'sp-a1',
+              promptEn: 'Give friendly advice: "You should read every day and sleep well."',
+              promptRu: 'Дай дружеский совет: «Тебе стоит читать каждый день и хорошо высыпаться».',
+              hint: '«Should» звучит мягко, как хороший совет друга.'
+            },
+            {
+              id: 'sp-a2',
+              promptEn: 'Talk about duties: "I have to do my homework and keep my desk clean."',
+              promptRu: 'Скажи об обязанностях: «Мне нужно сделать домашнее задание и держать стол в порядке».',
+              hint: 'Обрати внимание на чёткое произношение «have to».'
+            }
+          ]
+        },
+        {
+          id: 'opinions',
+          badge: 'Блок 4 • Впечатления и мнения',
+          title: 'Experiences & Opinions (Мнения и мини-диалог)',
+          accent: 'border-violet-200 bg-violet-50/40',
+          cards: [
+            {
+              id: 'sp-o1',
+              promptEn: 'Share your opinion: "This game is better than the last one, and it is the best!"',
+              promptRu: 'Поделись мнением: «Эта игра лучше прошлой, и она самая лучшая!»',
+              hint: 'Скажи с живой интонацией — будто советуешь игру другу.'
+            },
+            {
+              id: 'sp-o2',
+              promptEn: 'Mini-dialogue: Friend: "Are you studying now?" — You: "Yes, I am! I am learning fast!"',
+              promptRu: 'Мини-диалог: Друг: «Ты сейчас занимаешься?» — Ты: «Да! Я учусь быстро!»',
+              hint: 'Прочитай обе реплики вслух — по очереди за друга и за себя.'
+            }
+          ]
+        }
+      ];
+
+      function renderSpeakingSection() {
+        const container = document.getElementById('speakingCardsContainer');
+        if (!container) return;
+        container.innerHTML = '';
+
+        speakingThemes.forEach((theme) => {
+          const card = document.createElement('article');
+          card.className = `card-panel p-4 sm:p-6 space-y-3.5 border-2 ${theme.accent}`;
+
+          card.innerHTML = `
+            <div>
+              <span class="inline-block text-xs font-extrabold uppercase tracking-wider px-2.5 py-0.5 rounded-full bg-white border border-slate-200 text-slate-800 mb-1">
+                ${theme.badge}
+              </span>
+              <h3 class="text-lg sm:text-xl font-bold text-slate-900">${theme.title}</h3>
+            </div>
+            <div class="space-y-3" data-theme-list></div>
+          `;
+
+          const list = card.querySelector('[data-theme-list]');
+
+          theme.cards.forEach((item) => {
+            const done = state.spokenSpeakingIds.includes(item.id);
+            const row = document.createElement('div');
+            row.className = 'p-3.5 sm:p-4 rounded-2xl bg-white border border-slate-200 space-y-2.5';
+
+            row.innerHTML = `
+              <div class="flex flex-col sm:flex-row sm:items-start justify-between gap-2">
+                <div class="space-y-1">
+                  <div class="text-base sm:text-lg font-extrabold text-slate-900">${item.promptEn}</div>
+                  <div class="hint-item text-xs sm:text-sm font-semibold text-slate-600">${item.promptRu}</div>
+                </div>
+                <span class="shrink-0 self-start text-xs font-extrabold px-2.5 py-1 rounded-full ${done ? 'bg-emerald-100 text-emerald-800' : 'bg-slate-100 text-slate-600'}">
+                  ${done ? '✓ Сказано вслух' : 'Говорим вслух'}
+                </span>
+              </div>
+
+              <div class="hint-item text-xs text-amber-950 bg-amber-50 border border-amber-200 rounded-xl px-3 py-2">
+                💡 ${item.hint}
+              </div>
+
+              <div class="flex flex-wrap items-center gap-2">
+                <button type="button" data-sp-norm="${item.promptEn}" class="tap-btn px-3.5 py-2 bg-sky-50 hover:bg-sky-100 text-sky-900 border border-sky-200 font-bold text-xs sm:text-sm">
+                  🔊 Озвучить
+                </button>
+                <button type="button" data-sp-slow="${item.promptEn}" class="tap-btn px-3.5 py-2 bg-white hover:bg-sky-50 text-sky-900 border border-sky-300 font-bold text-xs sm:text-sm">
+                  🐢 Медленно
+                </button>
+                <button type="button" data-sp-said="${item.id}" class="tap-btn px-4 py-2 bg-emerald-500 hover:bg-emerald-600 text-white font-extrabold text-xs sm:text-sm sm:ml-auto">
+                  Сказал вслух (+1⭐)
+                </button>
+              </div>
+            `;
+
+            row.querySelector('[data-sp-norm]')?.addEventListener('click', () => {
+              speakText(item.promptEn, 0.94);
+            });
+
+            row.querySelector('[data-sp-slow]')?.addEventListener('click', () => {
+              speakText(item.promptEn, 0.72);
+            });
+
+            row.querySelector('[data-sp-said]')?.addEventListener('click', () => {
+              speakText(item.promptEn, 0.94);
+              if (!state.spokenSpeakingIds.includes(item.id)) {
+                state.spokenSpeakingIds.push(item.id);
+              }
+              saveState();
+              addStars(1);
+              renderSpeakingSection();
+            });
+
+            list?.appendChild(row);
+          });
+
+          container.appendChild(card);
+        });
+
+        applyHintsState();
+      }
+
+      // =====================================================================
+      // 10. RESET PROGRESS BUTTON (Inline two-tap confirmation)
+      // =====================================================================
+      const resetBtn = document.getElementById('resetProgressBtn');
+      let confirmResetPending = false;
+      let resetTimerId = null;
+
+      if (resetBtn) {
+        resetBtn.addEventListener('click', () => {
+          if (!confirmResetPending) {
+            confirmResetPending = true;
+            resetBtn.textContent = 'Точно сбросить?';
+            resetBtn.className = 'tap-btn px-3.5 py-2 rounded-2xl bg-rose-500 hover:bg-rose-600 text-white border border-rose-600 font-bold text-xs sm:text-sm';
+
+            clearTimeout(resetTimerId);
+            resetTimerId = setTimeout(() => {
+              confirmResetPending = false;
+              resetBtn.textContent = 'Сбросить прогресс';
+              resetBtn.className = 'tap-btn px-3.5 py-2 rounded-2xl bg-slate-100 hover:bg-slate-200 text-slate-700 border border-slate-200 font-semibold text-xs sm:text-sm';
+            }, 3500);
+            return;
+          }
+
+          clearTimeout(resetTimerId);
+          confirmResetPending = false;
+          resetBtn.textContent = 'Сбросить прогресс';
+          resetBtn.className = 'tap-btn px-3.5 py-2 rounded-2xl bg-slate-100 hover:bg-slate-200 text-slate-700 border border-slate-200 font-semibold text-xs sm:text-sm';
+
+          state = {
+            ...defaultState,
+            activeTab: state.activeTab,
+            hintsOn: state.hintsOn
+          };
+          selectedG3Indices = [];
+          saveState();
+
+          updateStarBadge(false);
+          renderAllGrammar();
+          renderGame1();
+          renderGame2();
+          renderGame3();
+          renderQuestSection();
+          renderSpeakingSection();
+          applyHintsState();
+        });
+      }
+
+      // =====================================================================
+      // 11. INITIALIZATION
+      // =====================================================================
+      updateStarBadge(false);
+      renderAllGrammar();
+      renderGame1();
+      renderGame2();
+      renderGame3();
+      renderQuestSection();
+      renderSpeakingSection();
+      applyHintsState();
+      switchTab(state.activeTab);
+    })();
+  </script>
+</body>
+</html>

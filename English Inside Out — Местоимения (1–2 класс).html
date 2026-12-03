@@ -1,0 +1,1289 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>English inside out • Education with Brave — Местоимения • 1–2 класс</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600;700&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      --bg-sun: #FFFDF7;
+      --bg-lavender: #F6F4FF;
+      --ink-primary: #1E293B;
+      --ink-secondary: #475569;
+    }
+
+    * {
+      box-sizing: border-box;
+      -webkit-tap-highlight-color: transparent;
+    }
+
+    html, body {
+      margin: 0;
+      padding: 0;
+      max-width: 100vw;
+      overflow-x: hidden;
+      font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+      color: var(--ink-primary);
+      background:
+        radial-gradient(circle at 12% 8%, rgba(251, 191, 36, 0.18), transparent 36%),
+        radial-gradient(circle at 90% 10%, rgba(139, 92, 246, 0.15), transparent 38%),
+        radial-gradient(circle at 48% 96%, rgba(14, 165, 233, 0.12), transparent 44%),
+        linear-gradient(180deg, var(--bg-sun) 0%, var(--bg-lavender) 100%);
+      min-height: 100vh;
+    }
+
+    h1, h2, h3, .font-display {
+      font-family: 'Fredoka', 'Inter', sans-serif;
+      letter-spacing: -0.01em;
+    }
+
+    .surface-card {
+      background: #FFFFFF;
+      border-radius: 22px;
+      border: 2px solid #E2E8F0;
+      box-shadow: 0 10px 24px -14px rgba(15, 23, 42, 0.10);
+    }
+
+    .btn-tap {
+      min-height: 48px;
+      border-radius: 16px;
+      transition: transform 0.12s ease, background-color 0.15s ease, border-color 0.15s ease, box-shadow 0.15s ease;
+      touch-action: manipulation;
+    }
+
+    .btn-tap:active {
+      transform: scale(0.97);
+    }
+
+    .nav-tab {
+      min-height: 54px;
+      border-radius: 18px;
+      border: 2px solid transparent;
+      transition: all 0.15s ease;
+      touch-action: manipulation;
+    }
+
+    .nav-tab[aria-selected="true"] {
+      transform: translateY(-2px);
+      box-shadow: 0 10px 20px -10px rgba(15, 23, 42, 0.25);
+    }
+
+    @keyframes slideUpPop {
+      from { opacity: 0; transform: translateY(8px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+
+    .view-enter {
+      animation: slideUpPop 0.22s ease-out forwards;
+    }
+
+    @keyframes starBounce {
+      0%, 100% { transform: scale(1); }
+      45% { transform: scale(1.08); }
+    }
+
+    .star-bounce {
+      animation: starBounce 0.32s ease;
+    }
+  </style>
+</head>
+<body class="pb-12">
+  <div class="mx-auto w-full max-w-4xl px-3.5 sm:px-6 pt-4 sm:pt-6">
+
+    <!-- Top Header: Brand, Title "Местоимения • 1–2 класс", Подсказки Toggle, Звёзды Counter -->
+    <header class="surface-card p-4 sm:p-5 mb-4">
+      <div class="flex flex-col lg:flex-row lg:items-center lg:justify-between gap-3.5">
+        <div class="flex items-start sm:items-center gap-3 min-w-0">
+          <!-- Friendly Mascot Badge -->
+          <div class="shrink-0 w-13 h-13 sm:w-14 sm:h-14 rounded-2xl bg-gradient-to-br from-violet-500 via-purple-500 to-amber-400 flex items-center justify-center shadow-md border-2 border-violet-200" aria-hidden="true">
+            <svg width="36" height="36" viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <path d="M9 14L13.5 6.5L19 13H21L26.5 6.5L31 14C33 17.5 32.5 22.5 29 26.5C26.5 29.5 23.5 31.5 20 31.5C16.5 31.5 13.5 29.5 11 26.5C7.5 22.5 7 17.5 9 14Z" fill="#FAF5FF"/>
+              <path d="M10.5 14L14 8L18.2 13.5H21.8L26 8L29.5 14C31 17 30.5 21.5 27.5 25C25.5 27.4 22.8 29 20 29C17.2 29 14.5 27.4 12.5 25C9.5 21.5 9 17 10.5 14Z" fill="#7C3AED"/>
+              <circle cx="15.5" cy="18" r="2.1" fill="#0F172A"/>
+              <circle cx="24.5" cy="18" r="2.1" fill="#0F172A"/>
+              <circle cx="16.2" cy="17.3" r="0.75" fill="#FFFFFF"/>
+              <circle cx="25.2" cy="17.3" r="0.75" fill="#FFFFFF"/>
+              <path d="M16 24.5C17.6 26.8 22.4 26.8 24 24.5" stroke="#FAF5FF" stroke-width="2.2" stroke-linecap="round"/>
+            </svg>
+          </div>
+
+          <div class="min-w-0">
+            <div class="flex flex-wrap items-center gap-1.5 mb-1">
+              <span class="inline-flex items-center px-2.5 py-0.5 rounded-full text-xs font-extrabold bg-violet-100 text-violet-900 border border-violet-200">
+                English inside out • Education with Brave
+              </span>
+              <span class="inline-flex items-center px-2.5 py-0.5 rounded-full text-xs font-semibold bg-amber-100 text-amber-900 border border-amber-200">
+                7–8 лет • Простые правила
+              </span>
+            </div>
+            <h1 class="text-xl sm:text-2xl font-bold text-slate-900 leading-tight break-words">
+              Местоимения • 1–2 класс
+            </h1>
+            <p class="text-xs sm:text-sm text-slate-600 mt-0.5">
+              Учимся говорить, кто это (I, you, he, she, it, we, they) и чей это предмет (my, your, his, her, its, our, their).
+            </p>
+          </div>
+        </div>
+
+        <!-- Right Controls: Подсказки Toggle, Звёзды Counter, Reset -->
+        <div class="flex flex-wrap items-center justify-between sm:justify-end gap-2 pt-2 lg:pt-0 border-t lg:border-t-0 border-slate-100">
+          <button
+            id="hintsToggleBtn"
+            type="button"
+            aria-pressed="true"
+            class="btn-tap px-3.5 py-2 rounded-2xl bg-amber-100 hover:bg-amber-200 text-amber-950 border border-amber-300 font-bold text-xs sm:text-sm"
+          >
+            💡 Подсказки: ВКЛ
+          </button>
+
+          <div id="starsBox" class="inline-flex items-center gap-1.5 px-3.5 py-2 rounded-2xl bg-violet-50 border-2 border-violet-300 text-violet-950 font-extrabold text-xs sm:text-sm">
+            <span class="text-base leading-none" aria-hidden="true">⭐</span>
+            <span>Звёзды: <span id="starsValue">0</span></span>
+          </div>
+
+          <button
+            id="resetBtn"
+            type="button"
+            class="btn-tap px-3.5 py-2 rounded-2xl bg-slate-100 hover:bg-slate-200 text-slate-700 border border-slate-200 font-semibold text-xs sm:text-sm"
+          >
+            Сбросить
+          </button>
+        </div>
+      </div>
+
+      <!-- Speech Fallback Notice -->
+      <div id="speechFallbackNotice" class="hidden mt-3 px-3.5 py-2.5 rounded-2xl bg-sky-50 border border-sky-200 text-xs sm:text-sm text-sky-900">
+        Озвучка на этом устройстве недоступна или выключена — смело произноси слова и фразы вслух сам(а) и опирайся на подсказки!
+      </div>
+    </header>
+
+    <!-- 4-Tab Navigation Bar -->
+    <nav aria-label="Разделы изучения местоимений" role="tablist" class="grid grid-cols-2 sm:grid-cols-4 gap-2.5 sm:gap-3 mb-5">
+      <button
+        id="tab-cards"
+        role="tab"
+        aria-selected="true"
+        aria-controls="panel-cards"
+        type="button"
+        data-tab="cards"
+        class="nav-tab btn-tap flex items-center justify-center gap-2 px-3 py-3 font-bold text-sm sm:text-base bg-violet-600 text-white"
+      >
+        <span class="text-lg leading-none" aria-hidden="true">🃏</span>
+        <span>Правило и карточки</span>
+      </button>
+
+      <button
+        id="tab-choice"
+        role="tab"
+        aria-selected="false"
+        aria-controls="panel-choice"
+        type="button"
+        data-tab="choice"
+        class="nav-tab btn-tap flex items-center justify-center gap-2 px-3 py-3 font-bold text-sm sm:text-base bg-white text-slate-800 border-slate-200 hover:border-sky-300"
+      >
+        <span class="text-lg leading-none" aria-hidden="true">✅</span>
+        <span>Выбери слово</span>
+      </button>
+
+      <button
+        id="tab-quest"
+        role="tab"
+        aria-selected="false"
+        aria-controls="panel-quest"
+        type="button"
+        data-tab="quest"
+        class="nav-tab btn-tap flex items-center justify-center gap-2 px-3 py-3 font-bold text-sm sm:text-base bg-white text-slate-800 border-slate-200 hover:border-amber-300"
+      >
+        <span class="text-lg leading-none" aria-hidden="true">🧩</span>
+        <span>Квест «Кто чей?»</span>
+      </button>
+
+      <button
+        id="tab-speak"
+        role="tab"
+        aria-selected="false"
+        aria-controls="panel-speak"
+        type="button"
+        data-tab="speak"
+        class="nav-tab btn-tap flex items-center justify-center gap-2 px-3 py-3 font-bold text-sm sm:text-base bg-white text-slate-800 border-slate-200 hover:border-emerald-300"
+      >
+        <span class="text-lg leading-none" aria-hidden="true">🗣️</span>
+        <span>Говорим вслух</span>
+      </button>
+    </nav>
+
+    <!-- ===================================================================== -->
+    <!-- TAB 1: ПРАВИЛО И КАРТОЧКИ                                             -->
+    <!-- ===================================================================== -->
+    <section id="panel-cards" role="tabpanel" aria-labelledby="tab-cards" class="space-y-5 view-enter">
+      <!-- Friendly Simple Rules Overview -->
+      <article class="surface-card p-4 sm:p-6 space-y-4">
+        <div class="flex flex-wrap items-center justify-between gap-2">
+          <div>
+            <span class="inline-block text-xs font-extrabold uppercase tracking-wider px-2.5 py-0.5 rounded-full bg-violet-100 text-violet-900 mb-1">
+              Правило простыми словами
+            </span>
+            <h2 class="text-xl sm:text-2xl font-bold text-slate-900">Кто говорит, к кому обращаемся и чей предмет?</h2>
+          </div>
+          <button
+            type="button"
+            data-local-hint="rule-extra-hint"
+            class="btn-tap px-3.5 py-2 rounded-xl bg-amber-100 hover:bg-amber-200 text-amber-950 border border-amber-300 text-xs sm:text-sm font-bold"
+          >
+            💡 Секрет-подсказка
+          </button>
+        </div>
+
+        <div id="rule-extra-hint" class="hidden p-3.5 rounded-2xl bg-amber-50 border-2 border-amber-200 text-xs sm:text-sm text-amber-950">
+          <strong>В чём разница?</strong> Сначала мы говорим, <em>кто</em> это (<strong>I, you, he, she, it, we, they</strong>), а рядом ставим слово, <em>чей</em> это предмет (<strong>my, your, his, her, its, our, their</strong>). Например: <em>I have my book.</em> (У меня есть моя книга.)
+        </div>
+
+        <!-- 4 Friendly Rule Pillars -->
+        <div class="grid grid-cols-1 sm:grid-cols-2 gap-3.5">
+          <div class="p-4 rounded-2xl bg-violet-50/70 border border-violet-200 space-y-1.5">
+            <div class="text-xs font-extrabold uppercase tracking-wider text-violet-800">1. Кто говорит и к кому обращаемся</div>
+            <div class="text-base sm:text-lg font-extrabold text-slate-900">I • my &nbsp;|&nbsp; you • your</div>
+            <p class="text-xs sm:text-sm text-slate-700 leading-relaxed">
+              <strong>I / my</strong> — про себя (я / мой). <strong>You / your</strong> — к другу или собеседнику (ты, вы / твой, ваш).
+            </p>
+          </div>
+
+          <div class="p-4 rounded-2xl bg-sky-50/70 border border-sky-200 space-y-1.5">
+            <div class="text-xs font-extrabold uppercase tracking-wider text-sky-800">2. Один мальчик или девочка</div>
+            <div class="text-base sm:text-lg font-extrabold text-slate-900">he • his &nbsp;|&nbsp; she • her</div>
+            <p class="text-xs sm:text-sm text-slate-700 leading-relaxed">
+              <strong>He / his</strong> — про одного мальчика или папу (он / его). <strong>She / her</strong> — про одну девочку или маму (она / её).
+            </p>
+          </div>
+
+          <div class="p-4 rounded-2xl bg-amber-50/70 border border-amber-200 space-y-1.5">
+            <div class="text-xs font-extrabold uppercase tracking-wider text-amber-800">3. Один предмет или зверёк</div>
+            <div class="text-base sm:text-lg font-extrabold text-slate-900">it • its</div>
+            <p class="text-xs sm:text-sm text-slate-700 leading-relaxed">
+              <strong>It / its</strong> — про один предмет, игрушку или животное (оно / его, её). Например: мяч и его цвет.
+            </p>
+          </div>
+
+          <div class="p-4 rounded-2xl bg-emerald-50/70 border border-emerald-200 space-y-1.5">
+            <div class="text-xs font-extrabold uppercase tracking-wider text-emerald-800">4. Целая компания (много)</div>
+            <div class="text-base sm:text-lg font-extrabold text-slate-900">we • our &nbsp;|&nbsp; they • their</div>
+            <p class="text-xs sm:text-sm text-slate-700 leading-relaxed">
+              <strong>We / our</strong> — мы и наш(е). <strong>They / their</strong> — они (люди, звери или вещи) и их.
+            </p>
+          </div>
+        </div>
+      </article>
+
+      <!-- Flashcards Filter & Grid -->
+      <div class="surface-card p-4 sm:p-5 space-y-4">
+        <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-2">
+          <div>
+            <h2 class="text-lg sm:text-xl font-bold text-slate-900">Интерактивные карточки</h2>
+            <p class="text-xs sm:text-sm text-slate-600">
+              Слушай слово и фразу, читай вслух и нажимай «Сказал вслух (+1★)».
+            </p>
+          </div>
+          <div id="cardGroupPills" class="flex flex-wrap gap-2" role="group" aria-label="Группа карточек"></div>
+        </div>
+
+        <div id="flashcardsGrid" class="grid grid-cols-1 sm:grid-cols-2 gap-3.5"></div>
+      </div>
+    </section>
+
+    <!-- ===================================================================== -->
+    <!-- TAB 2: ВЫБЕРИ СЛОВО                                                   -->
+    <!-- ===================================================================== -->
+    <section id="panel-choice" role="tabpanel" aria-labelledby="tab-choice" class="hidden space-y-4 view-enter">
+      <div class="surface-card p-4 sm:p-6 space-y-4">
+        <div class="flex flex-wrap items-center justify-between gap-2">
+          <div>
+            <span class="inline-block text-xs font-extrabold uppercase tracking-wider px-2.5 py-0.5 rounded-full bg-sky-100 text-sky-900 mb-1">
+              Тренировка выбора
+            </span>
+            <h2 class="text-xl sm:text-2xl font-bold text-slate-900">Выбери слово</h2>
+            <p class="text-xs sm:text-sm text-slate-600">
+              Смотри подсказку о герое или предмете и выбирай верное местоимение. За каждый новый верный ответ — <span class="font-bold text-amber-600">+1 ⭐</span>!
+            </p>
+          </div>
+          <button
+            id="choiceHintBtn"
+            type="button"
+            class="btn-tap px-3.5 py-2 rounded-xl bg-amber-100 hover:bg-amber-200 text-amber-950 border border-amber-300 text-xs sm:text-sm font-bold"
+          >
+            💡 Подсказка
+          </button>
+        </div>
+
+        <!-- Question Progress & Step Controls -->
+        <div class="flex items-center justify-between text-xs font-bold text-slate-600">
+          <span id="choiceProgressLabel">Задание 1 из 8</span>
+          <span id="choiceSolvedBadge" class="text-emerald-700"></span>
+        </div>
+
+        <!-- Toggleable Hint for Current Question -->
+        <div id="choiceHintBox" class="hidden p-3.5 rounded-2xl bg-amber-50 border-2 border-amber-200 text-xs sm:text-sm text-amber-950"></div>
+
+        <!-- Active Practice Card -->
+        <div id="choiceArena" class="p-4 sm:p-6 rounded-3xl bg-gradient-to-br from-sky-50/80 via-white to-violet-50/70 border-2 border-sky-200 space-y-4"></div>
+
+        <!-- Prev / Next Buttons -->
+        <div class="flex items-center justify-between gap-3 pt-1">
+          <button id="choicePrevBtn" type="button" class="btn-tap px-4 py-2.5 bg-slate-100 hover:bg-slate-200 text-slate-800 border border-slate-200 font-bold text-xs sm:text-sm">
+            ← Назад
+          </button>
+          <button id="choiceNextBtn" type="button" class="btn-tap px-5 py-2.5 bg-sky-500 hover:bg-sky-600 text-white font-bold text-xs sm:text-sm">
+            Следующее →
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================================================================== -->
+    <!-- TAB 3: КВЕСТ «КТО ЧЕЙ?»                                              -->
+    <!-- ===================================================================== -->
+    <section id="panel-quest" role="tabpanel" aria-labelledby="tab-quest" class="hidden space-y-4 view-enter">
+      <div class="surface-card p-4 sm:p-6 space-y-4">
+        <div class="flex flex-wrap items-center justify-between gap-2">
+          <div>
+            <span class="inline-block text-xs font-extrabold uppercase tracking-wider px-2.5 py-0.5 rounded-full bg-amber-100 text-amber-900 mb-1">
+              Сюжетный мини-квест • 4 шага
+            </span>
+            <h2 class="text-xl sm:text-2xl font-bold text-slate-900">Квест «Кто чей?»</h2>
+            <p class="text-xs sm:text-sm text-slate-600">
+              Помогаем героям собрать вещи и назвать, кто есть кто! За прохождение всего квеста — награда <span class="font-bold text-amber-600">+3 ⭐</span>.
+            </p>
+          </div>
+          <button
+            id="questHintBtn"
+            type="button"
+            class="btn-tap px-3.5 py-2 rounded-xl bg-amber-100 hover:bg-amber-200 text-amber-950 border border-amber-300 text-xs sm:text-sm font-bold"
+          >
+            💡 Подсказка
+          </button>
+        </div>
+
+        <!-- Quest Progress Bar -->
+        <div class="space-y-1.5">
+          <div class="flex items-center justify-between text-xs font-bold text-slate-600">
+            <span id="questStepLabel">Шаг 1 из 4</span>
+            <span id="questPctLabel">25%</span>
+          </div>
+          <div class="w-full h-3.5 rounded-full bg-slate-100 overflow-hidden border border-slate-200">
+            <div id="questBarFill" class="h-full bg-gradient-to-r from-violet-500 via-amber-400 to-emerald-500 transition-all duration-300" style="width: 25%;"></div>
+          </div>
+        </div>
+
+        <!-- Hint Box -->
+        <div id="questHintBox" class="hidden p-3.5 rounded-2xl bg-amber-50 border-2 border-amber-200 text-xs sm:text-sm text-amber-950"></div>
+
+        <!-- Quest Stage -->
+        <div id="questStage" class="p-4 sm:p-6 rounded-3xl bg-gradient-to-b from-amber-50/75 via-white to-violet-50/70 border-2 border-amber-200 space-y-4"></div>
+      </div>
+    </section>
+
+    <!-- ===================================================================== -->
+    <!-- TAB 4: ГОВОРИМ ВСЛУХ                                                  -->
+    <!-- ===================================================================== -->
+    <section id="panel-speak" role="tabpanel" aria-labelledby="tab-speak" class="hidden space-y-4 view-enter">
+      <div class="surface-card p-4 sm:p-5 bg-gradient-to-r from-emerald-50 via-white to-violet-50 border-emerald-200">
+        <h2 class="text-xl sm:text-2xl font-bold text-slate-900">Говорим вслух: короткие фразы каждый день</h2>
+        <p class="text-xs sm:text-sm text-slate-600 mt-1">
+          Пробуй говорить о себе, о друге и о питомце или игрушке. Нажимай «Озвучить» или «Медленно», повторяй вслух и жми «+1★ за фразу»!
+        </p>
+      </div>
+
+      <div id="speakingBlocksList" class="space-y-4"></div>
+    </section>
+
+  </div>
+
+  <script>
+    (function () {
+      'use strict';
+
+      // =====================================================================
+      // 1. STATE & SAFE STORAGE
+      // =====================================================================
+      const STORAGE_KEY = 'eio_brave_pronouns_12_v1';
+
+      const defaultState = {
+        stars: 0,
+        activeTab: 'cards',
+        hintsOn: true,
+        cardGroup: 'all',
+        spokenFlashcards: [],
+        choiceIndex: 0,
+        solvedChoiceIds: [],
+        questStep: 0,
+        questAnswers: [],
+        questBonusClaimed: false,
+        spokenPhraseIds: []
+      };
+
+      function loadState() {
+        try {
+          const raw = localStorage.getItem(STORAGE_KEY);
+          if (!raw) return { ...defaultState };
+          const parsed = JSON.parse(raw);
+          return {
+            ...defaultState,
+            ...parsed,
+            stars: Number.isFinite(Number(parsed.stars)) ? Math.max(0, Number(parsed.stars)) : 0,
+            hintsOn: typeof parsed.hintsOn === 'boolean' ? parsed.hintsOn : true,
+            spokenFlashcards: Array.isArray(parsed.spokenFlashcards) ? parsed.spokenFlashcards : [],
+            solvedChoiceIds: Array.isArray(parsed.solvedChoiceIds) ? parsed.solvedChoiceIds : [],
+            questAnswers: Array.isArray(parsed.questAnswers) ? parsed.questAnswers : [],
+            questBonusClaimed: Boolean(parsed.questBonusClaimed),
+            spokenPhraseIds: Array.isArray(parsed.spokenPhraseIds) ? parsed.spokenPhraseIds : []
+          };
+        } catch (err) {
+          return { ...defaultState };
+        }
+      }
+
+      function saveState() {
+        try {
+          localStorage.setItem(STORAGE_KEY, JSON.stringify(state));
+        } catch (err) {
+          // Safe ignore in restricted storage mode
+        }
+      }
+
+      let state = loadState();
+
+      function addStars(amount = 1) {
+        state.stars += amount;
+        saveState();
+        renderStarsDisplay(true);
+      }
+
+      function renderStarsDisplay(animate = false) {
+        const valEl = document.getElementById('starsValue');
+        const boxEl = document.getElementById('starsBox');
+        if (valEl) valEl.textContent = String(state.stars);
+        if (animate && boxEl) {
+          boxEl.classList.remove('star-bounce');
+          void boxEl.offsetWidth;
+          boxEl.classList.add('star-bounce');
+        }
+      }
+
+      // =====================================================================
+      // 2. SPEECH SYNTHESIS (NORMAL + SLOW + SAFE FALLBACK)
+      // =====================================================================
+      const speechAvailable =
+        typeof window !== 'undefined' &&
+        'speechSynthesis' in window &&
+        typeof window.SpeechSynthesisUtterance === 'function';
+
+      let fallbackShown = false;
+
+      function showFallbackNotice() {
+        if (fallbackShown) return;
+        fallbackShown = true;
+        const notice = document.getElementById('speechFallbackNotice');
+        if (notice) notice.classList.remove('hidden');
+      }
+
+      function speakEnglish(text, rate = 0.94) {
+        if (!text) return;
+        if (!speechAvailable) {
+          showFallbackNotice();
+          return;
+        }
+        try {
+          window.speechSynthesis.cancel();
+          const utterance = new window.SpeechSynthesisUtterance(text);
+          utterance.lang = 'en-US';
+          utterance.rate = rate;
+          utterance.pitch = 1.05;
+
+          const voices = window.speechSynthesis.getVoices ? window.speechSynthesis.getVoices() : [];
+          const enVoice = voices.find((v) => v.lang && v.lang.toLowerCase().startsWith('en'));
+          if (enVoice) utterance.voice = enVoice;
+
+          utterance.onerror = function () {
+            showFallbackNotice();
+          };
+
+          window.speechSynthesis.speak(utterance);
+        } catch (err) {
+          showFallbackNotice();
+        }
+      }
+
+      // =====================================================================
+      // 3. HINTS TOGGLE & TAB NAVIGATION
+      // =====================================================================
+      const hintsToggleBtn = document.getElementById('hintsToggleBtn');
+
+      function applyHintsState() {
+        if (hintsToggleBtn) {
+          hintsToggleBtn.setAttribute('aria-pressed', String(state.hintsOn));
+          hintsToggleBtn.textContent = state.hintsOn ? '💡 Подсказки: ВКЛ' : '🙈 Подсказки: ВЫКЛ';
+        }
+        document.querySelectorAll('.hint-text').forEach((el) => {
+          if (state.hintsOn) {
+            el.classList.remove('hidden');
+          } else {
+            el.classList.add('hidden');
+          }
+        });
+      }
+
+      if (hintsToggleBtn) {
+        hintsToggleBtn.addEventListener('click', () => {
+          state.hintsOn = !state.hintsOn;
+          saveState();
+          applyHintsState();
+        });
+      }
+
+      const tabButtons = Array.from(document.querySelectorAll('[role="tab"]'));
+      const tabPanels = {
+        cards: document.getElementById('panel-cards'),
+        choice: document.getElementById('panel-choice'),
+        quest: document.getElementById('panel-quest'),
+        speak: document.getElementById('panel-speak')
+      };
+
+      const activeTabStyle = {
+        cards: 'bg-violet-600 text-white border-violet-700',
+        choice: 'bg-sky-500 text-white border-sky-600',
+        quest: 'bg-amber-500 text-white border-amber-600',
+        speak: 'bg-emerald-500 text-white border-emerald-600'
+      };
+
+      function switchTab(tabId) {
+        if (!tabPanels[tabId]) tabId = 'cards';
+        state.activeTab = tabId;
+        saveState();
+
+        tabButtons.forEach((btn) => {
+          const isCurrent = btn.dataset.tab === tabId;
+          btn.setAttribute('aria-selected', String(isCurrent));
+          btn.className = 'nav-tab btn-tap flex items-center justify-center gap-2 px-3 py-3 font-bold text-sm sm:text-base ';
+          if (isCurrent) {
+            btn.className += activeTabStyle[tabId];
+          } else {
+            btn.className += 'bg-white text-slate-800 border-slate-200 hover:border-violet-300';
+          }
+        });
+
+        Object.keys(tabPanels).forEach((key) => {
+          const panel = tabPanels[key];
+          if (!panel) return;
+          if (key === tabId) {
+            panel.classList.remove('hidden');
+            panel.classList.remove('view-enter');
+            void panel.offsetWidth;
+            panel.classList.add('view-enter');
+          } else {
+            panel.classList.add('hidden');
+          }
+        });
+      }
+
+      tabButtons.forEach((btn) => {
+        btn.addEventListener('click', () => switchTab(btn.dataset.tab));
+      });
+
+      document.addEventListener('click', (event) => {
+        const localHintBtn = event.target.closest('[data-local-hint]');
+        if (localHintBtn) {
+          const id = localHintBtn.getAttribute('data-local-hint');
+          const box = document.getElementById(id);
+          if (box) box.classList.toggle('hidden');
+        }
+      });
+
+      // =====================================================================
+      // 4. TAB 1: ПРАВИЛО И КАРТОЧКИ (Personal + Possessive Pronouns)
+      // =====================================================================
+      const pronounCards = [
+        // Who speaks / who we talk to
+        { id: 'c-i', group: 'speaker', emoji: '🙋', word: 'I', ru: 'я', exampleEn: 'I am ready.', exampleRu: 'Я готов(а).' },
+        { id: 'c-my', group: 'speaker', emoji: '🎒', word: 'my', ru: 'мой / моя / моё / мои', exampleEn: 'This is my bag.', exampleRu: 'Это мой рюкзак.' },
+        { id: 'c-you', group: 'speaker', emoji: '👋', word: 'you', ru: 'ты / вы', exampleEn: 'You are kind.', exampleRu: 'Ты добрый.' },
+        { id: 'c-your', group: 'speaker', emoji: '🎨', word: 'your', ru: 'твой / твоя / ваш', exampleEn: 'I like your hat.', exampleRu: 'Мне нравится твоя шапка.' },
+
+        // Boy & Girl
+        { id: 'c-he', group: 'person', emoji: '👦', word: 'he', ru: 'он (о мальчике/мужчине)', exampleEn: 'He can jump.', exampleRu: 'Он умеет прыгать.' },
+        { id: 'c-his', group: 'person', emoji: '⚽', word: 'his', ru: 'его (мальчика/мужчины)', exampleEn: 'It is his ball.', exampleRu: 'Это его мяч.' },
+        { id: 'c-she', group: 'person', emoji: '👧', word: 'she', ru: 'она (о девочке/женщине)', exampleEn: 'She is happy.', exampleRu: 'Она счастлива.' },
+        { id: 'c-her', group: 'person', emoji: '🎀', word: 'her', ru: 'её (девочки/женщины)', exampleEn: 'This is her book.', exampleRu: 'Это её книга.' },
+
+        // Thing / Pet & Group
+        { id: 'c-it', group: 'thing_group', emoji: '🐱', word: 'it', ru: 'оно / он / она (предмет или зверёк)', exampleEn: 'It is a cute cat.', exampleRu: 'Это милый кот.' },
+        { id: 'c-its', group: 'thing_group', emoji: '🐾', word: 'its', ru: 'его / её (предмета или зверька)', exampleEn: 'The cat likes its milk.', exampleRu: 'Кот любит своё молочко.' },
+        { id: 'c-we', group: 'thing_group', emoji: '👫', word: 'we', ru: 'мы', exampleEn: 'We are friends.', exampleRu: 'Мы друзья.' },
+        { id: 'c-our', group: 'thing_group', emoji: '🏠', word: 'our', ru: 'наш / наша / наше / наши', exampleEn: 'This is our school.', exampleRu: 'Это наша школа.' },
+        { id: 'c-they', group: 'thing_group', emoji: '🧸', word: 'they', ru: 'они', exampleEn: 'They are funny.', exampleRu: 'Они весёлые.' },
+        { id: 'c-their', group: 'thing_group', emoji: '🎈', word: 'their', ru: 'их', exampleEn: 'These are their toys.', exampleRu: 'Это их игрушки.' }
+      ];
+
+      const cardGroups = [
+        { id: 'all', label: 'Все (14)' },
+        { id: 'speaker', label: 'Я и Ты (I/my, you/your)' },
+        { id: 'person', label: 'Он и Она (he/his, she/her)' },
+        { id: 'thing_group', label: 'Вещь и Мы/Они (it/its, we/our, they/their)' }
+      ];
+
+      function renderCardsSection() {
+        const groupBar = document.getElementById('cardGroupPills');
+        const grid = document.getElementById('flashcardsGrid');
+
+        if (groupBar) {
+          groupBar.innerHTML = '';
+          cardGroups.forEach((grp) => {
+            const active = state.cardGroup === grp.id;
+            const btn = document.createElement('button');
+            btn.type = 'button';
+            btn.className =
+              'btn-tap px-3 py-1.5 rounded-xl text-xs font-bold border-2 ' +
+              (active
+                ? 'bg-violet-600 text-white border-violet-700'
+                : 'bg-white hover:bg-violet-50 text-slate-800 border-slate-200');
+            btn.textContent = grp.label;
+            btn.addEventListener('click', () => {
+              state.cardGroup = grp.id;
+              saveState();
+              renderCardsSection();
+            });
+            groupBar.appendChild(btn);
+          });
+        }
+
+        if (!grid) return;
+        grid.innerHTML = '';
+
+        const filtered =
+          state.cardGroup === 'all'
+            ? pronounCards
+            : pronounCards.filter((c) => c.group === state.cardGroup);
+
+        filtered.forEach((card) => {
+          const spoken = state.spokenFlashcards.includes(card.id);
+          const el = document.createElement('article');
+          el.className = 'surface-card p-4 flex flex-col justify-between gap-3';
+
+          el.innerHTML = `
+            <div class="flex items-start justify-between gap-2">
+              <div class="flex items-center gap-3">
+                <span class="text-3xl sm:text-4xl leading-none select-none" aria-hidden="true">${card.emoji}</span>
+                <div>
+                  <div class="text-2xl sm:text-3xl font-extrabold text-violet-700 leading-none">${card.word}</div>
+                  <div class="hint-text text-xs sm:text-sm font-semibold text-slate-600 mt-1">${card.ru}</div>
+                </div>
+              </div>
+              <span class="shrink-0 text-xs font-extrabold px-2.5 py-1 rounded-full ${spoken ? 'bg-emerald-100 text-emerald-800' : 'bg-slate-100 text-slate-600'}">
+                ${spoken ? '✓ Сказано' : 'Вслух'}
+              </span>
+            </div>
+
+            <div class="p-3 rounded-2xl bg-slate-50 border border-slate-200">
+              <div class="text-sm sm:text-base font-bold text-slate-900">${card.exampleEn}</div>
+              <div class="hint-text text-xs text-slate-600 mt-0.5">${card.exampleRu}</div>
+            </div>
+
+            <div class="flex flex-wrap items-center gap-2">
+              <button type="button" data-speak-norm="${card.word}. ${card.exampleEn}" class="btn-tap flex-1 py-2 px-3 bg-sky-50 hover:bg-sky-100 text-sky-900 border border-sky-200 font-bold text-xs">
+                🔊 Озвучить
+              </button>
+              <button type="button" data-speak-slow="${card.word}. ${card.exampleEn}" class="btn-tap py-2 px-3 bg-white hover:bg-sky-50 text-sky-900 border border-sky-300 font-bold text-xs">
+                🐢 Медленно
+              </button>
+              <button type="button" data-said-card="${card.id}" class="btn-tap w-full py-2 px-3 bg-emerald-500 hover:bg-emerald-600 text-white font-extrabold text-xs sm:text-sm">
+                Сказал вслух (+1★)
+              </button>
+            </div>
+          `;
+
+          el.querySelector('[data-speak-norm]')?.addEventListener('click', (e) => {
+            speakEnglish(e.currentTarget.getAttribute('data-speak-norm'), 0.94);
+          });
+
+          el.querySelector('[data-speak-slow]')?.addEventListener('click', (e) => {
+            speakEnglish(e.currentTarget.getAttribute('data-speak-slow'), 0.72);
+          });
+
+          el.querySelector('[data-said-card]')?.addEventListener('click', () => {
+            speakEnglish(`${card.word}. ${card.exampleEn}`, 0.94);
+            if (!state.spokenFlashcards.includes(card.id)) {
+              state.spokenFlashcards.push(card.id);
+              saveState();
+              addStars(1);
+            }
+            renderCardsSection();
+          });
+
+          grid.appendChild(el);
+        });
+
+        applyHintsState();
+      }
+
+      // =====================================================================
+      // 5. TAB 2: ВЫБЕРИ СЛОВО (Choice Practice)
+      // =====================================================================
+      const choiceTasks = [
+        {
+          id: 'ch-boy-1',
+          emoji: '👦🏃',
+          clue: 'Говорим про одного мальчика: «Он бежит быстро».',
+          phrase: '___ runs fast.',
+          spokenFull: 'He runs fast.',
+          options: ['He', 'She', 'They'],
+          answer: 'He',
+          hint: 'Мальчик один — это «он». Выбираем «He».'
+        },
+        {
+          id: 'ch-boy-2',
+          emoji: '👦⚽',
+          clue: 'Чей это мяч? Это мяч мальчика («его мяч»).',
+          phrase: 'It is ___ ball.',
+          spokenFull: 'It is his ball.',
+          options: ['his', 'her', 'our'],
+          answer: 'his',
+          hint: 'Предмет принадлежит одному мальчику — ставим «his» (его).'
+        },
+        {
+          id: 'ch-self-1',
+          emoji: '🙋🎨',
+          clue: 'Я говорю о себе: «Я люблю рисовать».',
+          phrase: '___ like to draw.',
+          spokenFull: 'I like to draw.',
+          options: ['I', 'It', 'They'],
+          answer: 'I',
+          hint: 'Когда говоришь о себе — это всегда «I» (я).'
+        },
+        {
+          id: 'ch-self-2',
+          emoji: '🙋📚',
+          clue: 'Чья это книга? Это «моя книга».',
+          phrase: 'This is ___ book.',
+          spokenFull: 'This is my book.',
+          options: ['my', 'your', 'their'],
+          answer: 'my',
+          hint: '«Мой / моя» о себе — это слово «my».'
+        },
+        {
+          id: 'ch-cat-1',
+          emoji: '🐱🐾',
+          clue: 'Говорим про котёнка: «У него (котёнка) есть хвост».',
+          phrase: 'The cat has ___ tail.',
+          spokenFull: 'The cat has its tail.',
+          options: ['its', 'his', 'her'],
+          answer: 'its',
+          hint: 'Котёнок — зверёк. «Его» про животное или вещь — «its».'
+        },
+        {
+          id: 'ch-cat-2',
+          emoji: '🐶✨',
+          clue: 'Смотрим на собачку: «Она (собачка) весёлая».',
+          phrase: '___ is a happy dog.',
+          spokenFull: 'It is a happy dog.',
+          options: ['It', 'We', 'You'],
+          answer: 'It',
+          hint: 'Один зверёк или предмет — «It».'
+        },
+        {
+          id: 'ch-girl-1',
+          emoji: '👧🎀',
+          clue: 'Говорим про одну девочку: «Она читает».',
+          phrase: '___ can read.',
+          spokenFull: 'She can read.',
+          options: ['She', 'He', 'It'],
+          answer: 'She',
+          hint: 'Одна девочка — это «она», значит «She».'
+        },
+        {
+          id: 'ch-group-1',
+          emoji: '👫🎈',
+          clue: 'Много ребят вместе: «Они играют» и «их шарики».',
+          phrase: '___ play with ___ balloons.',
+          spokenFull: 'They play with their balloons.',
+          options: ['They / their', 'He / his', 'I / my'],
+          answer: 'They / their',
+          hint: 'Ребят много — «они» (They) и «их» (their).'
+        }
+      ];
+
+      function renderChoiceSection() {
+        const idx = ((state.choiceIndex % choiceTasks.length) + choiceTasks.length) % choiceTasks.length;
+        state.choiceIndex = idx;
+        const task = choiceTasks[idx];
+
+        const progEl = document.getElementById('choiceProgressLabel');
+        const solvedBadge = document.getElementById('choiceSolvedBadge');
+        const hintBox = document.getElementById('choiceHintBox');
+        const arena = document.getElementById('choiceArena');
+
+        if (progEl) progEl.textContent = `Задание ${idx + 1} из ${choiceTasks.length}`;
+        if (solvedBadge) {
+          solvedBadge.textContent = `Решено: ${state.solvedChoiceIds.length} / ${choiceTasks.length}`;
+        }
+        if (hintBox) {
+          hintBox.textContent = `💡 Подсказка: ${task.hint}`;
+        }
+
+        if (!arena) return;
+        const alreadySolved = state.solvedChoiceIds.includes(task.id);
+
+        arena.innerHTML = `
+          <div class="flex flex-wrap items-center justify-between gap-2">
+            <div class="flex items-center gap-3">
+              <span class="text-4xl sm:text-5xl leading-none select-none" aria-hidden="true">${task.emoji}</span>
+              <div class="text-sm sm:text-base font-bold text-slate-800">${task.clue}</div>
+            </div>
+            <button id="choiceListenBtn" type="button" class="btn-tap px-3.5 py-2 rounded-xl bg-white hover:bg-sky-50 text-sky-900 border border-sky-300 text-xs sm:text-sm font-bold">
+              🔊 Озвучить пример
+            </button>
+          </div>
+
+          <div class="p-4 rounded-2xl bg-white border border-sky-200">
+            <div class="text-xs font-bold uppercase text-sky-700 mb-1">Вставь верное слово</div>
+            <div class="text-xl sm:text-2xl font-extrabold text-slate-900">${task.phrase}</div>
+          </div>
+
+          <div id="choiceOptionsGrid" class="flex flex-wrap gap-2.5"></div>
+          <div id="choiceFeedback" class="min-h-[26px] text-sm font-bold ${alreadySolved ? 'text-emerald-700' : 'text-slate-800'}">
+            ${alreadySolved ? `✅ Уже решено верно: «${task.spokenFull}»` : ''}
+          </div>
+        `;
+
+        document.getElementById('choiceListenBtn')?.addEventListener('click', () => {
+          speakEnglish(task.spokenFull, 0.94);
+        });
+
+        const optsGrid = document.getElementById('choiceOptionsGrid');
+        const fbEl = document.getElementById('choiceFeedback');
+
+        if (optsGrid) {
+          task.options.forEach((opt) => {
+            const btn = document.createElement('button');
+            btn.type = 'button';
+            const isSolvedCorrect = alreadySolved && opt === task.answer;
+            btn.className =
+              'btn-tap px-5 py-2.5 rounded-2xl font-extrabold text-base border-2 ' +
+              (isSolvedCorrect
+                ? 'bg-emerald-500 text-white border-emerald-600'
+                : 'bg-white hover:bg-violet-50 text-slate-900 border-slate-300 hover:border-violet-400');
+            btn.textContent = opt;
+
+            btn.addEventListener('click', () => {
+              speakEnglish(task.spokenFull, 0.94);
+              if (opt === task.answer) {
+                btn.className = 'btn-tap px-5 py-2.5 rounded-2xl font-extrabold text-base bg-emerald-500 text-white border-2 border-emerald-600 star-bounce';
+                if (!state.solvedChoiceIds.includes(task.id)) {
+                  state.solvedChoiceIds.push(task.id);
+                  saveState();
+                  addStars(1);
+                  if (solvedBadge) {
+                    solvedBadge.textContent = `Решено: ${state.solvedChoiceIds.length} / ${choiceTasks.length}`;
+                  }
+                  if (fbEl) {
+                    fbEl.className = 'min-h-[26px] text-sm font-bold text-emerald-700';
+                    fbEl.textContent = `🎉 Верно! «${task.spokenFull}». +1 ⭐`;
+                  }
+                } else if (fbEl) {
+                  fbEl.className = 'min-h-[26px] text-sm font-bold text-emerald-700';
+                  fbEl.textContent = `✅ Отлично! «${task.spokenFull}».`;
+                }
+              } else {
+                btn.className = 'btn-tap px-5 py-2.5 rounded-2xl font-extrabold text-base bg-rose-100 text-rose-900 border-2 border-rose-300';
+                if (fbEl) {
+                  fbEl.className = 'min-h-[26px] text-sm font-bold text-rose-700';
+                  fbEl.textContent = 'Попробуй другой вариант — нажми «💡 Подсказка», если нужно!';
+                }
+              }
+            });
+
+            optsGrid.appendChild(btn);
+          });
+        }
+      }
+
+      document.getElementById('choiceHintBtn')?.addEventListener('click', () => {
+        document.getElementById('choiceHintBox')?.classList.toggle('hidden');
+      });
+
+      document.getElementById('choicePrevBtn')?.addEventListener('click', () => {
+        state.choiceIndex = (state.choiceIndex - 1 + choiceTasks.length) % choiceTasks.length;
+        saveState();
+        renderChoiceSection();
+      });
+
+      document.getElementById('choiceNextBtn')?.addEventListener('click', () => {
+        state.choiceIndex = (state.choiceIndex + 1) % choiceTasks.length;
+        saveState();
+        renderChoiceSection();
+      });
+
+      // =====================================================================
+      // 6. TAB 3: КВЕСТ «КТО ЧЕЙ?» (4 Funny Steps + +3 Stars Completion Bonus)
+      // =====================================================================
+      const questSteps = [
+        {
+          id: 'q1',
+          emoji: '🎒🦊',
+          title: 'Шаг 1. Потерянный рюкзак Брейва',
+          story: 'Лисёнок Брейв нашёл свой рюкзак на полянке. Как сказать: «Это мой рюкзак»?',
+          sentence: 'This is ___ bag.',
+          fullEn: 'This is my bag.',
+          options: ['my', 'her', 'their'],
+          correct: 'my',
+          hint: 'Говорим от лица Брейва о своей вещи — «my» (мой).'
+        },
+        {
+          id: 'q2',
+          emoji: '👧🎨',
+          title: 'Шаг 2. Кисточка подружки Лили',
+          story: 'Девочка Лили рисует радугу. Она забыла свою кисточку. Как сказать: «Это её кисточка»?',
+          sentence: 'It is ___ brush.',
+          fullEn: 'It is her brush.',
+          options: ['his', 'her', 'our'],
+          correct: 'her',
+          hint: 'Предмет принадлежит одной девочке — выбираем «her» (её).'
+        },
+        {
+          id: 'q3',
+          emoji: '🐿️🌰',
+          title: 'Шаг 3. Орешек белочки',
+          story: 'Белочка прячет орешек в дупло. Как сказать про белочку: «Она быстрая»?',
+          sentence: '___ is very fast!',
+          fullEn: 'It is very fast!',
+          options: ['It', 'We', 'You'],
+          correct: 'It',
+          hint: 'Про зверька или предмет в единственном числе говорим «It».'
+        },
+        {
+          id: 'q4',
+          emoji: '👫🎉',
+          title: 'Шаг 4. Общий праздник друзей',
+          story: 'Все друзья собрались вместе на лужайке. Как сказать: «Это наш праздник»?',
+          sentence: 'This is ___ party!',
+          fullEn: 'This is our party!',
+          options: ['our', 'his', 'its'],
+          correct: 'our',
+          hint: 'Праздник общий — «наш». Выбираем «our».'
+        }
+      ];
+
+      function renderQuestSection() {
+        const stage = document.getElementById('questStage');
+        const stepLabel = document.getElementById('questStepLabel');
+        const pctLabel = document.getElementById('questPctLabel');
+        const barFill = document.getElementById('questBarFill');
+        const hintBox = document.getElementById('questHintBox');
+
+        if (!stage) return;
+
+        const allStepsDone = state.questAnswers.length >= questSteps.length;
+
+        if (allStepsDone) {
+          if (!state.questBonusClaimed) {
+            state.questBonusClaimed = true;
+            saveState();
+            addStars(3);
+          }
+
+          if (stepLabel) stepLabel.textContent = 'Квест «Кто чей?» пройден!';
+          if (pctLabel) pctLabel.textContent = '100%';
+          if (barFill) barFill.style.width = '100%';
+          if (hintBox) hintBox.classList.add('hidden');
+
+          stage.innerHTML = `
+            <div class="text-center space-y-3 py-2">
+              <div class="text-5xl sm:text-6xl" aria-hidden="true">🏆🦊👧🌟</div>
+              <h3 class="text-2xl font-bold text-slate-900">Ура! Все вещи найдены и названы верно!</h3>
+              <p class="text-sm sm:text-base text-slate-700 max-w-xl mx-auto">
+                Ты отлично разобрался, кто есть кто и кому что принадлежит. Награда за прохождение квеста: <strong class="text-amber-600">+3 ⭐</strong>!
+              </p>
+              <div class="pt-2">
+                <button id="restartQuestBtn" type="button" class="btn-tap px-6 py-3 bg-amber-500 hover:bg-amber-600 text-white font-extrabold text-sm sm:text-base shadow-xs">
+                  Пройти квест заново
+                </button>
+              </div>
+            </div>
+          `;
+
+          document.getElementById('restartQuestBtn')?.addEventListener('click', () => {
+            state.questStep = 0;
+            state.questAnswers = [];
+            state.questBonusClaimed = false;
+            saveState();
+            renderQuestSection();
+          });
+          return;
+        }
+
+        const idx = Math.min(Math.max(0, state.questStep), questSteps.length - 1);
+        state.questStep = idx;
+        const step = questSteps[idx];
+        const pct = Math.round(((idx + 1) / questSteps.length) * 100);
+
+        if (stepLabel) stepLabel.textContent = `Шаг ${idx + 1} из ${questSteps.length}`;
+        if (pctLabel) pctLabel.textContent = `${pct}%`;
+        if (barFill) barFill.style.width = `${pct}%`;
+        if (hintBox) hintBox.textContent = `💡 Подсказка к шагу: ${step.hint}`;
+
+        stage.innerHTML = `
+          <div class="flex flex-wrap items-center justify-between gap-2">
+            <div class="flex items-center gap-3">
+              <span class="text-4xl sm:text-5xl leading-none select-none" aria-hidden="true">${step.emoji}</span>
+              <h3 class="text-lg sm:text-xl font-bold text-slate-900">${step.title}</h3>
+            </div>
+            <button id="questSpeakBtn" type="button" class="btn-tap px-3.5 py-2 rounded-xl bg-white hover:bg-amber-50 text-amber-950 border border-amber-300 text-xs sm:text-sm font-bold">
+              🔊 Озвучить фразу
+            </button>
+          </div>
+
+          <p class="text-sm sm:text-base text-slate-700 leading-relaxed">${step.story}</p>
+
+          <div class="p-4 rounded-2xl bg-white border border-amber-200">
+            <div class="text-xs font-bold uppercase text-amber-800 mb-1">Фраза героя</div>
+            <div class="text-xl sm:text-2xl font-extrabold text-slate-900">${step.sentence}</div>
+          </div>
+
+          <div id="questChoicesRow" class="flex flex-wrap gap-2.5"></div>
+          <div id="questFeedbackLine" class="min-h-[26px] text-sm font-bold text-slate-800"></div>
+        `;
+
+        document.getElementById('questSpeakBtn')?.addEventListener('click', () => {
+          speakEnglish(step.fullEn, 0.94);
+        });
+
+        const choicesRow = document.getElementById('questChoicesRow');
+        const fbLine = document.getElementById('questFeedbackLine');
+
+        if (choicesRow) {
+          step.options.forEach((opt) => {
+            const btn = document.createElement('button');
+            btn.type = 'button';
+            btn.className = 'btn-tap px-5 py-2.5 rounded-2xl bg-white hover:bg-amber-50 text-slate-900 font-extrabold text-base border-2 border-amber-200 hover:border-amber-500';
+            btn.textContent = opt;
+
+            btn.addEventListener('click', () => {
+              const spoken = step.sentence.replace('___', opt);
+              speakEnglish(spoken, 0.94);
+
+              if (opt === step.correct) {
+                btn.className = 'btn-tap px-5 py-2.5 rounded-2xl bg-emerald-500 text-white font-extrabold text-base border-2 border-emerald-600 star-bounce';
+                if (!state.questAnswers.includes(step.id)) {
+                  state.questAnswers.push(step.id);
+                }
+                if (fbLine) {
+                  fbLine.className = 'min-h-[26px] text-sm font-bold text-emerald-700';
+                  fbLine.textContent = `🎉 Точно! «${spoken}». Переходим к следующему шагу!`;
+                }
+                setTimeout(() => {
+                  if (state.questStep < questSteps.length - 1) {
+                    state.questStep += 1;
+                  } else {
+                    state.questStep = questSteps.length;
+                  }
+                  saveState();
+                  renderQuestSection();
+                }, 850);
+              } else {
+                btn.className = 'btn-tap px-5 py-2.5 rounded-2xl bg-rose-100 text-rose-900 font-extrabold text-base border-2 border-rose-300';
+                if (fbLine) {
+                  fbLine.className = 'min-h-[26px] text-sm font-bold text-rose-700';
+                  fbLine.textContent = 'Не совсем! Нажми «💡 Подсказка» вверху квеста и попробуй снова.';
+                }
+              }
+            });
+
+            choicesRow.appendChild(btn);
+          });
+        }
+      }
+
+      document.getElementById('questHintBtn')?.addEventListener('click', () => {
+        document.getElementById('questHintBox')?.classList.toggle('hidden');
+      });
+
+      // =====================================================================
+      // 7. TAB 4: ГОВОРИМ ВСЛУХ (Simple Speaking Prompts + +1★ per Phrase)
+      // =====================================================================
+      const speakingGroups = [
+        {
+          id: 'say-yourself',
+          badge: 'Блок 1 • О себе',
+          title: 'Say about yourself (Говорим о себе)',
+          accent: 'border-violet-200 bg-violet-50/40',
+          phrases: [
+            { id: 'sp-1', en: 'I am seven.', ru: 'Мне семь лет.', hint: 'Скажи о себе чётко — можно подставить свой возраст.' },
+            { id: 'sp-2', en: 'This is my bag.', ru: 'Это мой рюкзак.', hint: 'Покажи рукой на свой рюкзак или тетрадь и скажи фразу.' },
+            { id: 'sp-3', en: 'I like my red ball.', ru: 'Мне нравится мой красный мяч.', hint: 'Говори с улыбкой, выделяя слова «my» и «red».' }
+          ]
+        },
+        {
+          id: 'say-friend',
+          badge: 'Блок 2 • О друге или подруге',
+          title: 'Say about a friend (Говорим о друге или подруге)',
+          accent: 'border-sky-200 bg-sky-50/40',
+          phrases: [
+            { id: 'sp-4', en: 'He is my friend.', ru: 'Он мой друг.', hint: 'Подходит для мальчика или друга.' },
+            { id: 'sp-5', en: 'She has her book.', ru: 'У неё есть её книга.', hint: 'Подходит для девочки или подруги.' },
+            { id: 'sp-6', en: 'We are a great team.', ru: 'Мы — классная команда.', hint: 'Скажи бодро про себя и друга вместе!' }
+          ]
+        },
+        {
+          id: 'say-pet-toy',
+          badge: 'Блок 3 • О питомце или игрушке',
+          title: 'Say about a pet/toy (Говорим о питомце или игрушке)',
+          accent: 'border-emerald-200 bg-emerald-50/40',
+          phrases: [
+            { id: 'sp-7', en: 'It is a funny cat.', ru: 'Это забавный кот.', hint: 'Про зверька или игрушку говорим «It is...».' },
+            { id: 'sp-8', en: 'The dog loves its toy.', ru: 'Собака любит свою игрушку.', hint: '«Its» показывает, что игрушка принадлежит питомцу.' },
+            { id: 'sp-9', en: 'They are my toys.', ru: 'Это мои игрушки.', hint: 'Когда игрушек несколько, говорим «They are...».' }
+          ]
+        }
+      ];
+
+      function renderSpeakingSection() {
+        const listEl = document.getElementById('speakingBlocksList');
+        if (!listEl) return;
+        listEl.innerHTML = '';
+
+        speakingGroups.forEach((group) => {
+          const sectionCard = document.createElement('article');
+          sectionCard.className = `surface-card p-4 sm:p-6 space-y-3.5 border-2 ${group.accent}`;
+
+          sectionCard.innerHTML = `
+            <div>
+              <span class="inline-block text-xs font-extrabold uppercase tracking-wider px-2.5 py-0.5 rounded-full bg-white border border-slate-200 text-slate-800 mb-1">
+                ${group.badge}
+              </span>
+              <h3 class="text-lg sm:text-xl font-bold text-slate-900">${group.title}</h3>
+            </div>
+            <div class="space-y-3" data-group-items></div>
+          `;
+
+          const itemsContainer = sectionCard.querySelector('[data-group-items]');
+
+          group.phrases.forEach((ph) => {
+            const countSaid = state.spokenPhraseIds.includes(ph.id);
+            const row = document.createElement('div');
+            row.className = 'p-3.5 sm:p-4 rounded-2xl bg-white border border-slate-200 flex flex-col gap-2.5';
+
+            row.innerHTML = `
+              <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-1.5">
+                <div>
+                  <div class="text-lg sm:text-xl font-extrabold text-slate-900">${ph.en}</div>
+                  <div class="hint-text text-xs sm:text-sm font-semibold text-slate-600">${ph.ru}</div>
+                </div>
+                <span class="self-start sm:self-center text-xs font-extrabold px-2.5 py-1 rounded-full ${countSaid ? 'bg-emerald-100 text-emerald-800' : 'bg-slate-100 text-slate-600'}">
+                  ${countSaid ? '✓ Озвучено' : 'Повтори вслух'}
+                </span>
+              </div>
+
+              <div class="hint-text text-xs text-amber-950 bg-amber-50 border border-amber-200 rounded-xl px-3 py-2">
+                💡 ${ph.hint}
+              </div>
+
+              <div class="flex flex-wrap items-center gap-2">
+                <button type="button" data-p-speak="${ph.en}" class="btn-tap px-3.5 py-2 bg-sky-50 hover:bg-sky-100 text-sky-900 border border-sky-200 font-bold text-xs sm:text-sm">
+                  🔊 Озвучить
+                </button>
+                <button type="button" data-p-slow="${ph.en}" class="btn-tap px-3.5 py-2 bg-white hover:bg-sky-50 text-sky-900 border border-sky-300 font-bold text-xs sm:text-sm">
+                  🐢 Медленно
+                </button>
+                <button type="button" data-p-star="${ph.id}" class="btn-tap px-4 py-2 bg-emerald-500 hover:bg-emerald-600 text-white font-extrabold text-xs sm:text-sm sm:ml-auto">
+                  +1★ за фразу
+                </button>
+              </div>
+            `;
+
+            row.querySelector('[data-p-speak]')?.addEventListener('click', () => {
+              speakEnglish(ph.en, 0.94);
+            });
+
+            row.querySelector('[data-p-slow]')?.addEventListener('click', () => {
+              speakEnglish(ph.en, 0.72);
+            });
+
+            row.querySelector('[data-p-star]')?.addEventListener('click', () => {
+              speakEnglish(ph.en, 0.94);
+              if (!state.spokenPhraseIds.includes(ph.id)) {
+                state.spokenPhraseIds.push(ph.id);
+              }
+              saveState();
+              addStars(1);
+              renderSpeakingSection();
+            });
+
+            itemsContainer?.appendChild(row);
+          });
+
+          listEl.appendChild(sectionCard);
+        });
+
+        applyHintsState();
+      }
+
+      // =====================================================================
+      // 8. RESET BUTTON (Two-tap inline confirmation, no alert/confirm)
+      // =====================================================================
+      const resetBtn = document.getElementById('resetBtn');
+      let confirmResetActive = false;
+      let resetTimerRef = null;
+
+      if (resetBtn) {
+        resetBtn.addEventListener('click', () => {
+          if (!confirmResetActive) {
+            confirmResetActive = true;
+            resetBtn.textContent = 'Точно сбросить?';
+            resetBtn.className = 'btn-tap px-3.5 py-2 rounded-2xl bg-rose-500 hover:bg-rose-600 text-white border border-rose-600 font-bold text-xs sm:text-sm';
+
+            clearTimeout(resetTimerRef);
+            resetTimerRef = setTimeout(() => {
+              confirmResetActive = false;
+              resetBtn.textContent = 'Сбросить';
+              resetBtn.className = 'btn-tap px-3.5 py-2 rounded-2xl bg-slate-100 hover:bg-slate-200 text-slate-700 border border-slate-200 font-semibold text-xs sm:text-sm';
+            }, 3500);
+            return;
+          }
+
+          clearTimeout(resetTimerRef);
+          confirmResetActive = false;
+          resetBtn.textContent = 'Сбросить';
+          resetBtn.className = 'btn-tap px-3.5 py-2 rounded-2xl bg-slate-100 hover:bg-slate-200 text-slate-700 border border-slate-200 font-semibold text-xs sm:text-sm';
+
+          state = {
+            ...defaultState,
+            activeTab: state.activeTab,
+            hintsOn: state.hintsOn,
+            cardGroup: state.cardGroup
+          };
+          saveState();
+
+          renderStarsDisplay(false);
+          renderCardsSection();
+          renderChoiceSection();
+          renderQuestSection();
+          renderSpeakingSection();
+          applyHintsState();
+        });
+      }
+
+      // =====================================================================
+      // 9. INITIALIZATION
+      // =====================================================================
+      renderStarsDisplay(false);
+      renderCardsSection();
+      renderChoiceSection();
+      renderQuestSection();
+      renderSpeakingSection();
+      applyHintsState();
+      switchTab(state.activeTab);
+    })();
+  </script>
+</body>
+</html>

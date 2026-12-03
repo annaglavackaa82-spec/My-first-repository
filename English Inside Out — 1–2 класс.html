@@ -1,0 +1,1698 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>English inside out • Education with Brave — 1–2 класс</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600;700&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      --bg-warm: #FFFDF7;
+      --bg-sky: #F3F8FF;
+      --ink-main: #1E293B;
+      --ink-muted: #475569;
+      --accent-amber: #F59E0B;
+      --accent-teal: #0EA5E9;
+      --accent-coral: #F97316;
+      --accent-purple: #8B5CF6;
+      --accent-mint: #10B981;
+    }
+
+    * {
+      box-sizing: border-box;
+      -webkit-tap-highlight-color: transparent;
+    }
+
+    html, body {
+      margin: 0;
+      padding: 0;
+      max-width: 100vw;
+      overflow-x: hidden;
+      font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+      color: var(--ink-main);
+      background:
+        radial-gradient(circle at 10% 8%, rgba(251, 191, 36, 0.16), transparent 36%),
+        radial-gradient(circle at 92% 12%, rgba(14, 165, 233, 0.14), transparent 38%),
+        radial-gradient(circle at 50% 95%, rgba(139, 92, 246, 0.10), transparent 45%),
+        linear-gradient(180deg, var(--bg-warm) 0%, var(--bg-sky) 100%);
+      min-height: 100vh;
+    }
+
+    h1, h2, h3, .font-display {
+      font-family: 'Fredoka', 'Inter', sans-serif;
+      letter-spacing: -0.01em;
+    }
+
+    .card-surface {
+      background: #FFFFFF;
+      border-radius: 20px;
+      border: 2px solid #E2E8F0;
+      box-shadow: 0 10px 24px -12px rgba(15, 23, 42, 0.08);
+    }
+
+    .tap-btn {
+      min-height: 48px;
+      border-radius: 16px;
+      transition: transform 0.13s ease, box-shadow 0.13s ease, background-color 0.15s ease, border-color 0.15s ease;
+      touch-action: manipulation;
+    }
+
+    .tap-btn:active {
+      transform: scale(0.97);
+    }
+
+    .nav-pill {
+      min-height: 54px;
+      border-radius: 18px;
+      border: 2px solid transparent;
+      transition: all 0.16s ease;
+    }
+
+    .nav-pill[aria-selected="true"] {
+      transform: translateY(-2px);
+      box-shadow: 0 10px 20px -8px rgba(14, 165, 233, 0.35);
+    }
+
+    @keyframes popIn {
+      0% { opacity: 0; transform: translateY(8px) scale(0.98); }
+      100% { opacity: 1; transform: translateY(0) scale(1); }
+    }
+
+    .animate-pop {
+      animation: popIn 0.24s ease-out forwards;
+    }
+
+    @keyframes wiggleCorrect {
+      0%, 100% { transform: scale(1); }
+      35% { transform: scale(1.04) rotate(-1deg); }
+      70% { transform: scale(1.04) rotate(1deg); }
+    }
+
+    .celebrate-pulse {
+      animation: wiggleCorrect 0.36s ease;
+    }
+
+    .word-tile {
+      min-height: 48px;
+      border-radius: 14px;
+      border: 2px solid #CBD5E1;
+      background: #FFFFFF;
+      font-weight: 700;
+      font-size: 1.05rem;
+      transition: transform 0.12s ease, background-color 0.15s ease, border-color 0.15s ease;
+    }
+
+    .word-tile:active {
+      transform: scale(0.96);
+    }
+
+    .word-tile.used {
+      opacity: 0.38;
+      border-style: dashed;
+    }
+  </style>
+</head>
+<body class="pb-12">
+  <!-- Main container with safe horizontal padding and zero overflow -->
+  <div class="mx-auto w-full max-w-4xl px-3.5 sm:px-6 pt-4 sm:pt-6">
+
+    <!-- Top Brand & Progress Header -->
+    <header class="card-surface p-4 sm:p-5 mb-4">
+      <div class="flex flex-col sm:flex-row sm:items-center sm:justify-between gap-3.5">
+        <div class="flex items-start sm:items-center gap-3 min-w-0">
+          <!-- Friendly SVG Mascot Badge -->
+          <div class="shrink-0 w-13 h-13 sm:w-14 sm:h-14 rounded-2xl bg-gradient-to-br from-amber-300 via-orange-400 to-amber-500 flex items-center justify-center shadow-md border-2 border-amber-200" aria-hidden="true">
+            <svg width="36" height="36" viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <path d="M8 15L13 6L19 13H21L27 6L32 15C34 18 33.5 23 30 27C27.5 30 24 32 20 32C16 32 12.5 30 10 27C6.5 23 6 18 8 15Z" fill="#FFFBEB"/>
+              <path d="M9.5 14.5L13.2 8L17.8 13.5H22.2L26.8 8L30.5 14.5C32 17.5 31.5 21.8 28.5 25.3C26.3 27.9 23.4 29.5 20 29.5C16.6 29.5 13.7 27.9 11.5 25.3C8.5 21.8 8 17.5 9.5 14.5Z" fill="#EA580C"/>
+              <circle cx="15.5" cy="18.5" r="2.2" fill="#1E293B"/>
+              <circle cx="24.5" cy="18.5" r="2.2" fill="#1E293B"/>
+              <circle cx="16.2" cy="17.8" r="0.8" fill="#FFFFFF"/>
+              <circle cx="25.2" cy="17.8" r="0.8" fill="#FFFFFF"/>
+              <ellipse cx="20" cy="22.8" rx="2.7" ry="1.9" fill="#1E293B"/>
+              <path d="M16.5 25.8C18.2 27.4 21.8 27.4 23.5 25.8" stroke="#FFFBEB" stroke-width="2" stroke-linecap="round"/>
+            </svg>
+          </div>
+          <div class="min-w-0">
+            <div class="flex flex-wrap items-center gap-1.5 mb-1">
+              <span class="inline-flex items-center px-2.5 py-0.5 rounded-full text-xs font-bold bg-amber-100 text-amber-900 border border-amber-200">
+                1–2 класс • 7–8 лет
+              </span>
+              <span class="inline-flex items-center px-2.5 py-0.5 rounded-full text-xs font-semibold bg-sky-100 text-sky-900 border border-sky-200">
+                Понятный старт
+              </span>
+            </div>
+            <h1 class="text-lg sm:text-2xl font-bold text-slate-900 leading-tight break-words">
+              English inside out <span class="text-amber-500">•</span> Education with Brave
+            </h1>
+            <p class="text-xs sm:text-sm text-slate-600 mt-0.5">
+              Правила простыми словами, весёлые игры, лесной квест и живые фразы каждый день.
+            </p>
+          </div>
+        </div>
+
+        <!-- Stars Counter & Reset Button -->
+        <div class="flex items-center justify-between sm:justify-end gap-2.5 pt-2 sm:pt-0 border-t sm:border-t-0 border-slate-100 shrink-0">
+          <div id="starsBadge" class="inline-flex items-center gap-2 px-3.5 py-2 rounded-2xl bg-amber-50 border-2 border-amber-300 text-amber-950 font-extrabold text-sm sm:text-base shadow-xs" title="Звёздочки за верные ответы">
+            <span class="text-lg leading-none" aria-hidden="true">⭐</span>
+            <span>Звёзды: <span id="starCount">0</span></span>
+          </div>
+          <button
+            id="resetProgressBtn"
+            type="button"
+            class="tap-btn px-3.5 py-2 bg-slate-100 hover:bg-slate-200 text-slate-700 font-semibold text-xs sm:text-sm border border-slate-200"
+            title="Обнулить звёзды и начать заново"
+          >
+            Сбросить прогресс
+          </button>
+        </div>
+      </div>
+
+      <!-- Speech fallback subtle status note -->
+      <div id="speechNotice" class="hidden mt-3 px-3 py-2 rounded-xl bg-sky-50 border border-sky-200 text-xs text-sky-900">
+        Озвучка на этом устройстве недоступна или отключена — ничего страшного! Читай слова вслух вместе с ребёнком и нажимай на подсказки.
+      </div>
+    </header>
+
+    <!-- 4 Main Section Navigation Tabs -->
+    <nav aria-label="Основные разделы" class="grid grid-cols-2 sm:grid-cols-4 gap-2.5 sm:gap-3 mb-5" role="tablist">
+      <button
+        id="tab-grammar"
+        role="tab"
+        aria-selected="true"
+        aria-controls="panel-grammar"
+        type="button"
+        data-tab="grammar"
+        class="nav-pill tap-btn flex items-center justify-center gap-2 px-3 py-3 font-bold text-sm sm:text-base bg-sky-500 text-white"
+      >
+        <span class="text-lg leading-none" aria-hidden="true">📘</span>
+        <span>Грамматика</span>
+      </button>
+
+      <button
+        id="tab-games"
+        role="tab"
+        aria-selected="false"
+        aria-controls="panel-games"
+        type="button"
+        data-tab="games"
+        class="nav-pill tap-btn flex items-center justify-center gap-2 px-3 py-3 font-bold text-sm sm:text-base bg-white text-slate-800 border-slate-200 hover:border-amber-300"
+      >
+        <span class="text-lg leading-none" aria-hidden="true">🎮</span>
+        <span>Игры</span>
+      </button>
+
+      <button
+        id="tab-quest"
+        role="tab"
+        aria-selected="false"
+        aria-controls="panel-quest"
+        type="button"
+        data-tab="quest"
+        class="nav-pill tap-btn flex items-center justify-center gap-2 px-3 py-3 font-bold text-sm sm:text-base bg-white text-slate-800 border-slate-200 hover:border-purple-300"
+      >
+        <span class="text-lg leading-none" aria-hidden="true">🎒</span>
+        <span>Квест</span>
+      </button>
+
+      <button
+        id="tab-speaking"
+        role="tab"
+        aria-selected="false"
+        aria-controls="panel-speaking"
+        type="button"
+        data-tab="speaking"
+        class="nav-pill tap-btn flex items-center justify-center gap-2 px-3 py-3 font-bold text-sm sm:text-base bg-white text-slate-800 border-slate-200 hover:border-emerald-300"
+      >
+        <span class="text-lg leading-none" aria-hidden="true">💬</span>
+        <span>Разговорный</span>
+      </button>
+    </nav>
+
+    <!-- ===================================================================== -->
+    <!-- SECTION 1: GRAMMAR                                                    -->
+    <!-- ===================================================================== -->
+    <section id="panel-grammar" role="tabpanel" aria-labelledby="tab-grammar" class="space-y-5 animate-pop">
+      <!-- Intro Banner -->
+      <div class="card-surface p-4 sm:p-5 bg-gradient-to-r from-sky-50 via-white to-amber-50 border-sky-200">
+        <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-2">
+          <div>
+            <h2 class="text-xl sm:text-2xl font-bold text-slate-900">Грамматика без сложных слов</h2>
+            <p class="text-sm text-slate-600 mt-1">
+              Сначала читаем правило как сказку-подсказку, слушаем примеры и сразу пробуем выбрать правильный вариант. За каждый верный ответ — <span class="font-bold text-amber-600">+1 ⭐</span>!
+            </p>
+          </div>
+          <div class="shrink-0 self-start sm:self-center px-3 py-1.5 rounded-xl bg-white border border-sky-200 text-xs font-bold text-sky-800">
+            3 темы • 6 мини-заданий
+          </div>
+        </div>
+      </div>
+
+      <!-- Topic A: Am / Is / Are -->
+      <article class="card-surface p-4 sm:p-6 space-y-4" id="topic-am-is-are">
+        <div class="flex flex-wrap items-center justify-between gap-2">
+          <div class="flex items-center gap-2.5">
+            <span class="w-9 h-9 rounded-xl bg-sky-100 text-sky-700 font-extrabold flex items-center justify-center text-base">А</span>
+            <h3 class="text-lg sm:text-xl font-bold text-slate-900">Я есть / Это... (am • is • are)</h3>
+          </div>
+          <button
+            type="button"
+            data-toggle-hint="hint-rule-tobe"
+            class="tap-btn px-3.5 py-2 text-xs sm:text-sm font-bold rounded-xl bg-amber-100 hover:bg-amber-200 text-amber-950 border border-amber-300"
+          >
+            💡 Подсказка
+          </button>
+        </div>
+
+        <p class="text-sm sm:text-base text-slate-700 leading-relaxed">
+          В английском языке слова <strong class="text-sky-700">am</strong>, <strong class="text-purple-700">is</strong> и <strong class="text-emerald-700">are</strong> — как верные помощники. Они рассказывают, кто мы, какие мы или где находимся:
+        </p>
+
+        <!-- Toggleable Rule Hint -->
+        <div id="hint-rule-tobe" class="hidden p-3.5 rounded-2xl bg-amber-50 border-2 border-amber-200 text-sm text-amber-950">
+          <strong>Как запомнить легко:</strong>
+          <ul class="list-disc pl-5 mt-1 space-y-1">
+            <li><strong>I am</strong> — только для слова <strong>I</strong> (я).</li>
+            <li><strong>He / She / It is</strong> — для <strong>одного</strong> героя или предмета (он, она, оно/животное/вещь).</li>
+            <li><strong>We / You / They are</strong> — когда героев <strong>много</strong> (мы, ты/вы, они).</li>
+          </ul>
+        </div>
+
+        <!-- Examples Grid -->
+        <div class="grid grid-cols-1 sm:grid-cols-3 gap-3">
+          <div class="p-3.5 rounded-2xl bg-sky-50/70 border border-sky-200 flex flex-col justify-between gap-2">
+            <div>
+              <div class="text-xs font-bold uppercase tracking-wider text-sky-700">Про себя (I)</div>
+              <div class="text-base sm:text-lg font-extrabold text-slate-900 mt-1">I am happy.</div>
+              <div class="text-sm text-slate-600">Я счастливый / радостная.</div>
+            </div>
+            <button type="button" data-speak="I am happy." class="tap-btn w-full py-2 px-3 text-xs sm:text-sm font-bold bg-white hover:bg-sky-100 text-sky-800 border border-sky-300">
+              🔊 Озвучить
+            </button>
+          </div>
+
+          <div class="p-3.5 rounded-2xl bg-purple-50/70 border border-purple-200 flex flex-col justify-between gap-2">
+            <div>
+              <div class="text-xs font-bold uppercase tracking-wider text-purple-700">Один герой (He / She / It)</div>
+              <div class="text-base sm:text-lg font-extrabold text-slate-900 mt-1">She is seven.</div>
+              <div class="text-sm text-slate-600">Ей семь лет.</div>
+            </div>
+            <button type="button" data-speak="She is seven." class="tap-btn w-full py-2 px-3 text-xs sm:text-sm font-bold bg-white hover:bg-purple-100 text-purple-800 border border-purple-300">
+              🔊 Озвучить
+            </button>
+          </div>
+
+          <div class="p-3.5 rounded-2xl bg-emerald-50/70 border border-emerald-200 flex flex-col justify-between gap-2">
+            <div>
+              <div class="text-xs font-bold uppercase tracking-wider text-emerald-700">Много друзей (We / You / They)</div>
+              <div class="text-base sm:text-lg font-extrabold text-slate-900 mt-1">We are friends.</div>
+              <div class="text-sm text-slate-600">Мы друзья.</div>
+            </div>
+            <button type="button" data-speak="We are friends." class="tap-btn w-full py-2 px-3 text-xs sm:text-sm font-bold bg-white hover:bg-emerald-100 text-emerald-800 border border-emerald-300">
+              🔊 Озвучить
+            </button>
+          </div>
+        </div>
+
+        <!-- Practice Questions for Topic A -->
+        <div id="practice-tobe" class="space-y-3 pt-1"></div>
+      </article>
+
+      <!-- Topic B: Articles a / an -->
+      <article class="card-surface p-4 sm:p-6 space-y-4" id="topic-articles">
+        <div class="flex flex-wrap items-center justify-between gap-2">
+          <div class="flex items-center gap-2.5">
+            <span class="w-9 h-9 rounded-xl bg-amber-100 text-amber-800 font-extrabold flex items-center justify-center text-base">Б</span>
+            <h3 class="text-lg sm:text-xl font-bold text-slate-900">Артикль a / an («один предмет»)</h3>
+          </div>
+          <button
+            type="button"
+            data-toggle-hint="hint-rule-article"
+            class="tap-btn px-3.5 py-2 text-xs sm:text-sm font-bold rounded-xl bg-amber-100 hover:bg-amber-200 text-amber-950 border border-amber-300"
+          >
+            💡 Подсказка
+          </button>
+        </div>
+
+        <p class="text-sm sm:text-base text-slate-700 leading-relaxed">
+          Когда предмет **один** (один кот, одно яблоко), перед словом часто ставится маленький словечко-указатель: <strong class="text-amber-700">a</strong> или <strong class="text-orange-700">an</strong>.
+        </p>
+
+        <div id="hint-rule-article" class="hidden p-3.5 rounded-2xl bg-amber-50 border-2 border-amber-200 text-sm text-amber-950">
+          <strong>Волшебное правило гласных:</strong> Если следующее слово начинается с гласного звука (обычно буквы <strong>A, E, I, O, U</strong>), добавляется буква <strong>n</strong> — получается <strong>an</strong> (чтобы звучало плавно!). Перед остальными звуками — просто <strong>a</strong>.
+        </div>
+
+        <div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
+          <div class="p-3.5 rounded-2xl bg-amber-50/70 border border-amber-200 flex flex-col justify-between gap-2">
+            <div>
+              <div class="text-xs font-bold uppercase tracking-wider text-amber-800">Обычный старт • a</div>
+              <div class="text-base sm:text-lg font-extrabold text-slate-900 mt-1">a big dog • a red pen</div>
+              <div class="text-sm text-slate-600">большая собака • красная ручка</div>
+            </div>
+            <button type="button" data-speak="a big dog, a red pen" class="tap-btn w-full py-2 px-3 text-xs sm:text-sm font-bold bg-white hover:bg-amber-100 text-amber-900 border border-amber-300">
+              🔊 Озвучить
+            </button>
+          </div>
+
+          <div class="p-3.5 rounded-2xl bg-orange-50/70 border border-orange-200 flex flex-col justify-between gap-2">
+            <div>
+              <div class="text-xs font-bold uppercase tracking-wider text-orange-800">Перед A, E, I, O, U • an</div>
+              <div class="text-base sm:text-lg font-extrabold text-slate-900 mt-1">an apple • an orange</div>
+              <div class="text-sm text-slate-600">яблоко • апельсин</div>
+            </div>
+            <button type="button" data-speak="an apple, an orange" class="tap-btn w-full py-2 px-3 text-xs sm:text-sm font-bold bg-white hover:bg-orange-100 text-orange-900 border border-orange-300">
+              🔊 Озвучить
+            </button>
+          </div>
+        </div>
+
+        <div id="practice-article" class="space-y-3 pt-1"></div>
+      </article>
+
+      <!-- Topic C: Plural +s -->
+      <article class="card-surface p-4 sm:p-6 space-y-4" id="topic-plural">
+        <div class="flex flex-wrap items-center justify-between gap-2">
+          <div class="flex items-center gap-2.5">
+            <span class="w-9 h-9 rounded-xl bg-emerald-100 text-emerald-800 font-extrabold flex items-center justify-center text-base">В</span>
+            <h3 class="text-lg sm:text-xl font-bold text-slate-900">Множественное число (+s)</h3>
+          </div>
+          <button
+            type="button"
+            data-toggle-hint="hint-rule-plural"
+            class="tap-btn px-3.5 py-2 text-xs sm:text-sm font-bold rounded-xl bg-amber-100 hover:bg-amber-200 text-amber-950 border border-amber-300"
+          >
+            💡 Подсказка
+          </button>
+        </div>
+
+        <p class="text-sm sm:text-base text-slate-700 leading-relaxed">
+          Когда предметов становится больше одного (два, три, много), к слову обычно прицепляется хвостик <strong class="text-emerald-700">-s</strong>.
+        </p>
+
+        <div id="hint-rule-plural" class="hidden p-3.5 rounded-2xl bg-amber-50 border-2 border-amber-200 text-sm text-amber-950">
+          <strong>Подсказка:</strong> Один — <strong>one cat</strong> (один кот). Много — <strong>two cats</strong> (два кота). Просто добавь <strong>-s</strong> в конец слова!
+        </div>
+
+        <div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
+          <div class="p-3.5 rounded-2xl bg-emerald-50/70 border border-emerald-200 flex flex-col justify-between gap-2">
+            <div>
+              <div class="text-xs font-bold uppercase tracking-wider text-emerald-800">Один → Много</div>
+              <div class="text-base sm:text-lg font-extrabold text-slate-900 mt-1">one cat → two cats</div>
+              <div class="text-sm text-slate-600">один кот → два кота</div>
+            </div>
+            <button type="button" data-speak="one cat, two cats" class="tap-btn w-full py-2 px-3 text-xs sm:text-sm font-bold bg-white hover:bg-emerald-100 text-emerald-900 border border-emerald-300">
+              🔊 Озвучить
+            </button>
+          </div>
+
+          <div class="p-3.5 rounded-2xl bg-sky-50/70 border border-sky-200 flex flex-col justify-between gap-2">
+            <div>
+              <div class="text-xs font-bold uppercase tracking-wider text-sky-800">Ещё пример</div>
+              <div class="text-base sm:text-lg font-extrabold text-slate-900 mt-1">one book → three books</div>
+              <div class="text-sm text-slate-600">одна книга → три книги</div>
+            </div>
+            <button type="button" data-speak="one book, three books" class="tap-btn w-full py-2 px-3 text-xs sm:text-sm font-bold bg-white hover:bg-sky-100 text-sky-900 border border-sky-300">
+              🔊 Озвучить
+            </button>
+          </div>
+        </div>
+
+        <div id="practice-plural" class="space-y-3 pt-1"></div>
+      </article>
+    </section>
+
+    <!-- ===================================================================== -->
+    <!-- SECTION 2: GAMES                                                      -->
+    <!-- ===================================================================== -->
+    <section id="panel-games" role="tabpanel" aria-labelledby="tab-games" class="hidden space-y-6 animate-pop">
+      <!-- Game 1: Fast Reaction -->
+      <article class="card-surface p-4 sm:p-6 space-y-4">
+        <div class="flex flex-wrap items-center justify-between gap-2">
+          <div>
+            <span class="inline-block text-xs font-extrabold uppercase tracking-wider px-2.5 py-0.5 rounded-full bg-amber-100 text-amber-900 mb-1">
+              Игра 1 • Реакция
+            </span>
+            <h2 class="text-xl sm:text-2xl font-bold text-slate-900">Быстрая реакция: Слово или Картинка?</h2>
+            <p class="text-sm text-slate-600">
+              Смотри на карточку и быстро выбирай верное слово или группу! Серия верных ответов растёт — береги серию!
+            </p>
+          </div>
+          <div class="flex items-center gap-2">
+            <div class="px-3 py-2 rounded-2xl bg-orange-50 border border-orange-200 text-xs sm:text-sm font-extrabold text-orange-900">
+              🔥 Серия: <span id="reactionStreak">0</span>
+            </div>
+            <button
+              type="button"
+              data-toggle-hint="hint-game-reaction"
+              class="tap-btn px-3.5 py-2 text-xs sm:text-sm font-bold rounded-xl bg-amber-100 hover:bg-amber-200 text-amber-950 border border-amber-300"
+            >
+              💡 Подсказка
+            </button>
+          </div>
+        </div>
+
+        <div id="hint-game-reaction" class="hidden p-3.5 rounded-2xl bg-amber-50 border-2 border-amber-200 text-sm text-amber-950">
+          <strong>Как играть:</strong> Посмотри на картинку и английское слово. Нажми на подходящую кнопку снизу. Можно нажать «🔊 Озвучить», чтобы услышать слово!
+        </div>
+
+        <!-- Active Reaction Card -->
+        <div class="p-4 sm:p-5 rounded-3xl bg-gradient-to-br from-sky-50 via-white to-amber-50 border-2 border-sky-200 text-center space-y-3">
+          <div class="flex items-center justify-between text-xs font-bold text-slate-500">
+            <span id="reactionModeBadge" class="px-2.5 py-1 rounded-full bg-white border border-slate-200 text-slate-700">
+              Раунд <span id="reactionRoundNum">1</span>
+            </span>
+            <button id="reactionSpeakBtn" type="button" class="tap-btn px-3 py-1.5 rounded-xl bg-white hover:bg-sky-100 text-sky-800 border border-sky-300 text-xs font-bold">
+              🔊 Озвучить
+            </button>
+          </div>
+
+          <div id="reactionEmoji" class="text-5xl sm:text-6xl leading-none py-1 select-none" aria-hidden="true">🐱</div>
+          <div id="reactionPrompt" class="text-2xl sm:text-3xl font-extrabold text-slate-900">cat</div>
+          <div id="reactionSub" class="text-xs sm:text-sm text-slate-500">Выбери перевод или группу слова</div>
+
+          <div id="reactionChoices" class="grid grid-cols-1 sm:grid-cols-2 gap-2.5 pt-2"></div>
+          <div id="reactionFeedback" class="min-h-[28px] text-sm font-bold text-slate-700 pt-1"></div>
+        </div>
+      </article>
+
+      <!-- Game 2: Build the Phrase -->
+      <article class="card-surface p-4 sm:p-6 space-y-4">
+        <div class="flex flex-wrap items-center justify-between gap-2">
+          <div>
+            <span class="inline-block text-xs font-extrabold uppercase tracking-wider px-2.5 py-0.5 rounded-full bg-purple-100 text-purple-900 mb-1">
+              Игра 2 • Конструктор
+            </span>
+            <h2 class="text-xl sm:text-2xl font-bold text-slate-900">Собери фразу</h2>
+            <p class="text-sm text-slate-600">
+              Нажимай на кусочки слов по порядку, чтобы получилась правильная английская фраза.
+            </p>
+          </div>
+          <button
+            type="button"
+            data-toggle-hint="hint-game-builder"
+            class="tap-btn px-3.5 py-2 text-xs sm:text-sm font-bold rounded-xl bg-amber-100 hover:bg-amber-200 text-amber-950 border border-amber-300"
+          >
+            💡 Подсказка
+          </button>
+        </div>
+
+        <div id="hint-game-builder" class="hidden p-3.5 rounded-2xl bg-amber-50 border-2 border-amber-200 text-sm text-amber-950">
+          <strong>Совет:</strong> В английском предложении сначала обычно идёт кто или что (<em>I</em>, <em>A red cat</em>, <em>Look</em>), а затем действие или состояние. Если нажал не то слово — просто нажми на него в строке сборки, чтобы вернуть обратно!
+        </div>
+
+        <div class="p-4 sm:p-5 rounded-3xl bg-purple-50/50 border-2 border-purple-200 space-y-4">
+          <div class="flex flex-wrap items-center justify-between gap-2">
+            <div>
+              <div class="text-xs font-bold uppercase tracking-wider text-purple-700">
+                Фраза <span id="builderIndexLabel">1 / 4</span>
+              </div>
+              <div id="builderRussianGoal" class="text-lg sm:text-xl font-extrabold text-slate-900 mt-0.5">
+                Я счастливый!
+              </div>
+            </div>
+            <button id="builderSpeakGoalBtn" type="button" class="tap-btn px-3.5 py-2 rounded-xl bg-white hover:bg-purple-100 text-purple-900 border border-purple-300 text-xs sm:text-sm font-bold">
+              🔊 Послушать фразу
+            </button>
+          </div>
+
+          <!-- Built phrase drop-zone -->
+          <div
+            id="builderSlotArea"
+            class="min-h-[62px] p-3 rounded-2xl bg-white border-2 border-dashed border-purple-300 flex flex-wrap items-center gap-2"
+            aria-label="Собранная фраза"
+          >
+            <span id="builderPlaceholder" class="text-sm text-slate-400">Нажимай на слова ниже, чтобы собрать фразу...</span>
+          </div>
+
+          <!-- Word tiles pool -->
+          <div id="builderTilesArea" class="flex flex-wrap gap-2.5"></div>
+
+          <!-- Action controls -->
+          <div class="flex flex-wrap items-center gap-2.5 pt-1">
+            <button id="builderCheckBtn" type="button" class="tap-btn px-5 py-2.5 bg-emerald-500 hover:bg-emerald-600 text-white font-bold text-sm sm:text-base shadow-sm">
+              Проверить
+            </button>
+            <button id="builderClearBtn" type="button" class="tap-btn px-4 py-2.5 bg-white hover:bg-slate-100 text-slate-700 font-bold text-sm border border-slate-300">
+              Очистить
+            </button>
+            <button id="builderNextBtn" type="button" class="tap-btn px-4 py-2.5 bg-sky-500 hover:bg-sky-600 text-white font-bold text-sm ml-auto">
+              Следующая фраза →
+            </button>
+          </div>
+
+          <div id="builderFeedback" class="min-h-[26px] text-sm font-bold text-slate-800"></div>
+        </div>
+      </article>
+    </section>
+
+    <!-- ===================================================================== -->
+    <!-- SECTION 3: QUEST                                                      -->
+    <!-- ===================================================================== -->
+    <section id="panel-quest" role="tabpanel" aria-labelledby="tab-quest" class="hidden space-y-5 animate-pop">
+      <div class="card-surface p-4 sm:p-6 space-y-4">
+        <div class="flex flex-wrap items-center justify-between gap-2">
+          <div>
+            <span class="inline-block text-xs font-extrabold uppercase tracking-wider px-2.5 py-0.5 rounded-full bg-purple-100 text-purple-900 mb-1">
+              Мини-квест • 4 шага
+            </span>
+            <h2 class="text-xl sm:text-2xl font-bold text-slate-900">Волшебный рюкзак и Лесная тропинка</h2>
+            <p class="text-sm text-slate-600">
+              Помоги лисёнку Брейву собрать рюкзак и пройти тропинку до школы/парка с помощью простых английских слов!
+            </p>
+          </div>
+          <button
+            type="button"
+            data-toggle-hint="hint-quest-current"
+            class="tap-btn px-3.5 py-2 text-xs sm:text-sm font-bold rounded-xl bg-amber-100 hover:bg-amber-200 text-amber-950 border border-amber-300"
+          >
+            💡 Подсказка
+          </button>
+        </div>
+
+        <!-- Progress Bar -->
+        <div class="space-y-1.5">
+          <div class="flex items-center justify-between text-xs font-bold text-slate-600">
+            <span id="questStepText">Шаг 1 из 4</span>
+            <span id="questPercentText">25%</span>
+          </div>
+          <div class="w-full h-3.5 rounded-full bg-slate-100 overflow-hidden border border-slate-200">
+            <div id="questProgressBar" class="h-full bg-gradient-to-r from-amber-400 via-orange-400 to-purple-500 transition-all duration-300" style="width: 25%;"></div>
+          </div>
+        </div>
+
+        <!-- Hint Box -->
+        <div id="hint-quest-current" class="hidden p-3.5 rounded-2xl bg-amber-50 border-2 border-amber-200 text-sm text-amber-950"></div>
+
+        <!-- Quest Scene Card -->
+        <div id="questSceneContainer" class="p-4 sm:p-6 rounded-3xl bg-gradient-to-b from-sky-50/80 to-emerald-50/60 border-2 border-sky-200 space-y-4"></div>
+      </div>
+    </section>
+
+    <!-- ===================================================================== -->
+    <!-- SECTION 4: SPEAKING / PHRASES                                         -->
+    <!-- ===================================================================== -->
+    <section id="panel-speaking" role="tabpanel" aria-labelledby="tab-speaking" class="hidden space-y-5 animate-pop">
+      <div class="card-surface p-4 sm:p-5 bg-gradient-to-r from-emerald-50 via-white to-sky-50 border-emerald-200">
+        <h2 class="text-xl sm:text-2xl font-bold text-slate-900">Разговорный: живые фразы на каждый день</h2>
+        <p class="text-sm text-slate-600 mt-1">
+          Короткие фразы для приветствий, настроения, игр и уроков. Нажимай на озвучку, смотри подсказку как сказать и тренируй быстрый ответ!
+        </p>
+      </div>
+
+      <!-- Phrase Cards Grid -->
+      <div id="phrasesGrid" class="grid grid-cols-1 md:grid-cols-2 gap-4"></div>
+
+      <!-- Mini Quick Reply Checker -->
+      <article class="card-surface p-4 sm:p-6 space-y-4 border-2 border-emerald-200">
+        <div class="flex flex-wrap items-center justify-between gap-2">
+          <div>
+            <span class="inline-block text-xs font-extrabold uppercase tracking-wider px-2.5 py-0.5 rounded-full bg-emerald-100 text-emerald-900 mb-1">
+              Быстрый диалог
+            </span>
+            <h3 class="text-lg sm:text-xl font-bold text-slate-900">Выбери ответ</h3>
+            <p class="text-sm text-slate-600">
+              Кто-то говорит фразу — выбери подходящий ответ по смыслу!
+            </p>
+          </div>
+          <button
+            type="button"
+            data-toggle-hint="hint-reply-checker"
+            class="tap-btn px-3.5 py-2 text-xs sm:text-sm font-bold rounded-xl bg-amber-100 hover:bg-amber-200 text-amber-950 border border-amber-300"
+          >
+            💡 Подсказка
+          </button>
+        </div>
+
+        <div id="hint-reply-checker" class="hidden p-3.5 rounded-2xl bg-amber-50 border-2 border-amber-200 text-sm text-amber-950">
+          <strong>Как выбрать:</strong> На вопрос <em>«How are you?»</em> (Как дела?) отлично подходит ответ о настроении, например <em>«I’m great!»</em> или <em>«I’m fine, thank you!»</em>.
+        </div>
+
+        <div id="replyCheckerBox" class="p-4 sm:p-5 rounded-2xl bg-slate-50 border border-slate-200 space-y-3"></div>
+      </article>
+    </section>
+  </div>
+
+  <script>
+    (function () {
+      'use strict';
+
+      // =====================================================================
+      // 1. STATE & SAFE STORAGE
+      // =====================================================================
+      const STORAGE_KEY = 'eio_brave_grade12_v1';
+
+      const defaultState = {
+        stars: 0,
+        activeTab: 'grammar',
+        solvedPracticeIds: [],
+        reactionStreak: 0,
+        reactionRound: 1,
+        builderIndex: 0,
+        questStep: 0,
+        questCompleted: false,
+        replyIndex: 0
+      };
+
+      function loadState() {
+        try {
+          const raw = localStorage.getItem(STORAGE_KEY);
+          if (!raw) return { ...defaultState };
+          const parsed = JSON.parse(raw);
+          return {
+            ...defaultState,
+            ...parsed,
+            stars: Number.isFinite(Number(parsed.stars)) ? Math.max(0, Number(parsed.stars)) : 0,
+            solvedPracticeIds: Array.isArray(parsed.solvedPracticeIds) ? parsed.solvedPracticeIds : []
+          };
+        } catch (err) {
+          return { ...defaultState };
+        }
+      }
+
+      function saveState() {
+        try {
+          localStorage.setItem(STORAGE_KEY, JSON.stringify(state));
+        } catch (err) {
+          // Ignore storage quota or private mode errors safely
+        }
+      }
+
+      let state = loadState();
+
+      function addStars(amount = 1) {
+        state.stars += amount;
+        saveState();
+        updateStarBadge(true);
+      }
+
+      function updateStarBadge(animate = false) {
+        const countEl = document.getElementById('starCount');
+        const badgeEl = document.getElementById('starsBadge');
+        if (countEl) countEl.textContent = String(state.stars);
+        if (animate && badgeEl) {
+          badgeEl.classList.remove('celebrate-pulse');
+          void badgeEl.offsetWidth;
+          badgeEl.classList.add('celebrate-pulse');
+        }
+      }
+
+      // =====================================================================
+      // 2. SAFE SPEECH SYNTHESIS HELPER
+      // =====================================================================
+      const speechSupported =
+        typeof window !== 'undefined' &&
+        'speechSynthesis' in window &&
+        typeof window.SpeechSynthesisUtterance === 'function';
+
+      function showSpeechFallbackNotice() {
+        const notice = document.getElementById('speechNotice');
+        if (notice) notice.classList.remove('hidden');
+      }
+
+      function speakEnglish(text) {
+        if (!text) return;
+        if (!speechSupported) {
+          showSpeechFallbackNotice();
+          return;
+        }
+        try {
+          window.speechSynthesis.cancel();
+          const utterance = new window.SpeechSynthesisUtterance(text);
+          utterance.lang = 'en-US';
+          utterance.rate = 0.92;
+          utterance.pitch = 1.05;
+
+          const voices = window.speechSynthesis.getVoices ? window.speechSynthesis.getVoices() : [];
+          const enVoice = voices.find((v) => v.lang && v.lang.toLowerCase().startsWith('en'));
+          if (enVoice) {
+            utterance.voice = enVoice;
+          }
+
+          utterance.onerror = function () {
+            showSpeechFallbackNotice();
+          };
+
+          window.speechSynthesis.speak(utterance);
+        } catch (err) {
+          showSpeechFallbackNotice();
+        }
+      }
+
+      if (speechSupported && window.speechSynthesis.onvoiceschanged !== undefined) {
+        try {
+          window.speechSynthesis.onvoiceschanged = function () {
+            // Voices loaded
+          };
+        } catch (err) {
+          // Ignore
+        }
+      }
+
+      // =====================================================================
+      // 3. NAVIGATION TABS & HINT TOGGLES
+      // =====================================================================
+      const tabButtons = Array.from(document.querySelectorAll('[role="tab"]'));
+      const tabPanels = {
+        grammar: document.getElementById('panel-grammar'),
+        games: document.getElementById('panel-games'),
+        quest: document.getElementById('panel-quest'),
+        speaking: document.getElementById('panel-speaking')
+      };
+
+      const activeTabColors = {
+        grammar: 'bg-sky-500 text-white border-sky-600',
+        games: 'bg-amber-500 text-white border-amber-600',
+        quest: 'bg-purple-600 text-white border-purple-700',
+        speaking: 'bg-emerald-500 text-white border-emerald-600'
+      };
+
+      function switchTab(tabName) {
+        if (!tabPanels[tabName]) tabName = 'grammar';
+        state.activeTab = tabName;
+        saveState();
+
+        tabButtons.forEach((btn) => {
+          const isSelected = btn.dataset.tab === tabName;
+          btn.setAttribute('aria-selected', String(isSelected));
+          btn.className = 'nav-pill tap-btn flex items-center justify-center gap-2 px-3 py-3 font-bold text-sm sm:text-base ';
+          if (isSelected) {
+            btn.className += activeTabColors[tabName];
+          } else {
+            btn.className += 'bg-white text-slate-800 border-slate-200 hover:border-sky-300';
+          }
+        });
+
+        Object.keys(tabPanels).forEach((key) => {
+          const panel = tabPanels[key];
+          if (!panel) return;
+          if (key === tabName) {
+            panel.classList.remove('hidden');
+            panel.classList.remove('animate-pop');
+            void panel.offsetWidth;
+            panel.classList.add('animate-pop');
+          } else {
+            panel.classList.add('hidden');
+          }
+        });
+      }
+
+      tabButtons.forEach((btn) => {
+        btn.addEventListener('click', () => switchTab(btn.dataset.tab));
+      });
+
+      document.addEventListener('click', (event) => {
+        const hintBtn = event.target.closest('[data-toggle-hint]');
+        if (hintBtn) {
+          const targetId = hintBtn.getAttribute('data-toggle-hint');
+          const hintBox = document.getElementById(targetId);
+          if (hintBox) {
+            hintBox.classList.toggle('hidden');
+          }
+          return;
+        }
+
+        const speakBtn = event.target.closest('[data-speak]');
+        if (speakBtn) {
+          const phrase = speakBtn.getAttribute('data-speak');
+          speakEnglish(phrase);
+        }
+      });
+
+      // =====================================================================
+      // 4. GRAMMAR PRACTICE EXERCISES
+      // =====================================================================
+      const grammarQuestions = {
+        tobe: [
+          {
+            id: 'g-tobe-1',
+            prompt: 'I ___ a brave pupil.',
+            translation: 'Я — смелый ученик.',
+            options: ['am', 'is', 'are'],
+            answer: 'am',
+            hint: 'Слово «I» (я) всегда дружит с «am»: I am.'
+          },
+          {
+            id: 'g-tobe-2',
+            prompt: 'The cat ___ on the mat.',
+            translation: 'Кот (он/животное, один) на коврике.',
+            options: ['am', 'is', 'are'],
+            answer: 'is',
+            hint: 'Кот один (как «it»). Для одного героя выбираем «is».'
+          }
+        ],
+        article: [
+          {
+            id: 'g-art-1',
+            prompt: 'I see ___ apple.',
+            translation: 'Я вижу одно яблоко.',
+            options: ['a', 'an'],
+            answer: 'an',
+            hint: 'Слово «apple» начинается с гласной буквы «A» — ставим «an».'
+          },
+          {
+            id: 'g-art-2',
+            prompt: 'This is ___ blue ball.',
+            translation: 'Это один синий мяч.',
+            options: ['a', 'an'],
+            answer: 'a',
+            hint: 'Слово «blue» начинается с согласной «B» — выбираем «a».'
+          }
+        ],
+        plural: [
+          {
+            id: 'g-plu-1',
+            prompt: 'Two big ___ .',
+            translation: 'Два больших кота.',
+            options: ['cat', 'cats'],
+            answer: 'cats',
+            hint: 'Их два (не один!), поэтому добавляем хвостик «-s»: cats.'
+          },
+          {
+            id: 'g-plu-2',
+            prompt: 'Five red ___ .',
+            translation: 'Пять красных яблок.',
+            options: ['apple', 'apples'],
+            answer: 'apples',
+            hint: 'Яблок пять — больше одного! Нужен вариант с «-s» в конце.'
+          }
+        ]
+      };
+
+      function renderGrammarTopic(containerId, items) {
+        const container = document.getElementById(containerId);
+        if (!container) return;
+        container.innerHTML = '';
+
+        items.forEach((q, idx) => {
+          const alreadySolved = state.solvedPracticeIds.includes(q.id);
+          const card = document.createElement('div');
+          card.className = 'p-3.5 sm:p-4 rounded-2xl bg-slate-50 border border-slate-200 space-y-2.5';
+
+          const topRow = document.createElement('div');
+          topRow.className = 'flex items-start justify-between gap-2';
+
+          const textWrap = document.createElement('div');
+          textWrap.innerHTML = `
+            <div class="text-xs font-bold text-slate-500">Задание ${idx + 1}</div>
+            <div class="text-base sm:text-lg font-extrabold text-slate-900 mt-0.5">${q.prompt}</div>
+            <div class="text-xs sm:text-sm text-slate-600">${q.translation}</div>
+          `;
+
+          const hintBtn = document.createElement('button');
+          hintBtn.type = 'button';
+          hintBtn.className = 'tap-btn shrink-0 px-3 py-1.5 rounded-xl bg-amber-100 hover:bg-amber-200 text-amber-950 border border-amber-300 text-xs font-bold';
+          hintBtn.textContent = '💡 Подсказка';
+
+          const hintBox = document.createElement('div');
+          hintBox.className = 'hidden p-2.5 rounded-xl bg-amber-50 border border-amber-200 text-xs sm:text-sm text-amber-950';
+          hintBox.textContent = q.hint;
+
+          hintBtn.addEventListener('click', () => {
+            hintBox.classList.toggle('hidden');
+          });
+
+          topRow.appendChild(textWrap);
+          topRow.appendChild(hintBtn);
+
+          const choicesRow = document.createElement('div');
+          choicesRow.className = 'flex flex-wrap gap-2';
+
+          const feedbackEl = document.createElement('div');
+          feedbackEl.className = 'text-xs sm:text-sm font-bold min-h-[20px]';
+          if (alreadySolved) {
+            feedbackEl.className += ' text-emerald-700';
+            feedbackEl.textContent = `✅ Отлично! Верный ответ: «${q.answer}»`;
+          }
+
+          q.options.forEach((opt) => {
+            const btn = document.createElement('button');
+            btn.type = 'button';
+            const isCorrectAndSolved = alreadySolved && opt === q.answer;
+            btn.className =
+              'tap-btn px-4 py-2 rounded-xl font-extrabold text-sm sm:text-base border ' +
+              (isCorrectAndSolved
+                ? 'bg-emerald-500 text-white border-emerald-600'
+                : 'bg-white hover:bg-sky-50 text-slate-900 border-slate-300');
+            btn.textContent = opt;
+
+            btn.addEventListener('click', () => {
+              const spokenSentence = q.prompt.replace('___', opt);
+              speakEnglish(spokenSentence);
+
+              if (opt === q.answer) {
+                btn.className = 'tap-btn px-4 py-2 rounded-xl font-extrabold text-sm sm:text-base bg-emerald-500 text-white border border-emerald-600 celebrate-pulse';
+                if (!state.solvedPracticeIds.includes(q.id)) {
+                  state.solvedPracticeIds.push(q.id);
+                  saveState();
+                  addStars(1);
+                  feedbackEl.className = 'text-xs sm:text-sm font-bold text-emerald-700 min-h-[20px]';
+                  feedbackEl.textContent = `🎉 Молодец! «${spokenSentence}» — верно! +1 ⭐`;
+                } else {
+                  feedbackEl.className = 'text-xs sm:text-sm font-bold text-emerald-700 min-h-[20px]';
+                  feedbackEl.textContent = `✅ Верно! «${spokenSentence}»`;
+                }
+              } else {
+                btn.className = 'tap-btn px-4 py-2 rounded-xl font-extrabold text-sm sm:text-base bg-rose-100 text-rose-900 border border-rose-300';
+                feedbackEl.className = 'text-xs sm:text-sm font-bold text-rose-700 min-h-[20px]';
+                feedbackEl.textContent = 'Почти! Нажми «💡 Подсказка» или попробуй другой вариант.';
+              }
+            });
+
+            choicesRow.appendChild(btn);
+          });
+
+          card.appendChild(topRow);
+          card.appendChild(hintBox);
+          card.appendChild(choicesRow);
+          card.appendChild(feedbackEl);
+          container.appendChild(card);
+        });
+      }
+
+      function renderAllGrammar() {
+        renderGrammarTopic('practice-tobe', grammarQuestions.tobe);
+        renderGrammarTopic('practice-article', grammarQuestions.article);
+        renderGrammarTopic('practice-plural', grammarQuestions.plural);
+      }
+
+      // =====================================================================
+      // 5. GAME 1: FAST REACTION ("Слово или Картинка?")
+      // =====================================================================
+      const reactionDeck = [
+        { emoji: '🐱', word: 'cat', answer: 'Кот', category: 'Животные', choices: ['Кот', 'Собака', 'Яблоко', 'Синий'] },
+        { emoji: '🐶', word: 'dog', answer: 'Собака', category: 'Животные', choices: ['Птица', 'Собака', 'Красный', 'Прыгать'] },
+        { emoji: '🍎', word: 'apple', answer: 'Яблоко', category: 'Еда', choices: ['Мяч', 'Книга', 'Яблоко', 'Зелёный'] },
+        { emoji: '🔵', word: 'blue', answer: 'Синий', category: 'Цвета', choices: ['Синий', 'Кот', 'Бежать', 'Солнце'] },
+        { emoji: '🟡', word: 'yellow', answer: 'Жёлтый', category: 'Цвета', choices: ['Жёлтый', 'Собака', 'Книга', 'Стол'] },
+        { emoji: '🏃', word: 'run', answer: 'Бежать', category: 'Действия', choices: ['Спать', 'Бежать', 'Красный', 'Рыба'] },
+        { emoji: '📚', word: 'book', answer: 'Книга', category: 'Школа', choices: ['Книга', 'Яблоко', 'Синий', 'Прыгать'] },
+        { emoji: '🐦', word: 'bird', answer: 'Птица', category: 'Животные', choices: ['Птица', 'Жёлтый', 'Ручка', 'Сидеть'] }
+      ];
+
+      let currentReactionItem = null;
+      let reactionLocked = false;
+
+      function pickReactionRound() {
+        reactionLocked = false;
+        const pool = reactionDeck.filter((item) => !currentReactionItem || item.word !== currentReactionItem.word);
+        const chosen = pool[Math.floor(Math.random() * pool.length)] || reactionDeck[0];
+        currentReactionItem = chosen;
+
+        const roundEl = document.getElementById('reactionRoundNum');
+        const streakEl = document.getElementById('reactionStreak');
+        const emojiEl = document.getElementById('reactionEmoji');
+        const promptEl = document.getElementById('reactionPrompt');
+        const subEl = document.getElementById('reactionSub');
+        const choicesEl = document.getElementById('reactionChoices');
+        const feedbackEl = document.getElementById('reactionFeedback');
+
+        if (roundEl) roundEl.textContent = String(state.reactionRound);
+        if (streakEl) streakEl.textContent = String(state.reactionStreak);
+        if (emojiEl) emojiEl.textContent = chosen.emoji;
+        if (promptEl) promptEl.textContent = chosen.word;
+        if (subEl) subEl.textContent = `Группа: ${chosen.category} — выбери перевод`;
+        if (feedbackEl) {
+          feedbackEl.textContent = '';
+          feedbackEl.className = 'min-h-[28px] text-sm font-bold text-slate-700 pt-1';
+        }
+
+        if (choicesEl) {
+          choicesEl.innerHTML = '';
+          const shuffled = [...chosen.choices].sort(() => Math.random() - 0.5);
+          shuffled.forEach((optionText) => {
+            const btn = document.createElement('button');
+            btn.type = 'button';
+            btn.className = 'tap-btn py-3 px-4 rounded-2xl bg-white hover:bg-amber-50 text-slate-900 font-extrabold text-base border-2 border-slate-200 hover:border-amber-400 shadow-2xs';
+            btn.textContent = optionText;
+
+            btn.addEventListener('click', () => {
+              if (reactionLocked) return;
+              speakEnglish(chosen.word);
+
+              if (optionText === chosen.answer) {
+                reactionLocked = true;
+                btn.className = 'tap-btn py-3 px-4 rounded-2xl bg-emerald-500 text-white font-extrabold text-base border-2 border-emerald-600 celebrate-pulse';
+                state.reactionStreak += 1;
+                state.reactionRound += 1;
+                saveState();
+                addStars(1);
+
+                if (streakEl) streakEl.textContent = String(state.reactionStreak);
+                if (feedbackEl) {
+                  feedbackEl.className = 'min-h-[28px] text-sm font-bold text-emerald-700 pt-1';
+                  feedbackEl.textContent = `⚡ Быстро и точно! ${chosen.word} = ${chosen.answer}. +1 ⭐`;
+                }
+
+                setTimeout(() => {
+                  pickReactionRound();
+                }, 850);
+              } else {
+                btn.className = 'tap-btn py-3 px-4 rounded-2xl bg-rose-100 text-rose-900 font-extrabold text-base border-2 border-rose-300';
+                state.reactionStreak = 0;
+                saveState();
+                if (streakEl) streakEl.textContent = '0';
+                if (feedbackEl) {
+                  feedbackEl.className = 'min-h-[28px] text-sm font-bold text-rose-700 pt-1';
+                  feedbackEl.textContent = 'Не совсем! Посмотри на картинку и попробуй ещё раз.';
+                }
+              }
+            });
+
+            choicesEl.appendChild(btn);
+          });
+        }
+      }
+
+      const reactionSpeakBtn = document.getElementById('reactionSpeakBtn');
+      if (reactionSpeakBtn) {
+        reactionSpeakBtn.addEventListener('click', () => {
+          if (currentReactionItem) speakEnglish(currentReactionItem.word);
+        });
+      }
+
+      // =====================================================================
+      // 6. GAME 2: BUILD THE PHRASE ("Собери фразу")
+      // =====================================================================
+      const builderPhrases = [
+        {
+          id: 'phrase-1',
+          russian: 'Я счастливый! (Я рад!)',
+          target: ['I', 'am', 'happy'],
+          tiles: ['happy', 'I', 'am', 'cat']
+        },
+        {
+          id: 'phrase-2',
+          russian: 'Красный кот.',
+          target: ['A', 'red', 'cat'],
+          tiles: ['cat', 'A', 'red', 'run']
+        },
+        {
+          id: 'phrase-3',
+          russian: 'Посмотри на меня!',
+          target: ['Look', 'at', 'me'],
+          tiles: ['at', 'me', 'Look', 'book']
+        },
+        {
+          id: 'phrase-4',
+          russian: 'Я умею прыгать.',
+          target: ['I', 'can', 'jump'],
+          tiles: ['jump', 'I', 'can', 'blue']
+        }
+      ];
+
+      let selectedTileIndices = [];
+
+      function getCurrentBuilderPhrase() {
+        const idx = ((state.builderIndex % builderPhrases.length) + builderPhrases.length) % builderPhrases.length;
+        state.builderIndex = idx;
+        return builderPhrases[idx];
+      }
+
+      function renderBuilderGame() {
+        const phrase = getCurrentBuilderPhrase();
+        const indexLabel = document.getElementById('builderIndexLabel');
+        const russianGoal = document.getElementById('builderRussianGoal');
+        const slotArea = document.getElementById('builderSlotArea');
+        const tilesArea = document.getElementById('builderTilesArea');
+        const feedbackEl = document.getElementById('builderFeedback');
+
+        if (indexLabel) indexLabel.textContent = `${state.builderIndex + 1} / ${builderPhrases.length}`;
+        if (russianGoal) russianGoal.textContent = phrase.russian;
+        if (feedbackEl) {
+          feedbackEl.textContent = '';
+          feedbackEl.className = 'min-h-[26px] text-sm font-bold text-slate-800';
+        }
+
+        if (slotArea) {
+          slotArea.innerHTML = '';
+          if (selectedTileIndices.length === 0) {
+            const ph = document.createElement('span');
+            ph.className = 'text-sm text-slate-400';
+            ph.textContent = 'Нажимай на слова ниже, чтобы собрать фразу...';
+            slotArea.appendChild(ph);
+          } else {
+            selectedTileIndices.forEach((tileIdx, pos) => {
+              const word = phrase.tiles[tileIdx];
+              const chip = document.createElement('button');
+              chip.type = 'button';
+              chip.className = 'word-tile px-3.5 py-2 bg-purple-600 text-white border-purple-700 shadow-2xs';
+              chip.textContent = word;
+              chip.title = 'Нажми, чтобы убрать слово';
+              chip.addEventListener('click', () => {
+                selectedTileIndices.splice(pos, 1);
+                renderBuilderBoardOnly();
+              });
+              slotArea.appendChild(chip);
+            });
+          }
+        }
+
+        renderBuilderBoardOnly();
+      }
+
+      function renderBuilderBoardOnly() {
+        const phrase = getCurrentBuilderPhrase();
+        const slotArea = document.getElementById('builderSlotArea');
+        const tilesArea = document.getElementById('builderTilesArea');
+
+        if (slotArea) {
+          slotArea.innerHTML = '';
+          if (selectedTileIndices.length === 0) {
+            const ph = document.createElement('span');
+            ph.className = 'text-sm text-slate-400';
+            ph.textContent = 'Нажимай на слова ниже, чтобы собрать фразу...';
+            slotArea.appendChild(ph);
+          } else {
+            selectedTileIndices.forEach((tileIdx, pos) => {
+              const word = phrase.tiles[tileIdx];
+              const chip = document.createElement('button');
+              chip.type = 'button';
+              chip.className = 'word-tile px-3.5 py-2 bg-purple-600 text-white border-purple-700 shadow-2xs';
+              chip.textContent = word;
+              chip.title = 'Нажми, чтобы убрать слово';
+              chip.addEventListener('click', () => {
+                selectedTileIndices.splice(pos, 1);
+                renderBuilderBoardOnly();
+              });
+              slotArea.appendChild(chip);
+            });
+          }
+        }
+
+        if (tilesArea) {
+          tilesArea.innerHTML = '';
+          phrase.tiles.forEach((word, idx) => {
+            const isUsed = selectedTileIndices.includes(idx);
+            const tileBtn = document.createElement('button');
+            tileBtn.type = 'button';
+            tileBtn.disabled = isUsed;
+            tileBtn.className = 'word-tile px-4 py-2.5 ' + (isUsed ? 'used' : 'hover:border-purple-400 hover:bg-purple-50');
+            tileBtn.textContent = word;
+            tileBtn.addEventListener('click', () => {
+              if (isUsed) return;
+              selectedTileIndices.push(idx);
+              speakEnglish(word);
+              renderBuilderBoardOnly();
+            });
+            tilesArea.appendChild(tileBtn);
+          });
+        }
+      }
+
+      const builderCheckBtn = document.getElementById('builderCheckBtn');
+      const builderClearBtn = document.getElementById('builderClearBtn');
+      const builderNextBtn = document.getElementById('builderNextBtn');
+      const builderSpeakGoalBtn = document.getElementById('builderSpeakGoalBtn');
+
+      if (builderSpeakGoalBtn) {
+        builderSpeakGoalBtn.addEventListener('click', () => {
+          const phrase = getCurrentBuilderPhrase();
+          speakEnglish(phrase.target.join(' '));
+        });
+      }
+
+      if (builderClearBtn) {
+        builderClearBtn.addEventListener('click', () => {
+          selectedTileIndices = [];
+          const feedbackEl = document.getElementById('builderFeedback');
+          if (feedbackEl) feedbackEl.textContent = '';
+          renderBuilderBoardOnly();
+        });
+      }
+
+      if (builderCheckBtn) {
+        builderCheckBtn.addEventListener('click', () => {
+          const phrase = getCurrentBuilderPhrase();
+          const feedbackEl = document.getElementById('builderFeedback');
+          const builtWords = selectedTileIndices.map((i) => phrase.tiles[i]);
+          const expectedSentence = phrase.target.join(' ');
+          const builtSentence = builtWords.join(' ');
+
+          if (builtWords.length === 0) {
+            if (feedbackEl) {
+              feedbackEl.className = 'min-h-[26px] text-sm font-bold text-amber-800';
+              feedbackEl.textContent = 'Сначала выбери слова из карточек ниже.';
+            }
+            return;
+          }
+
+          if (
+            builtWords.length === phrase.target.length &&
+            builtWords.every((w, i) => w === phrase.target[i])
+          ) {
+            speakEnglish(expectedSentence);
+            if (!state.solvedPracticeIds.includes(phrase.id)) {
+              state.solvedPracticeIds.push(phrase.id);
+              saveState();
+              addStars(1);
+              if (feedbackEl) {
+                feedbackEl.className = 'min-h-[26px] text-sm font-bold text-emerald-700';
+                feedbackEl.textContent = `🌟 Супер! Фраза собрана верно: «${expectedSentence}». +1 ⭐`;
+              }
+            } else {
+              if (feedbackEl) {
+                feedbackEl.className = 'min-h-[26px] text-sm font-bold text-emerald-700';
+                feedbackEl.textContent = `✅ Отлично! «${expectedSentence}» — всё верно!`;
+              }
+            }
+          } else {
+            if (feedbackEl) {
+              feedbackEl.className = 'min-h-[26px] text-sm font-bold text-rose-700';
+              feedbackEl.textContent = `Пока получилось «${builtSentence}». Попробуй переставить слова или нажми «Очистить».`;
+            }
+          }
+        });
+      }
+
+      if (builderNextBtn) {
+        builderNextBtn.addEventListener('click', () => {
+          state.builderIndex = (state.builderIndex + 1) % builderPhrases.length;
+          selectedTileIndices = [];
+          saveState();
+          renderBuilderGame();
+        });
+      }
+
+      // =====================================================================
+      // 7. QUEST: "Волшебный рюкзак и Лесная тропинка" (4 Steps)
+      // =====================================================================
+      const questSteps = [
+        {
+          id: 'quest-1',
+          sceneEmoji: '🎒🦊',
+          placeTitle: 'Шаг 1. Собираем волшебный рюкзак',
+          story:
+            'Лисёнок Брейв собирается в дорогу. В рюкзак нужно положить одну книгу. Какое слово подходит перед словом «book»?',
+          englishLine: 'I put ___ book in my bag.',
+          options: ['a', 'an'],
+          correct: 'a',
+          hint: 'Слово «book» начинается с согласной «B» — выбираем «a».'
+        },
+        {
+          id: 'quest-2',
+          sceneEmoji: '🍎✨',
+          placeTitle: 'Шаг 2. Перекус в рюкзак',
+          story:
+            'Брейв кладёт в рюкзак вкусное яблоко для прогулки. Какое слово выберем перед «apple»?',
+          englishLine: 'I have ___ apple.',
+          options: ['a', 'an'],
+          correct: 'an',
+          hint: '«Apple» начинается с гласной буквы «A» — волшебный помощник здесь «an».'
+        },
+        {
+          id: 'quest-3',
+          sceneEmoji: '🌲🐿️',
+          placeTitle: 'Шаг 3. Встреча на лесной тропинке',
+          story:
+            'На тропинке Брейв встречает друга-белочку. Как лисёнок скажет «Я рад!» по-английски?',
+          englishLine: 'Hello! I ___ happy to see you!',
+          options: ['am', 'is', 'are'],
+          correct: 'am',
+          hint: 'После «I» всегда идёт помощник «am»: I am happy!'
+        },
+        {
+          id: 'quest-4',
+          sceneEmoji: '🏫☀️',
+          placeTitle: 'Шаг 4. Приходим в школу/парк!',
+          story:
+            'Вокруг поют птички, и Брейв с друзьями уже у цели. Как сказать «Мы друзья!»?',
+          englishLine: 'Look! We ___ friends!',
+          options: ['am', 'is', 'are'],
+          correct: 'are',
+          hint: 'Слово «We» (мы) — это много друзей. Для них подходит «are».'
+        }
+      ];
+
+      function renderQuest() {
+        const container = document.getElementById('questSceneContainer');
+        const stepText = document.getElementById('questStepText');
+        const percentText = document.getElementById('questPercentText');
+        const progressBar = document.getElementById('questProgressBar');
+        const hintBox = document.getElementById('hint-quest-current');
+
+        if (!container) return;
+
+        if (state.questCompleted) {
+          if (stepText) stepText.textContent = 'Квест пройден!';
+          if (percentText) percentText.textContent = '100%';
+          if (progressBar) progressBar.style.width = '100%';
+          if (hintBox) {
+            hintBox.classList.add('hidden');
+            hintBox.textContent = '';
+          }
+
+          container.innerHTML = `
+            <div class="text-center space-y-3 py-2">
+              <div class="text-5xl sm:text-6xl" aria-hidden="true">🏆🦊🌟</div>
+              <h3 class="text-2xl font-bold text-slate-900">Ура! Путешествие Брейва удалось!</h3>
+              <p class="text-sm sm:text-base text-slate-700 max-w-xl mx-auto">
+                Ты помог лисёнку собрать рюкзак, пройти лесную тропинку и сказать важные английские фразы. Так держать!
+              </p>
+              <div class="pt-2">
+                <button id="questReplayBtn" type="button" class="tap-btn px-6 py-3 bg-purple-600 hover:bg-purple-700 text-white font-bold text-sm sm:text-base shadow-sm">
+                  Пройти квест ещё раз
+                </button>
+              </div>
+            </div>
+          `;
+
+          const replayBtn = document.getElementById('questReplayBtn');
+          if (replayBtn) {
+            replayBtn.addEventListener('click', () => {
+              state.questCompleted = false;
+              state.questStep = 0;
+              saveState();
+              renderQuest();
+            });
+          }
+          return;
+        }
+
+        const idx = Math.min(Math.max(0, state.questStep), questSteps.length - 1);
+        state.questStep = idx;
+        const current = questSteps[idx];
+
+        if (stepText) stepText.textContent = `Шаг ${idx + 1} из ${questSteps.length}`;
+        const pct = Math.round(((idx + 1) / questSteps.length) * 100);
+        if (percentText) percentText.textContent = `${pct}%`;
+        if (progressBar) progressBar.style.width = `${pct}%`;
+        if (hintBox) {
+          hintBox.textContent = `💡 Подсказка к шагу: ${current.hint}`;
+        }
+
+        container.innerHTML = `
+          <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-2">
+            <div class="flex items-center gap-3">
+              <span class="text-4xl sm:text-5xl select-none" aria-hidden="true">${current.sceneEmoji}</span>
+              <h3 class="text-lg sm:text-xl font-bold text-slate-900">${current.placeTitle}</h3>
+            </div>
+            <button id="questSpeakLineBtn" type="button" class="tap-btn self-start sm:self-auto px-3.5 py-2 rounded-xl bg-white hover:bg-sky-100 text-sky-900 border border-sky-300 text-xs sm:text-sm font-bold">
+              🔊 Озвучить фразу
+            </button>
+          </div>
+
+          <p class="text-sm sm:text-base text-slate-700 leading-relaxed">${current.story}</p>
+
+          <div class="p-3.5 rounded-2xl bg-white border border-sky-200">
+            <div class="text-xs font-bold text-sky-700 uppercase tracking-wider mb-1">Фраза Брейва</div>
+            <div class="text-lg sm:text-xl font-extrabold text-slate-900">${current.englishLine}</div>
+          </div>
+
+          <div id="questChoicesArea" class="flex flex-wrap gap-2.5"></div>
+          <div id="questFeedbackArea" class="min-h-[26px] text-sm font-bold text-slate-800"></div>
+        `;
+
+        const speakLineBtn = document.getElementById('questSpeakLineBtn');
+        if (speakLineBtn) {
+          speakLineBtn.addEventListener('click', () => {
+            speakEnglish(current.englishLine.replace('___', current.correct));
+          });
+        }
+
+        const choicesArea = document.getElementById('questChoicesArea');
+        const feedbackArea = document.getElementById('questFeedbackArea');
+
+        if (choicesArea) {
+          current.options.forEach((opt) => {
+            const btn = document.createElement('button');
+            btn.type = 'button';
+            btn.className = 'tap-btn px-5 py-2.5 rounded-2xl bg-white hover:bg-purple-50 text-slate-900 font-extrabold text-base border-2 border-purple-200 hover:border-purple-500';
+            btn.textContent = opt;
+
+            btn.addEventListener('click', () => {
+              const fullLine = current.englishLine.replace('___', opt);
+              speakEnglish(fullLine);
+
+              if (opt === current.correct) {
+                btn.className = 'tap-btn px-5 py-2.5 rounded-2xl bg-emerald-500 text-white font-extrabold text-base border-2 border-emerald-600 celebrate-pulse';
+
+                if (!state.solvedPracticeIds.includes(current.id)) {
+                  state.solvedPracticeIds.push(current.id);
+                  addStars(1);
+                }
+
+                if (feedbackArea) {
+                  feedbackArea.className = 'min-h-[26px] text-sm font-bold text-emerald-700';
+                  feedbackArea.textContent = `🎉 Верно! «${fullLine}». Идём дальше!`;
+                }
+
+                setTimeout(() => {
+                  if (state.questStep < questSteps.length - 1) {
+                    state.questStep += 1;
+                  } else {
+                    state.questCompleted = true;
+                  }
+                  saveState();
+                  renderQuest();
+                }, 900);
+              } else {
+                btn.className = 'tap-btn px-5 py-2.5 rounded-2xl bg-rose-100 text-rose-900 font-extrabold text-base border-2 border-rose-300';
+                if (feedbackArea) {
+                  feedbackArea.className = 'min-h-[26px] text-sm font-bold text-rose-700';
+                  feedbackArea.textContent = 'Не этот вариант! Нажми «💡 Подсказка» вверху квеста и попробуй снова.';
+                }
+              }
+            });
+
+            choicesArea.appendChild(btn);
+          });
+        }
+      }
+
+      // =====================================================================
+      // 8. SPEAKING / EVERYDAY PHRASES + QUICK REPLY CHECKER
+      // =====================================================================
+      const everydayPhrases = [
+        {
+          tag: 'Приветствие',
+          en: 'Hello! How are you?',
+          ru: 'Привет! Как дела?',
+          tip: 'Говори дружелюбно и с улыбкой. Интонация в конце чуть поднимается.'
+        },
+        {
+          tag: 'Настроение',
+          en: "I'm great, thank you!",
+          ru: 'Я в порядке / отлично, спасибо!',
+          tip: 'Ударение на «great» — звучит бодро и радостно.'
+        },
+        {
+          tag: 'Урок и игра',
+          en: 'Can I play, please?',
+          ru: 'Можно мне поиграть, пожалуйста?',
+          tip: 'Вежливая просьба: «please» в конце делает фразу очень доброй.'
+        },
+        {
+          tag: 'Помощь',
+          en: 'Help me, please!',
+          ru: 'Помоги мне, пожалуйста!',
+          tip: 'Пригодится на уроке или в игре, когда непонятно слово.'
+        }
+      ];
+
+      const replyDialogues = [
+        {
+          id: 'rep-1',
+          speaker: 'Друг спрашивает:',
+          incoming: 'Hello! How are you?',
+          incomingRu: 'Привет! Как дела?',
+          options: ["I'm great, thank you!", 'My name is seven.', 'A red apple.'],
+          correct: "I'm great, thank you!",
+          explain: 'На вопрос «How are you?» (Как дела?) отвечаем о своём состоянии: «I\'m great, thank you!».'
+        },
+        {
+          id: 'rep-2',
+          speaker: 'Учитель говорит:',
+          incoming: 'Good morning!',
+          incomingRu: 'Доброе утро!',
+          options: ['Good morning!', 'Goodbye!', 'I can jump.'],
+          correct: 'Good morning!',
+          explain: 'На «Good morning!» (Доброе утро!) лучше всего ответить тем же приветствием: «Good morning!».'
+        },
+        {
+          id: 'rep-3',
+          speaker: 'Прощание:',
+          incoming: 'Goodbye! See you!',
+          incomingRu: 'Пока! Увидимся!',
+          options: ['Goodbye! Bye-bye!', 'Two cats.', 'An orange.'],
+          correct: 'Goodbye! Bye-bye!',
+          explain: 'Когда прощаемся, говорим «Goodbye!» или «Bye-bye!».'
+        }
+      ];
+
+      function renderSpeakingCards() {
+        const grid = document.getElementById('phrasesGrid');
+        if (!grid) return;
+        grid.innerHTML = '';
+
+        everydayPhrases.forEach((item, index) => {
+          const card = document.createElement('article');
+          card.className = 'card-surface p-4 sm:p-5 flex flex-col justify-between gap-3';
+
+          const hintId = `speak-hint-${index}`;
+
+          card.innerHTML = `
+            <div class="space-y-2">
+              <div class="flex items-center justify-between gap-2">
+                <span class="inline-block text-xs font-extrabold px-2.5 py-0.5 rounded-full bg-emerald-100 text-emerald-900">
+                  ${item.tag}
+                </span>
+                <button
+                  type="button"
+                  data-toggle-hint="${hintId}"
+                  class="tap-btn px-3 py-1.5 rounded-xl bg-amber-100 hover:bg-amber-200 text-amber-950 border border-amber-300 text-xs font-bold"
+                >
+                  💡 Подсказка как сказать
+                </button>
+              </div>
+              <div class="text-xl sm:text-2xl font-extrabold text-slate-900 pt-0.5">${item.en}</div>
+              <div class="text-sm font-medium text-slate-600">${item.ru}</div>
+              <div id="${hintId}" class="hidden p-3 rounded-xl bg-amber-50 border border-amber-200 text-xs sm:text-sm text-amber-950">
+                ${item.tip}
+              </div>
+            </div>
+
+            <div class="flex items-center gap-2 pt-1">
+              <button
+                type="button"
+                data-speak="${item.en}"
+                class="tap-btn flex-1 py-2.5 px-4 rounded-xl bg-sky-500 hover:bg-sky-600 text-white font-bold text-sm"
+              >
+                🔊 Сказать вслух / Повторить
+              </button>
+            </div>
+          `;
+
+          grid.appendChild(card);
+        });
+      }
+
+      function renderReplyChecker() {
+        const box = document.getElementById('replyCheckerBox');
+        if (!box) return;
+
+        const idx = ((state.replyIndex % replyDialogues.length) + replyDialogues.length) % replyDialogues.length;
+        state.replyIndex = idx;
+        const item = replyDialogues[idx];
+
+        box.innerHTML = `
+          <div class="flex flex-wrap items-center justify-between gap-2">
+            <div>
+              <div class="text-xs font-bold text-slate-500">${item.speaker} (${idx + 1} из ${replyDialogues.length})</div>
+              <div class="text-lg sm:text-xl font-extrabold text-slate-900 mt-0.5">«${item.incoming}»</div>
+              <div class="text-xs sm:text-sm text-slate-600">${item.incomingRu}</div>
+            </div>
+            <button id="replySpeakIncomingBtn" type="button" class="tap-btn px-3.5 py-2 rounded-xl bg-white hover:bg-emerald-50 text-emerald-900 border border-emerald-300 text-xs sm:text-sm font-bold">
+              🔊 Послушать фразу
+            </button>
+          </div>
+          <div id="replyOptionsWrap" class="flex flex-col sm:flex-row flex-wrap gap-2 pt-1"></div>
+          <div id="replyFeedbackEl" class="min-h-[24px] text-xs sm:text-sm font-bold text-slate-800"></div>
+        `;
+
+        const speakIncomingBtn = document.getElementById('replySpeakIncomingBtn');
+        if (speakIncomingBtn) {
+          speakIncomingBtn.addEventListener('click', () => speakEnglish(item.incoming));
+        }
+
+        const optionsWrap = document.getElementById('replyOptionsWrap');
+        const feedbackEl = document.getElementById('replyFeedbackEl');
+
+        if (optionsWrap) {
+          item.options.forEach((opt) => {
+            const btn = document.createElement('button');
+            btn.type = 'button';
+            btn.className = 'tap-btn px-4 py-2.5 rounded-xl bg-white hover:bg-emerald-50 text-slate-900 font-bold text-sm border-2 border-slate-200 hover:border-emerald-400 text-left';
+            btn.textContent = opt;
+
+            btn.addEventListener('click', () => {
+              speakEnglish(opt);
+              if (opt === item.correct) {
+                btn.className = 'tap-btn px-4 py-2.5 rounded-xl bg-emerald-500 text-white font-bold text-sm border-2 border-emerald-600 celebrate-pulse text-left';
+                if (!state.solvedPracticeIds.includes(item.id)) {
+                  state.solvedPracticeIds.push(item.id);
+                  addStars(1);
+                }
+                if (feedbackEl) {
+                  feedbackEl.className = 'min-h-[24px] text-xs sm:text-sm font-bold text-emerald-700';
+                  feedbackEl.textContent = `✅ Отличный ответ! ${item.explain}`;
+                }
+                setTimeout(() => {
+                  state.replyIndex = (state.replyIndex + 1) % replyDialogues.length;
+                  saveState();
+                  renderReplyChecker();
+                }, 1300);
+              } else {
+                btn.className = 'tap-btn px-4 py-2.5 rounded-xl bg-rose-100 text-rose-900 font-bold text-sm border-2 border-rose-300 text-left';
+                if (feedbackEl) {
+                  feedbackEl.className = 'min-h-[24px] text-xs sm:text-sm font-bold text-rose-700';
+                  feedbackEl.textContent = 'Попробуй другой ответ — подумай, что подходит по смыслу.';
+                }
+              }
+            });
+
+            optionsWrap.appendChild(btn);
+          });
+        }
+      }
+
+      // =====================================================================
+      // 9. RESET PROGRESS BUTTON (NO alert() OR confirm())
+      // =====================================================================
+      const resetBtn = document.getElementById('resetProgressBtn');
+      let confirmResetTimer = null;
+      let awaitingResetConfirm = false;
+
+      if (resetBtn) {
+        resetBtn.addEventListener('click', () => {
+          if (!awaitingResetConfirm) {
+            awaitingResetConfirm = true;
+            resetBtn.textContent = 'Точно сбросить?';
+            resetBtn.className = 'tap-btn px-3.5 py-2 bg-rose-500 hover:bg-rose-600 text-white font-bold text-xs sm:text-sm border border-rose-600';
+
+            clearTimeout(confirmResetTimer);
+            confirmResetTimer = setTimeout(() => {
+              awaitingResetConfirm = false;
+              resetBtn.textContent = 'Сбросить прогресс';
+              resetBtn.className = 'tap-btn px-3.5 py-2 bg-slate-100 hover:bg-slate-200 text-slate-700 font-semibold text-xs sm:text-sm border border-slate-200';
+            }, 3500);
+            return;
+          }
+
+          clearTimeout(confirmResetTimer);
+          awaitingResetConfirm = false;
+          resetBtn.textContent = 'Сбросить прогресс';
+          resetBtn.className = 'tap-btn px-3.5 py-2 bg-slate-100 hover:bg-slate-200 text-slate-700 font-semibold text-xs sm:text-sm border border-slate-200';
+
+          state = {
+            ...defaultState,
+            activeTab: state.activeTab
+          };
+          selectedTileIndices = [];
+          saveState();
+          updateStarBadge(false);
+          renderAllGrammar();
+          pickReactionRound();
+          renderBuilderGame();
+          renderQuest();
+          renderReplyChecker();
+        });
+      }
+
+      // =====================================================================
+      // 10. INITIALIZATION
+      // =====================================================================
+      updateStarBadge(false);
+      renderAllGrammar();
+      pickReactionRound();
+      renderBuilderGame();
+      renderQuest();
+      renderSpeakingCards();
+      renderReplyChecker();
+      switchTab(state.activeTab);
+    })();
+  </script>
+</body>
+</html>
